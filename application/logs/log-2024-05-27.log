@@ -1,0 +1,280 @@
+ERROR - 2024-05-27 09:29:38 --> 404 Page Not Found: Error/index
+ERROR - 2024-05-27 09:29:47 --> Severity: Warning --> oci_execute(): ORA-00942: table or view does not exist C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-05-27 09:29:47 --> Query error: ORA-00942: table or view does not exist - Invalid query: SELECT 
+           A.JENIS ,
+           A.SALDO AS H1,
+           B.SALDO AS H2, 
+           NVL(C.SALDO,0) AS LAST_MONTH
+           FROM EDW.OP_DPK_01_SUM A 
+           LEFT JOIN (SELECT 
+           JENIS ,
+           SALDO
+           FROM EDW.OP_DPK_01_SUM A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+             AND FLAG = 1
+           ) B ON A.JENIS  = B.JENIS
+           LEFT JOIN (SELECT 
+           JENIS , SALDO
+           FROM EDW.OP_DPK_01_SUM  A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1 
+           ) C ON A.JENIS = C.JENIS
+           WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1
+           ORDER BY A.JENIS ASC
+ERROR - 2024-05-27 09:29:49 --> Severity: Warning --> oci_execute(): ORA-00904: &quot;PROCESSING_DT&quot;: invalid identifier C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-05-27 09:29:49 --> Query error: ORA-00904: "PROCESSING_DT": invalid identifier - Invalid query: SELECT TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'YYYY-MM-DD') H_1 , TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD')-1,'YYYY-MM-DD') H_2 , TO_CHAR(ADD_MONTHS(TRUNC(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'), 'MM'),0)-1,'YYYY-MM-DD') ABL , TO_CHAR(add_months(trunc(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'mm'),-1),'YYYYMMDD') LM FROM EDW.LOG_IAM li WHERE JOB_NM = 'OP_LOAN_01' AND JOB_STATUS = 'DONE' 
+ERROR - 2024-05-27 09:30:05 --> Query error: [IBM][CLI Driver] SQL30081N  A communication error has been detected. Communication protocol being used: "TCP/IP".  Communication API being used: "SOCKETS".  Location where the error was detected: "10.0.118.60".  Communication function detecting the error: "send".  Protocol specific error code(s): "10054", "*", "0".  SQLSTATE=08001
+ (SQLNumResultCols[-30081] at ext\PDO_IBM-1.3.6\ibm_driver.c:153) - Invalid query: SELECT 
+            to_char(a.as_of_dt, 'YYYY-MM-DD') AS tanggal_data,
+            a.region_cd||':'||edw.f_Get_region_nm(a.region_cd) AS REGIONAL,
+            concat(' ', VARCHAR_FORMAT(TO_CHAR(max(b.LIMIT_PAGU)), '999,999,999,999')) AS pagu_kas_maksimum,
+            sum(a.PAGU_KAS) AS penetapan_pagu_kas,
+            round(sum(a.PAGU_KAS) / max(b.LIMIT_PAGU), 4)*100 AS persentase_penggunaan_pagu_kas,
+            round(sum(a.saldo_kas_besar)) as SALDO_KAS_BESAR,  
+            round(sum(a.saldo_kas_besar)) - round(sum(a.pagu_kas)) AS KURANG_LEBIH,
+            round(sum(a.saldo_kas_besar) / sum(a.pagu_kas),4)*100 AS rasio_posisi_kas,
+            CASE 
+                WHEN round(sum(a.saldo_kas_besar) / sum(a.pagu_kas),4)*100 >= 100 then 'Di atas Pagu' else 'Di bawah Pagu' 
+            END STATUS
+            FROM edw.OP_PAGU_KAS a
+            LEFT JOIN edw.UPLOAD_PAGUKAS_REGION b ON a.REGION_CD = b.ID_REGION 
+            WHERE a.as_of_dt = '2024-04-19' and a.CCY = 'IDR' and b.CCY = 'IDR'
+            GROUP BY a.AS_OF_DT, a.region_cd||':'||edw.f_Get_region_nm(a.region_cd)
+ERROR - 2024-05-27 11:20:58 --> Severity: Warning --> oci_execute(): ORA-00942: table or view does not exist C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-05-27 11:20:58 --> Query error: ORA-00942: table or view does not exist - Invalid query: SELECT 
+           A.JENIS ,
+           A.SALDO AS H1,
+           B.SALDO AS H2, 
+           NVL(C.SALDO,0) AS LAST_MONTH
+           FROM EDW.OP_DPK_01_SUM A 
+           LEFT JOIN (SELECT 
+           JENIS ,
+           SALDO
+           FROM EDW.OP_DPK_01_SUM A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+             AND FLAG = 1
+           ) B ON A.JENIS  = B.JENIS
+           LEFT JOIN (SELECT 
+           JENIS , SALDO
+           FROM EDW.OP_DPK_01_SUM  A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1 
+           ) C ON A.JENIS = C.JENIS
+           WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1
+           ORDER BY A.JENIS ASC
+ERROR - 2024-05-27 11:20:59 --> Severity: Warning --> oci_execute(): ORA-00904: &quot;PROCESSING_DT&quot;: invalid identifier C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-05-27 11:20:59 --> Query error: ORA-00904: "PROCESSING_DT": invalid identifier - Invalid query: SELECT TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'YYYY-MM-DD') H_1 , TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD')-1,'YYYY-MM-DD') H_2 , TO_CHAR(ADD_MONTHS(TRUNC(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'), 'MM'),0)-1,'YYYY-MM-DD') ABL , TO_CHAR(add_months(trunc(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'mm'),-1),'YYYYMMDD') LM FROM EDW.LOG_IAM li WHERE JOB_NM = 'OP_LOAN_01' AND JOB_STATUS = 'DONE' 
+ERROR - 2024-05-27 11:29:40 --> Severity: Warning --> oci_execute(): ORA-00942: table or view does not exist C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-05-27 11:29:40 --> Query error: ORA-00942: table or view does not exist - Invalid query: SELECT 
+           A.JENIS ,
+           A.SALDO AS H1,
+           B.SALDO AS H2, 
+           NVL(C.SALDO,0) AS LAST_MONTH
+           FROM EDW.OP_DPK_01_SUM A 
+           LEFT JOIN (SELECT 
+           JENIS ,
+           SALDO
+           FROM EDW.OP_DPK_01_SUM A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+             AND FLAG = 1
+           ) B ON A.JENIS  = B.JENIS
+           LEFT JOIN (SELECT 
+           JENIS , SALDO
+           FROM EDW.OP_DPK_01_SUM  A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1 
+           ) C ON A.JENIS = C.JENIS
+           WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1
+           ORDER BY A.JENIS ASC
+ERROR - 2024-05-27 11:29:40 --> Severity: Warning --> oci_execute(): ORA-00904: &quot;PROCESSING_DT&quot;: invalid identifier C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-05-27 11:29:40 --> Query error: ORA-00904: "PROCESSING_DT": invalid identifier - Invalid query: SELECT TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'YYYY-MM-DD') H_1 , TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD')-1,'YYYY-MM-DD') H_2 , TO_CHAR(ADD_MONTHS(TRUNC(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'), 'MM'),0)-1,'YYYY-MM-DD') ABL , TO_CHAR(add_months(trunc(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'mm'),-1),'YYYYMMDD') LM FROM EDW.LOG_IAM li WHERE JOB_NM = 'OP_LOAN_01' AND JOB_STATUS = 'DONE' 
+ERROR - 2024-05-27 11:29:50 --> Severity: Notice --> Undefined variable: filename C:\xampp\htdocs\siap-dev\application\controllers\UploadPagu.php 48
+ERROR - 2024-05-27 11:29:50 --> Severity: Notice --> Undefined variable: dirname C:\xampp\htdocs\siap-dev\application\controllers\UploadPagu.php 51
+ERROR - 2024-05-27 11:29:50 --> Severity: Notice --> Undefined variable: dirname C:\xampp\htdocs\siap-dev\application\controllers\UploadPagu.php 52
+ERROR - 2024-05-27 13:21:22 --> Severity: Warning --> oci_execute(): ORA-00942: table or view does not exist C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-05-27 13:21:22 --> Query error: ORA-00942: table or view does not exist - Invalid query: SELECT 
+           A.JENIS ,
+           A.SALDO AS H1,
+           B.SALDO AS H2, 
+           NVL(C.SALDO,0) AS LAST_MONTH
+           FROM EDW.OP_DPK_01_SUM A 
+           LEFT JOIN (SELECT 
+           JENIS ,
+           SALDO
+           FROM EDW.OP_DPK_01_SUM A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+             AND FLAG = 1
+           ) B ON A.JENIS  = B.JENIS
+           LEFT JOIN (SELECT 
+           JENIS , SALDO
+           FROM EDW.OP_DPK_01_SUM  A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1 
+           ) C ON A.JENIS = C.JENIS
+           WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1
+           ORDER BY A.JENIS ASC
+ERROR - 2024-05-27 13:21:22 --> Severity: Warning --> oci_execute(): ORA-00904: &quot;PROCESSING_DT&quot;: invalid identifier C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-05-27 13:21:22 --> Query error: ORA-00904: "PROCESSING_DT": invalid identifier - Invalid query: SELECT TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'YYYY-MM-DD') H_1 , TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD')-1,'YYYY-MM-DD') H_2 , TO_CHAR(ADD_MONTHS(TRUNC(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'), 'MM'),0)-1,'YYYY-MM-DD') ABL , TO_CHAR(add_months(trunc(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'mm'),-1),'YYYYMMDD') LM FROM EDW.LOG_IAM li WHERE JOB_NM = 'OP_LOAN_01' AND JOB_STATUS = 'DONE' 
+ERROR - 2024-05-27 13:21:26 --> Query error: [IBM][CLI Driver] SQL30081N  A communication error has been detected. Communication protocol being used: "TCP/IP".  Communication API being used: "SOCKETS".  Location where the error was detected: "10.0.118.60".  Communication function detecting the error: "send".  Protocol specific error code(s): "10054", "*", "0".  SQLSTATE=08001
+ (SQLNumResultCols[-30081] at ext\PDO_IBM-1.3.6\ibm_driver.c:153) - Invalid query: SELECT 
+        TO_CHAR(a.TGL_SURAT, 'YYYY-MM-DD') AS TGL_SURAT,
+        b.REGION_NM as ID_REGION,
+        concat(' ', VARCHAR_FORMAT(TO_CHAR(a.limit_pagu), '999,999,999,999')) AS LIMIT_PAGU,
+        a.CCY,
+        a.UPLOADED_BY,
+        TO_CHAR(a.UPLOADED_AT, 'YYYY-MM-DD') AS UPLOADED_AT
+        FROM edw.UPLOAD_PAGUKAS_REGION a
+        LEFT JOIN edw.LOOKUP_REGION b ON a.ID_REGION = b.REGION_CD
+ERROR - 2024-05-27 13:21:28 --> Query error: [IBM][CLI Driver] SQL30081N  A communication error has been detected. Communication protocol being used: "TCP/IP".  Communication API being used: "SOCKETS".  Location where the error was detected: "10.0.118.60".  Communication function detecting the error: "send".  Protocol specific error code(s): "10054", "*", "0".  SQLSTATE=08001
+ (SQLNumResultCols[-30081] at ext\PDO_IBM-1.3.6\ibm_driver.c:153) - Invalid query: SELECT 
+        TO_CHAR(a.TGL_SURAT, 'YYYY-MM-DD') AS TGL_SURAT,
+        b.REGION_NM as ID_REGION,
+        concat(' ', VARCHAR_FORMAT(TO_CHAR(a.limit_pagu), '999,999,999,999')) AS LIMIT_PAGU,
+        a.CCY,
+        a.UPLOADED_BY,
+        TO_CHAR(a.UPLOADED_AT, 'YYYY-MM-DD') AS UPLOADED_AT
+        FROM edw.UPLOAD_PAGUKAS_REGION a
+        LEFT JOIN edw.LOOKUP_REGION b ON a.ID_REGION = b.REGION_CD
+ERROR - 2024-05-27 13:22:01 --> Severity: Warning --> oci_execute(): ORA-00942: table or view does not exist C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-05-27 13:22:01 --> Query error: ORA-00942: table or view does not exist - Invalid query: SELECT 
+           A.JENIS ,
+           A.SALDO AS H1,
+           B.SALDO AS H2, 
+           NVL(C.SALDO,0) AS LAST_MONTH
+           FROM EDW.OP_DPK_01_SUM A 
+           LEFT JOIN (SELECT 
+           JENIS ,
+           SALDO
+           FROM EDW.OP_DPK_01_SUM A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+             AND FLAG = 1
+           ) B ON A.JENIS  = B.JENIS
+           LEFT JOIN (SELECT 
+           JENIS , SALDO
+           FROM EDW.OP_DPK_01_SUM  A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1 
+           ) C ON A.JENIS = C.JENIS
+           WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1
+           ORDER BY A.JENIS ASC
+ERROR - 2024-05-27 13:22:01 --> Severity: Warning --> oci_execute(): ORA-00904: &quot;PROCESSING_DT&quot;: invalid identifier C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-05-27 13:22:01 --> Query error: ORA-00904: "PROCESSING_DT": invalid identifier - Invalid query: SELECT TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'YYYY-MM-DD') H_1 , TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD')-1,'YYYY-MM-DD') H_2 , TO_CHAR(ADD_MONTHS(TRUNC(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'), 'MM'),0)-1,'YYYY-MM-DD') ABL , TO_CHAR(add_months(trunc(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'mm'),-1),'YYYYMMDD') LM FROM EDW.LOG_IAM li WHERE JOB_NM = 'OP_LOAN_01' AND JOB_STATUS = 'DONE' 
+ERROR - 2024-05-27 13:27:00 --> Severity: Warning --> oci_execute(): ORA-00942: table or view does not exist C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-05-27 13:27:00 --> Query error: ORA-00942: table or view does not exist - Invalid query: SELECT 
+           A.JENIS ,
+           A.SALDO AS H1,
+           B.SALDO AS H2, 
+           NVL(C.SALDO,0) AS LAST_MONTH
+           FROM EDW.OP_DPK_01_SUM A 
+           LEFT JOIN (SELECT 
+           JENIS ,
+           SALDO
+           FROM EDW.OP_DPK_01_SUM A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+             AND FLAG = 1
+           ) B ON A.JENIS  = B.JENIS
+           LEFT JOIN (SELECT 
+           JENIS , SALDO
+           FROM EDW.OP_DPK_01_SUM  A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1 
+           ) C ON A.JENIS = C.JENIS
+           WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1
+           ORDER BY A.JENIS ASC
+ERROR - 2024-05-27 13:27:00 --> Severity: Warning --> oci_execute(): ORA-00904: &quot;PROCESSING_DT&quot;: invalid identifier C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-05-27 13:27:00 --> Query error: ORA-00904: "PROCESSING_DT": invalid identifier - Invalid query: SELECT TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'YYYY-MM-DD') H_1 , TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD')-1,'YYYY-MM-DD') H_2 , TO_CHAR(ADD_MONTHS(TRUNC(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'), 'MM'),0)-1,'YYYY-MM-DD') ABL , TO_CHAR(add_months(trunc(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'mm'),-1),'YYYYMMDD') LM FROM EDW.LOG_IAM li WHERE JOB_NM = 'OP_LOAN_01' AND JOB_STATUS = 'DONE' 
+ERROR - 2024-05-27 13:27:18 --> Severity: Warning --> oci_execute(): ORA-00942: table or view does not exist C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-05-27 13:27:18 --> Query error: ORA-00942: table or view does not exist - Invalid query: SELECT 
+           A.JENIS ,
+           A.SALDO AS H1,
+           B.SALDO AS H2, 
+           NVL(C.SALDO,0) AS LAST_MONTH
+           FROM EDW.OP_DPK_01_SUM A 
+           LEFT JOIN (SELECT 
+           JENIS ,
+           SALDO
+           FROM EDW.OP_DPK_01_SUM A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+             AND FLAG = 1
+           ) B ON A.JENIS  = B.JENIS
+           LEFT JOIN (SELECT 
+           JENIS , SALDO
+           FROM EDW.OP_DPK_01_SUM  A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1 
+           ) C ON A.JENIS = C.JENIS
+           WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1
+           ORDER BY A.JENIS ASC
+ERROR - 2024-05-27 13:27:18 --> Severity: Warning --> oci_execute(): ORA-00904: &quot;PROCESSING_DT&quot;: invalid identifier C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-05-27 13:27:18 --> Query error: ORA-00904: "PROCESSING_DT": invalid identifier - Invalid query: SELECT TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'YYYY-MM-DD') H_1 , TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD')-1,'YYYY-MM-DD') H_2 , TO_CHAR(ADD_MONTHS(TRUNC(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'), 'MM'),0)-1,'YYYY-MM-DD') ABL , TO_CHAR(add_months(trunc(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'mm'),-1),'YYYYMMDD') LM FROM EDW.LOG_IAM li WHERE JOB_NM = 'OP_LOAN_01' AND JOB_STATUS = 'DONE' 
+ERROR - 2024-05-27 13:34:47 --> Severity: Warning --> oci_execute(): ORA-00942: table or view does not exist C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-05-27 13:34:47 --> Query error: ORA-00942: table or view does not exist - Invalid query: SELECT 
+           A.JENIS ,
+           A.SALDO AS H1,
+           B.SALDO AS H2, 
+           NVL(C.SALDO,0) AS LAST_MONTH
+           FROM EDW.OP_DPK_01_SUM A 
+           LEFT JOIN (SELECT 
+           JENIS ,
+           SALDO
+           FROM EDW.OP_DPK_01_SUM A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+             AND FLAG = 1
+           ) B ON A.JENIS  = B.JENIS
+           LEFT JOIN (SELECT 
+           JENIS , SALDO
+           FROM EDW.OP_DPK_01_SUM  A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1 
+           ) C ON A.JENIS = C.JENIS
+           WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1
+           ORDER BY A.JENIS ASC
+ERROR - 2024-05-27 13:34:48 --> Severity: Warning --> oci_execute(): ORA-00904: &quot;PROCESSING_DT&quot;: invalid identifier C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-05-27 13:34:48 --> Query error: ORA-00904: "PROCESSING_DT": invalid identifier - Invalid query: SELECT TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'YYYY-MM-DD') H_1 , TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD')-1,'YYYY-MM-DD') H_2 , TO_CHAR(ADD_MONTHS(TRUNC(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'), 'MM'),0)-1,'YYYY-MM-DD') ABL , TO_CHAR(add_months(trunc(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'mm'),-1),'YYYYMMDD') LM FROM EDW.LOG_IAM li WHERE JOB_NM = 'OP_LOAN_01' AND JOB_STATUS = 'DONE' 
+ERROR - 2024-05-27 13:41:15 --> Severity: Warning --> Illegal string offset 'tgl_surat' C:\xampp\htdocs\siap-dev\application\models\Model_uploadpagu.php 199
+ERROR - 2024-05-27 13:50:06 --> Query error: [IBM][CLI Driver] SQL30081N  A communication error has been detected. Communication protocol being used: "TCP/IP".  Communication API being used: "SOCKETS".  Location where the error was detected: "10.0.118.60".  Communication function detecting the error: "send".  Protocol specific error code(s): "10054", "*", "0".  SQLSTATE=08001
+ (SQLNumResultCols[-30081] at ext\PDO_IBM-1.3.6\ibm_driver.c:153) - Invalid query: SELECT count(a.id_region) as counter
+        FROM edw.UPLOAD_PAGUKAS_REGION a 
+        WHERE a.id_region = '6' AND a.ccy = 'IDR'
+ERROR - 2024-05-27 13:50:09 --> Query error: [IBM][CLI Driver] SQL30081N  A communication error has been detected. Communication protocol being used: "TCP/IP".  Communication API being used: "SOCKETS".  Location where the error was detected: "10.0.118.60".  Communication function detecting the error: "send".  Protocol specific error code(s): "10054", "*", "0".  SQLSTATE=08001
+ (SQLNumResultCols[-30081] at ext\PDO_IBM-1.3.6\ibm_driver.c:153) - Invalid query: SELECT count(a.id_region) as counter
+        FROM edw.UPLOAD_PAGUKAS_REGION a 
+        WHERE a.id_region = '6' AND a.ccy = 'IDR'
+ERROR - 2024-05-27 13:50:31 --> Severity: Warning --> oci_execute(): ORA-00942: table or view does not exist C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-05-27 13:50:31 --> Query error: ORA-00942: table or view does not exist - Invalid query: SELECT 
+           A.JENIS ,
+           A.SALDO AS H1,
+           B.SALDO AS H2, 
+           NVL(C.SALDO,0) AS LAST_MONTH
+           FROM EDW.OP_DPK_01_SUM A 
+           LEFT JOIN (SELECT 
+           JENIS ,
+           SALDO
+           FROM EDW.OP_DPK_01_SUM A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+             AND FLAG = 1
+           ) B ON A.JENIS  = B.JENIS
+           LEFT JOIN (SELECT 
+           JENIS , SALDO
+           FROM EDW.OP_DPK_01_SUM  A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1 
+           ) C ON A.JENIS = C.JENIS
+           WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1
+           ORDER BY A.JENIS ASC
+ERROR - 2024-05-27 13:50:31 --> Severity: Warning --> oci_execute(): ORA-00904: &quot;PROCESSING_DT&quot;: invalid identifier C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-05-27 13:50:31 --> Query error: ORA-00904: "PROCESSING_DT": invalid identifier - Invalid query: SELECT TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'YYYY-MM-DD') H_1 , TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD')-1,'YYYY-MM-DD') H_2 , TO_CHAR(ADD_MONTHS(TRUNC(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'), 'MM'),0)-1,'YYYY-MM-DD') ABL , TO_CHAR(add_months(trunc(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'mm'),-1),'YYYYMMDD') LM FROM EDW.LOG_IAM li WHERE JOB_NM = 'OP_LOAN_01' AND JOB_STATUS = 'DONE' 
+ERROR - 2024-05-27 13:51:52 --> Severity: Warning --> oci_execute(): ORA-00942: table or view does not exist C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-05-27 13:51:52 --> Query error: ORA-00942: table or view does not exist - Invalid query: SELECT 
+           A.JENIS ,
+           A.SALDO AS H1,
+           B.SALDO AS H2, 
+           NVL(C.SALDO,0) AS LAST_MONTH
+           FROM EDW.OP_DPK_01_SUM A 
+           LEFT JOIN (SELECT 
+           JENIS ,
+           SALDO
+           FROM EDW.OP_DPK_01_SUM A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+             AND FLAG = 1
+           ) B ON A.JENIS  = B.JENIS
+           LEFT JOIN (SELECT 
+           JENIS , SALDO
+           FROM EDW.OP_DPK_01_SUM  A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1 
+           ) C ON A.JENIS = C.JENIS
+           WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1
+           ORDER BY A.JENIS ASC
+ERROR - 2024-05-27 13:51:52 --> Severity: Warning --> oci_execute(): ORA-00904: &quot;PROCESSING_DT&quot;: invalid identifier C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-05-27 13:51:52 --> Query error: ORA-00904: "PROCESSING_DT": invalid identifier - Invalid query: SELECT TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'YYYY-MM-DD') H_1 , TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD')-1,'YYYY-MM-DD') H_2 , TO_CHAR(ADD_MONTHS(TRUNC(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'), 'MM'),0)-1,'YYYY-MM-DD') ABL , TO_CHAR(add_months(trunc(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'mm'),-1),'YYYYMMDD') LM FROM EDW.LOG_IAM li WHERE JOB_NM = 'OP_LOAN_01' AND JOB_STATUS = 'DONE' 

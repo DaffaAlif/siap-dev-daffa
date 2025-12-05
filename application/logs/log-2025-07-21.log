@@ -1,0 +1,156 @@
+ERROR - 2025-07-21 15:38:20 --> Severity: Warning --> oci_execute(): ORA-00942: table or view does not exist C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2025-07-21 15:38:20 --> Query error: ORA-00942: table or view does not exist - Invalid query: SELECT 
+           A.JENIS ,
+           A.SALDO AS H1,
+           B.SALDO AS H2, 
+           NVL(C.SALDO,0) AS LAST_MONTH
+           FROM EDW.OP_DPK_01_SUM A 
+           LEFT JOIN (SELECT 
+           JENIS ,
+           SALDO
+           FROM EDW.OP_DPK_01_SUM A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+             AND FLAG = 1
+           ) B ON A.JENIS  = B.JENIS
+           LEFT JOIN (SELECT 
+           JENIS , SALDO
+           FROM EDW.OP_DPK_01_SUM  A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1 
+           ) C ON A.JENIS = C.JENIS
+           WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1
+           ORDER BY A.JENIS ASC
+ERROR - 2025-07-21 15:38:20 --> Severity: Warning --> oci_execute(): ORA-00904: &quot;PROCESSING_DT&quot;: invalid identifier C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2025-07-21 15:38:20 --> Query error: ORA-00904: "PROCESSING_DT": invalid identifier - Invalid query: SELECT TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'YYYY-MM-DD') H_1 , TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD')-1,'YYYY-MM-DD') H_2 , TO_CHAR(ADD_MONTHS(TRUNC(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'), 'MM'),0)-1,'YYYY-MM-DD') ABL , TO_CHAR(add_months(trunc(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'mm'),-1),'YYYYMMDD') LM FROM EDW.LOG_IAM li WHERE JOB_NM = 'OP_LOAN_01' AND JOB_STATUS = 'DONE' 
+ERROR - 2025-07-21 15:38:30 --> Severity: Warning --> oci_pconnect(): OCI_SUCCESS_WITH_INFO: ORA-28002: the password will expire within 7 days C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 239
+ERROR - 2025-07-21 15:38:57 --> Severity: Warning --> oci_pconnect(): OCI_SUCCESS_WITH_INFO: ORA-28002: the password will expire within 7 days C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 239
+ERROR - 2025-07-21 15:39:52 --> Severity: Warning --> oci_pconnect(): OCI_SUCCESS_WITH_INFO: ORA-28002: the password will expire within 7 days C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 239
+ERROR - 2025-07-21 15:39:52 --> Severity: Notice --> Undefined property: LCRSyariahSetting::$model C:\xampp\htdocs\siap-dev\application\controllers\LCRSyariahSetting.php 92
+ERROR - 2025-07-21 15:39:52 --> Severity: error --> Exception: Call to a member function insertSetting() on null C:\xampp\htdocs\siap-dev\application\controllers\LCRSyariahSetting.php 92
+ERROR - 2025-07-21 15:40:29 --> Severity: Notice --> Undefined property: LCRSyariahSetting::$model_lcr C:\xampp\htdocs\siap-dev\application\controllers\LCRSyariahSetting.php 92
+ERROR - 2025-07-21 15:40:29 --> Severity: error --> Exception: Call to a member function insertSetting() on null C:\xampp\htdocs\siap-dev\application\controllers\LCRSyariahSetting.php 92
+ERROR - 2025-07-21 15:41:28 --> Severity: error --> Exception: Call to undefined method CI_DB_oci8_driver::prepare() C:\xampp\htdocs\siap-dev\application\models\Model_lcr.php 33
+ERROR - 2025-07-21 15:42:40 --> Severity: Warning --> oci_execute(): ORA-01008: not all variables bound C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2025-07-21 15:42:40 --> Query error: ORA-01008: not all variables bound - Invalid query: INSERT INTO lcr_setting (
+            saldo_lps, nasabah_umkm, nasabah_korporasi1, nasabah_korporasi2,
+            dm_org_sim_stabil, dm_org_sim_tdk_stabil, dm_umkm_sim_stabil, dm_umkm_sim_tdk_stabil,
+            dm_cp_op_lps, dm_cp_op_nonlps, dm_cp_nop_lps, dm_cp_nop_nonlps, dm_cp_nonentitas, dm_trade_finance,
+            tb_org_sim_stabil, tb_org_sim_tdk_stabil, tb_umkm_sim_stabil, tb_umkm_sim_tdk_stabil,
+            tb_cp_op_lps, tb_cp_op_nonlps, tb_cp_nop_lps, tb_cp_nop_nonlps, tb_cp_nonentitas, tb_trade_finance,
+            start_date, end_date
+        ) VALUES (
+            :saldo_lps, :nasabah_umkm, :nasabah_korporasi1, :nasabah_korporasi2,
+            :dm_org_sim_stabil, :dm_org_sim_tdk_stabil, :dm_umkm_sim_stabil, :dm_umkm_sim_tdk_stabil,
+            :dm_cp_op_lps, :dm_cp_op_nonlps, :dm_cp_nop_lps, :dm_cp_nop_nonlps, :dm_cp_nonentitas, :dm_trade_finance,
+            :tb_org_sim_stabil, :tb_org_sim_tdk_stabil, :tb_umkm_sim_stabil, :tb_umkm_sim_tdk_stabil,
+            :tb_cp_op_lps, :tb_cp_op_nonlps, :tb_cp_nop_lps, :tb_cp_nop_nonlps, :tb_cp_nonentitas, :tb_trade_finance,
+            :start_date, NULL
+        )
+ERROR - 2025-07-21 15:53:11 --> Severity: Warning --> oci_pconnect(): OCI_SUCCESS_WITH_INFO: ORA-28002: the password will expire within 7 days C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 239
+ERROR - 2025-07-21 15:53:18 --> Severity: Warning --> oci_pconnect(): OCI_SUCCESS_WITH_INFO: ORA-28002: the password will expire within 7 days C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 239
+ERROR - 2025-07-21 15:53:18 --> Severity: Warning --> oci_execute(): ORA-01008: not all variables bound C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2025-07-21 15:53:18 --> Query error: ORA-01008: not all variables bound - Invalid query: INSERT INTO lcr_setting (
+            saldo_lps, nasabah_umkm, nasabah_korporasi1, nasabah_korporasi2,
+            dm_org_sim_stabil, dm_org_sim_tdk_stabil, dm_umkm_sim_stabil, dm_umkm_sim_tdk_stabil,
+            dm_cp_op_lps, dm_cp_op_nonlps, dm_cp_nop_lps, dm_cp_nop_nonlps, dm_cp_nonentitas, dm_trade_finance,
+            tb_org_sim_stabil, tb_org_sim_tdk_stabil, tb_umkm_sim_stabil, tb_umkm_sim_tdk_stabil,
+            tb_cp_op_lps, tb_cp_op_nonlps, tb_cp_nop_lps, tb_cp_nop_nonlps, tb_cp_nonentitas, tb_trade_finance2,
+            start_date, end_date
+        ) VALUES (
+            :saldo_lps, :nasabah_umkm, :nasabah_korporasi1, :nasabah_korporasi2,
+            :dm_org_sim_stabil, :dm_org_sim_tdk_stabil, :dm_umkm_sim_stabil, :dm_umkm_sim_tdk_stabil,
+            :dm_cp_op_lps, :dm_cp_op_nonlps, :dm_cp_nop_lps, :dm_cp_nop_nonlps, :dm_cp_nonentitas, :dm_trade_finance,
+            :tb_org_sim_stabil, :tb_org_sim_tdk_stabil, :tb_umkm_sim_stabil, :tb_umkm_sim_tdk_stabil,
+            :tb_cp_op_lps, :tb_cp_op_nonlps, :tb_cp_nop_lps, :tb_cp_nop_nonlps, :tb_cp_nonentitas, :tb_trade_finance2,
+            :start_date, NULL
+        )
+ERROR - 2025-07-21 16:09:11 --> Severity: error --> Exception: syntax error, unexpected '$stmt' (T_VARIABLE) C:\xampp\htdocs\siap-dev\application\models\Model_lcr.php 69
+ERROR - 2025-07-21 16:12:06 --> Severity: Warning --> oci_pconnect(): OCI_SUCCESS_WITH_INFO: ORA-28002: the password will expire within 7 days C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 239
+ERROR - 2025-07-21 16:12:06 --> Severity: Notice --> Undefined index: finsaldolps C:\xampp\htdocs\siap-dev\application\controllers\LCRSyariahSetting.php 69
+ERROR - 2025-07-21 16:12:06 --> Severity: error --> Exception: Call to undefined method CI_DB_oci8_driver::prepare() C:\xampp\htdocs\siap-dev\application\models\Model_lcr.php 69
+ERROR - 2025-07-21 16:12:34 --> Severity: Warning --> oci_pconnect(): OCI_SUCCESS_WITH_INFO: ORA-28002: the password will expire within 7 days C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 239
+ERROR - 2025-07-21 16:12:34 --> Severity: Notice --> Undefined index: saldo_lps C:\xampp\htdocs\siap-dev\application\controllers\LCRSyariahSetting.php 69
+ERROR - 2025-07-21 16:12:34 --> Severity: error --> Exception: Call to undefined method CI_DB_oci8_driver::prepare() C:\xampp\htdocs\siap-dev\application\models\Model_lcr.php 69
+ERROR - 2025-07-21 16:12:48 --> Severity: error --> Exception: Call to undefined method CI_DB_oci8_driver::prepare() C:\xampp\htdocs\siap-dev\application\models\Model_lcr.php 69
+ERROR - 2025-07-21 16:15:57 --> Severity: Warning --> oci_execute(): ORA-00942: table or view does not exist C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2025-07-21 16:15:57 --> Query error: ORA-00942: table or view does not exist - Invalid query: INSERT INTO "edw"."lcr_setting" ("id_setting", "saldo_lps", "nasabah_umkm", "nasabah_korporasi1", "nasabah_korporasi2", "dm_org_sim_stabil", "dm_org_sim_tdk_stabil", "dm_umkm_sim_stabil", "dm_umkm_sim_tdk_stabil", "dm_cp_op_lps", "dm_cp_op_nonlps", "dm_cp_nop_lps", "dm_cp_nop_nonlps", "dm_trade_finance", "tb_org_sim_stabil", "tb_org_sim_tdk_stabil", "tb_umkm_sim_stabil", "tb_umkm_sim_tdk_stabil", "tb_cp_op_lps", "tb_cp_op_nonlps", "tb_cp_nop_lps", "tb_cp_nop_nonlps", "tb_trade_finance", "start_date") VALUES (202507211615, 1000000000, 'bbb, jjj, kkk, uku', 'jjp, jka, ueha, aheyuq', 'iiooo, huhygde, uhiaj, haygtfdw', 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, '2025-07-21')
+ERROR - 2025-07-21 16:16:56 --> Severity: Warning --> oci_execute(): ORA-00942: table or view does not exist C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2025-07-21 16:16:56 --> Query error: ORA-00942: table or view does not exist - Invalid query: INSERT INTO "edw"."lcr_setting" ("id_setting", "saldo_lps", "nasabah_umkm", "nasabah_korporasi1", "nasabah_korporasi2", "dm_org_sim_stabil", "dm_org_sim_tdk_stabil", "dm_umkm_sim_stabil", "dm_umkm_sim_tdk_stabil", "dm_cp_op_lps", "dm_cp_op_nonlps", "dm_cp_nop_lps", "dm_cp_nop_nonlps", "dm_trade_finance", "tb_org_sim_stabil", "tb_org_sim_tdk_stabil", "tb_umkm_sim_stabil", "tb_umkm_sim_tdk_stabil", "tb_cp_op_lps", "tb_cp_op_nonlps", "tb_cp_nop_lps", "tb_cp_nop_nonlps", "tb_trade_finance", "start_date") VALUES (202507211616, 1000000000, 'bbb, jjj, kkk, uku', 'jjp, jka, ueha, aheyuq', 'iiooo, huhygde, uhiaj, haygtfdw', 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, '2025-07-21')
+ERROR - 2025-07-21 16:18:15 --> Severity: Warning --> oci_execute(): ORA-00942: table or view does not exist C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2025-07-21 16:18:15 --> Query error: ORA-00942: table or view does not exist - Invalid query: INSERT INTO "edw"."lcr_setting" ("id_setting", "saldo_lps", "nasabah_umkm", "nasabah_korporasi1", "nasabah_korporasi2", "dm_org_sim_stabil", "dm_org_sim_tdk_stabil", "dm_umkm_sim_stabil", "dm_umkm_sim_tdk_stabil", "dm_cp_op_lps", "dm_cp_op_nonlps", "dm_cp_nop_lps", "dm_cp_nop_nonlps", "dm_trade_finance", "tb_org_sim_stabil", "tb_org_sim_tdk_stabil", "tb_umkm_sim_stabil", "tb_umkm_sim_tdk_stabil", "tb_cp_op_lps", "tb_cp_op_nonlps", "tb_cp_nop_lps", "tb_cp_nop_nonlps", "tb_trade_finance", "start_date") VALUES (202507211618, 1000000000, 'bbb, jjj, kkk, uku', 'jjp, jka, ueha, aheyuq', 'iiooo, huhygde, uhiaj, haygtfdw', 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, '2025-07-21')
+ERROR - 2025-07-21 16:18:29 --> Severity: Warning --> oci_execute(): ORA-00942: table or view does not exist C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2025-07-21 16:18:29 --> Query error: ORA-00942: table or view does not exist - Invalid query: INSERT INTO "edw"."lcr_setting" ("id_setting", "saldo_lps", "nasabah_umkm", "nasabah_korporasi1", "nasabah_korporasi2", "dm_org_sim_stabil", "dm_org_sim_tdk_stabil", "dm_umkm_sim_stabil", "dm_umkm_sim_tdk_stabil", "dm_cp_op_lps", "dm_cp_op_nonlps", "dm_cp_nop_lps", "dm_cp_nop_nonlps", "dm_trade_finance", "tb_org_sim_stabil", "tb_org_sim_tdk_stabil", "tb_umkm_sim_stabil", "tb_umkm_sim_tdk_stabil", "tb_cp_op_lps", "tb_cp_op_nonlps", "tb_cp_nop_lps", "tb_cp_nop_nonlps", "tb_trade_finance", "start_date") VALUES (202507211618, 1000000000, 'bbb, jjj, kkk, uku', 'jjp, jka, ueha, aheyuq', 'iiooo, huhygde, uhiaj, haygtfdw', 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, '2025-07-21')
+ERROR - 2025-07-21 16:20:12 --> Severity: Warning --> oci_execute(): ORA-00942: table or view does not exist C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2025-07-21 16:20:12 --> Query error: ORA-00942: table or view does not exist - Invalid query: INSERT INTO "edw"."lcr_setting" ("id_setting", "saldo_lps", "nasabah_umkm", "nasabah_korporasi1", "nasabah_korporasi2", "dm_org_sim_stabil", "dm_org_sim_tdk_stabil", "dm_umkm_sim_stabil", "dm_umkm_sim_tdk_stabil", "dm_cp_op_lps", "dm_cp_op_nonlps", "dm_cp_nop_lps", "dm_cp_nop_nonlps", "dm_trade_finance", "tb_org_sim_stabil", "tb_org_sim_tdk_stabil", "tb_umkm_sim_stabil", "tb_umkm_sim_tdk_stabil", "tb_cp_op_lps", "tb_cp_op_nonlps", "tb_cp_nop_lps", "tb_cp_nop_nonlps", "tb_trade_finance", "start_date") VALUES (202507211620, 1000000000, 'bbb, jjj, kkk, uku', 'jjp, jka, ueha, aheyuq', 'iiooo, huhygde, uhiaj, haygtfdw', 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, '2025-07-21')
+ERROR - 2025-07-21 16:20:20 --> Severity: Warning --> oci_execute(): ORA-00942: table or view does not exist C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2025-07-21 16:20:20 --> Query error: ORA-00942: table or view does not exist - Invalid query: INSERT INTO "edw"."lcr_setting" ("id_setting", "saldo_lps", "nasabah_umkm", "nasabah_korporasi1", "nasabah_korporasi2", "dm_org_sim_stabil", "dm_org_sim_tdk_stabil", "dm_umkm_sim_stabil", "dm_umkm_sim_tdk_stabil", "dm_cp_op_lps", "dm_cp_op_nonlps", "dm_cp_nop_lps", "dm_cp_nop_nonlps", "dm_trade_finance", "tb_org_sim_stabil", "tb_org_sim_tdk_stabil", "tb_umkm_sim_stabil", "tb_umkm_sim_tdk_stabil", "tb_cp_op_lps", "tb_cp_op_nonlps", "tb_cp_nop_lps", "tb_cp_nop_nonlps", "tb_trade_finance", "start_date") VALUES (202507211620, 1000000000, 'bbb, jjj, kkk, uku', 'jjp, jka, ueha, aheyuq', 'iiooo, huhygde, uhiaj, haygtfdw', 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, '2025-07-21')
+ERROR - 2025-07-21 16:22:16 --> Severity: Warning --> oci_execute(): ORA-01861: literal does not match format string C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2025-07-21 16:22:16 --> Query error: ORA-01861: literal does not match format string - Invalid query: INSERT INTO "EDW"."LCR_SETTING" ("ID_SETTING", "SALDO_LPS", "NASABAH_UMKM", "NASABAH_KORPORASI1", "NASABAH_KORPORASI2", "DM_ORG_SIM_STABIL", "DM_ORG_SIM_TDK_STABIL", "DM_UMKM_SIM_STABIL", "DM_UMKM_SIM_TDK_STABIL", "DM_CP_OP_LPS", "DM_CP_OP_NONLPS", "DM_CP_NOP_LPS", "DM_CP_NOP_NONLPS", "DM_TRADE_FINANCE", "TB_ORG_SIM_STABIL", "TB_ORG_SIM_TDK_STABIL", "TB_UMKM_SIM_STABIL", "TB_UMKM_SIM_TDK_STABIL", "TB_CP_OP_LPS", "TB_CP_OP_NONLPS", "TB_CP_NOP_LPS", "TB_CP_NOP_NONLPS", "TB_TRADE_FINANCE", "START_DATE") VALUES (202507211622, 1000000000, 'bbb, jjj, kkk, uku', 'jjp, jka, ueha, aheyuq', 'iiooo, huhygde, uhiaj, haygtfdw', 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, '2025-07-21')
+ERROR - 2025-07-21 16:23:55 --> Severity: Warning --> oci_execute(): ORA-01861: literal does not match format string C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2025-07-21 16:23:55 --> Query error: ORA-01861: literal does not match format string - Invalid query: INSERT INTO "EDW"."LCR_SETTING" ("ID_SETTING", "SALDO_LPS", "NASABAH_UMKM", "NASABAH_KORPORASI1", "NASABAH_KORPORASI2", "DM_ORG_SIM_STABIL", "DM_ORG_SIM_TDK_STABIL", "DM_UMKM_SIM_STABIL", "DM_UMKM_SIM_TDK_STABIL", "DM_CP_OP_LPS", "DM_CP_OP_NONLPS", "DM_CP_NOP_LPS", "DM_CP_NOP_NONLPS", "DM_TRADE_FINANCE", "TB_ORG_SIM_STABIL", "TB_ORG_SIM_TDK_STABIL", "TB_UMKM_SIM_STABIL", "TB_UMKM_SIM_TDK_STABIL", "TB_CP_OP_LPS", "TB_CP_OP_NONLPS", "TB_CP_NOP_LPS", "TB_CP_NOP_NONLPS", "TB_TRADE_FINANCE", "START_DATE") VALUES (202507211623, 1000000000, 'bbb, jjj, kkk, uku', 'jjp, jka, ueha, aheyuq', 'iiooo, huhygde, uhiaj, haygtfdw', 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, '2025-Jul-21')
+ERROR - 2025-07-21 16:26:06 --> Severity: Warning --> oci_execute(): ORA-01861: literal does not match format string C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2025-07-21 16:26:06 --> Query error: ORA-01861: literal does not match format string - Invalid query: INSERT INTO "EDW"."LCR_SETTING" ("ID_SETTING", "SALDO_LPS", "NASABAH_UMKM", "NASABAH_KORPORASI1", "NASABAH_KORPORASI2", "DM_ORG_SIM_STABIL", "DM_ORG_SIM_TDK_STABIL", "DM_UMKM_SIM_STABIL", "DM_UMKM_SIM_TDK_STABIL", "DM_CP_OP_LPS", "DM_CP_OP_NONLPS", "DM_CP_NOP_LPS", "DM_CP_NOP_NONLPS", "DM_TRADE_FINANCE", "TB_ORG_SIM_STABIL", "TB_ORG_SIM_TDK_STABIL", "TB_UMKM_SIM_STABIL", "TB_UMKM_SIM_TDK_STABIL", "TB_CP_OP_LPS", "TB_CP_OP_NONLPS", "TB_CP_NOP_LPS", "TB_CP_NOP_NONLPS", "TB_TRADE_FINANCE", "START_DATE") VALUES (202507211626, 1000000000, 'bbb, jjj, kkk, uku', 'jjp, jka, ueha, aheyuq', 'iiooo, huhygde, uhiaj, haygtfdw', 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, '2025202520252025-JulJul-2121')
+ERROR - 2025-07-21 16:26:33 --> Severity: Notice --> A non well formed numeric value encountered C:\xampp\htdocs\siap-dev\application\models\Model_lcr.php 93
+ERROR - 2025-07-21 16:26:33 --> Severity: Warning --> oci_execute(): ORA-01861: literal does not match format string C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2025-07-21 16:26:33 --> Query error: ORA-01861: literal does not match format string - Invalid query: INSERT INTO "EDW"."LCR_SETTING" ("ID_SETTING", "SALDO_LPS", "NASABAH_UMKM", "NASABAH_KORPORASI1", "NASABAH_KORPORASI2", "DM_ORG_SIM_STABIL", "DM_ORG_SIM_TDK_STABIL", "DM_UMKM_SIM_STABIL", "DM_UMKM_SIM_TDK_STABIL", "DM_CP_OP_LPS", "DM_CP_OP_NONLPS", "DM_CP_NOP_LPS", "DM_CP_NOP_NONLPS", "DM_TRADE_FINANCE", "TB_ORG_SIM_STABIL", "TB_ORG_SIM_TDK_STABIL", "TB_UMKM_SIM_STABIL", "TB_UMKM_SIM_TDK_STABIL", "TB_CP_OP_LPS", "TB_CP_OP_NONLPS", "TB_CP_NOP_LPS", "TB_CP_NOP_NONLPS", "TB_TRADE_FINANCE", "START_DATE") VALUES (202507211626, 1000000000, 'bbb, jjj, kkk, uku', 'jjp, jka, ueha, aheyuq', 'iiooo, huhygde, uhiaj, haygtfdw', 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, '1970-Jan-01')
+ERROR - 2025-07-21 16:26:54 --> Severity: Warning --> oci_execute(): ORA-01861: literal does not match format string C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2025-07-21 16:26:54 --> Query error: ORA-01861: literal does not match format string - Invalid query: INSERT INTO "EDW"."LCR_SETTING" ("ID_SETTING", "SALDO_LPS", "NASABAH_UMKM", "NASABAH_KORPORASI1", "NASABAH_KORPORASI2", "DM_ORG_SIM_STABIL", "DM_ORG_SIM_TDK_STABIL", "DM_UMKM_SIM_STABIL", "DM_UMKM_SIM_TDK_STABIL", "DM_CP_OP_LPS", "DM_CP_OP_NONLPS", "DM_CP_NOP_LPS", "DM_CP_NOP_NONLPS", "DM_TRADE_FINANCE", "TB_ORG_SIM_STABIL", "TB_ORG_SIM_TDK_STABIL", "TB_UMKM_SIM_STABIL", "TB_UMKM_SIM_TDK_STABIL", "TB_CP_OP_LPS", "TB_CP_OP_NONLPS", "TB_CP_NOP_LPS", "TB_CP_NOP_NONLPS", "TB_TRADE_FINANCE", "START_DATE") VALUES (202507211626, 1000000000, 'bbb, jjj, kkk, uku', 'jjp, jka, ueha, aheyuq', 'iiooo, huhygde, uhiaj, haygtfdw', 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, '2025-Jul-21')
+ERROR - 2025-07-21 16:30:00 --> Severity: Warning --> oci_execute(): ORA-01008: not all variables bound C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2025-07-21 16:30:00 --> Query error: ORA-01008: not all variables bound - Invalid query: INSERT INTO EDW.LCR_SETTING (
+                ID_SETTING,
+                SALDO_LPS,
+                NASABAH_UMKM,
+                NASABAH_KORPORASI1,
+                NASABAH_KORPORASI2,
+                DM_ORG_SIM_STABIL,
+                DM_ORG_SIM_TDK_STABIL,
+                DM_UMKM_SIM_STABIL,
+                DM_UMKM_SIM_TDK_STABIL,
+                DM_CP_OP_LPS,
+                DM_CP_OP_NONLPS,
+                DM_CP_NOP_LPS,
+                DM_CP_NOP_NONLPS,
+                DM_TRADE_FINANCE,
+                TB_ORG_SIM_STABIL,
+                TB_ORG_SIM_TDK_STABIL,
+                TB_UMKM_SIM_STABIL,
+                TB_UMKM_SIM_TDK_STABIL,
+                TB_CP_OP_LPS,
+                TB_CP_OP_NONLPS,
+                TB_CP_NOP_LPS,
+                TB_CP_NOP_NONLPS,
+                TB_TRADE_FINANCE,
+                START_DATE
+            ) VALUES (
+                :id_setting,
+                :saldo_lps,
+                :nasabah_umkm,
+                :nasabah_korporasi1,
+                :nasabah_korporasi2,
+                :dm_org_sim_stabil,
+                :dm_org_sim_tdk_stabil,
+                :dm_umkm_sim_stabil,
+                :dm_umkm_sim_tdk_stabil,
+                :dm_cp_op_lps,
+                :dm_cp_op_nonlps,
+                :dm_cp_nop_lps,
+                :dm_cp_nop_nonlps,
+                :dm_trade_finance,
+                :tb_org_sim_stabil,
+                :tb_org_sim_tdk_stabil,
+                :tb_umkm_sim_stabil,
+                :tb_umkm_sim_tdk_stabil,
+                :tb_cp_op_lps,
+                :tb_cp_op_nonlps,
+                :tb_cp_nop_lps,
+                :tb_cp_nop_nonlps,
+                :tb_trade_finance,
+                TO_DATE(:start_date, 'YYYY-MM-DD')
+            )
+ERROR - 2025-07-21 16:41:47 --> Severity: Warning --> oci_pconnect(): OCI_SUCCESS_WITH_INFO: ORA-28002: the password will expire within 7 days C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 239
+ERROR - 2025-07-21 16:41:47 --> Severity: Warning --> oci_execute(): ORA-01861: literal does not match format string C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2025-07-21 16:41:47 --> Query error: ORA-01861: literal does not match format string - Invalid query: INSERT INTO "EDW"."LCR_SETTING" ("ID_SETTING", "SALDO_LPS", "NASABAH_UMKM", "NASABAH_KORPORASI1", "NASABAH_KORPORASI2", "DM_ORG_SIM_STABIL", "DM_ORG_SIM_TDK_STABIL", "DM_UMKM_SIM_STABIL", "DM_UMKM_SIM_TDK_STABIL", "DM_CP_OP_LPS", "DM_CP_OP_NONLPS", "DM_CP_NOP_LPS", "DM_CP_NOP_NONLPS", "DM_TRADE_FINANCE", "TB_ORG_SIM_STABIL", "TB_ORG_SIM_TDK_STABIL", "TB_UMKM_SIM_STABIL", "TB_UMKM_SIM_TDK_STABIL", "TB_CP_OP_LPS", "TB_CP_OP_NONLPS", "TB_CP_NOP_LPS", "TB_CP_NOP_NONLPS", "TB_TRADE_FINANCE", "START_DATE") VALUES (202507211641, 1000000000, 'bbb, jjj, kkk, uku', 'jjp, jka, ueha, aheyuq', 'iiooo, huhygde, uhiaj, haygtfdw', 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, '2025-Jul-21')
+ERROR - 2025-07-21 16:42:39 --> Severity: Warning --> oci_pconnect(): OCI_SUCCESS_WITH_INFO: ORA-28002: the password will expire within 7 days C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 239
+ERROR - 2025-07-21 16:42:39 --> Severity: Warning --> oci_execute(): ORA-01861: literal does not match format string C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2025-07-21 16:42:39 --> Query error: ORA-01861: literal does not match format string - Invalid query: INSERT INTO "EDW"."LCR_SETTING" ("ID_SETTING", "SALDO_LPS", "NASABAH_UMKM", "NASABAH_KORPORASI1", "NASABAH_KORPORASI2", "DM_ORG_SIM_STABIL", "DM_ORG_SIM_TDK_STABIL", "DM_UMKM_SIM_STABIL", "DM_UMKM_SIM_TDK_STABIL", "DM_CP_OP_LPS", "DM_CP_OP_NONLPS", "DM_CP_NOP_LPS", "DM_CP_NOP_NONLPS", "DM_TRADE_FINANCE", "TB_ORG_SIM_STABIL", "TB_ORG_SIM_TDK_STABIL", "TB_UMKM_SIM_STABIL", "TB_UMKM_SIM_TDK_STABIL", "TB_CP_OP_LPS", "TB_CP_OP_NONLPS", "TB_CP_NOP_LPS", "TB_CP_NOP_NONLPS", "TB_TRADE_FINANCE", "START_DATE") VALUES (202507211642, 1000000000, 'bbb, jjj, kkk, uku', 'jjp, jka, ueha, aheyuq', 'iiooo, huhygde, uhiaj, haygtfdw', 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, '2025-07-21')
+ERROR - 2025-07-21 16:50:18 --> Severity: Warning --> oci_pconnect(): OCI_SUCCESS_WITH_INFO: ORA-28002: the password will expire within 7 days C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 239
+ERROR - 2025-07-21 16:52:07 --> Severity: Warning --> oci_pconnect(): OCI_SUCCESS_WITH_INFO: ORA-28002: the password will expire within 7 days C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 239

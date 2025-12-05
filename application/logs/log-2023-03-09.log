@@ -1,0 +1,134 @@
+ERROR - 2023-03-09 08:31:50 --> 404 Page Not Found: Error/index
+ERROR - 2023-03-09 09:37:29 --> 404 Page Not Found: Error/index
+ERROR - 2023-03-09 10:04:15 --> Severity: Warning --> Division by zero /var/www/html/iam/application/controllers/DashboardLoan.php 108
+ERROR - 2023-03-09 10:04:15 --> Severity: Warning --> Division by zero /var/www/html/iam/application/controllers/DashboardLoan.php 119
+ERROR - 2023-03-09 10:45:24 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-09 10:45:24 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-09 10:45:24 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-09 10:55:44 --> Severity: Warning --> oci_execute(): ORA-00942: table or view does not exist /var/www/html/iam/system/database/drivers/oci8/oci8_driver.php 287
+ERROR - 2023-03-09 10:55:44 --> Query error: ORA-00942: table or view does not exist - Invalid query: SELECT 'YTD' TGL, STATUS , SUM(JUMLAHPENGAJUAN) PLAFON FROM EDW.WISE_TBL_PEMBIAYAAN WHERE 
+TGLAPLIKASI >= '2023-01-01' AND TGLAPLIKASI <= '2023-03-08'
+GROUP BY STATUS
+ERROR - 2023-03-09 10:56:23 --> Severity: Notice --> Trying to get property 'status' of non-object /var/www/html/iam/application/views/chart/dash_loan.php 125
+ERROR - 2023-03-09 10:56:23 --> Severity: Notice --> Trying to get property 'status' of non-object /var/www/html/iam/application/views/chart/dash_loan.php 125
+ERROR - 2023-03-09 10:56:23 --> Severity: Notice --> Trying to get property 'status' of non-object /var/www/html/iam/application/views/chart/dash_loan.php 125
+ERROR - 2023-03-09 10:57:00 --> Severity: Notice --> Trying to get property 'STATUS' of non-object /var/www/html/iam/application/views/chart/dash_loan.php 125
+ERROR - 2023-03-09 10:57:00 --> Severity: Notice --> Trying to get property 'STATUS' of non-object /var/www/html/iam/application/views/chart/dash_loan.php 125
+ERROR - 2023-03-09 10:57:00 --> Severity: Notice --> Trying to get property 'STATUS' of non-object /var/www/html/iam/application/views/chart/dash_loan.php 125
+ERROR - 2023-03-09 11:00:35 --> Severity: Notice --> Undefined property: stdClass::$PLAFOM /var/www/html/iam/application/views/chart/dash_loan.php 125
+ERROR - 2023-03-09 11:00:35 --> Severity: Notice --> Undefined property: stdClass::$PLAFOM /var/www/html/iam/application/views/chart/dash_loan.php 125
+ERROR - 2023-03-09 11:00:35 --> Severity: Notice --> Undefined property: stdClass::$PLAFOM /var/www/html/iam/application/views/chart/dash_loan.php 125
+ERROR - 2023-03-09 11:41:55 --> Severity: Notice --> Trying to get property 'STATUS' of non-object /var/www/html/iam/application/controllers/DashboardLoan.php 74
+ERROR - 2023-03-09 11:42:21 --> Severity: error --> Exception: syntax error, unexpected ')' /var/www/html/iam/application/controllers/DashboardLoan.php 75
+ERROR - 2023-03-09 11:42:24 --> Severity: Compile Error --> 'break' not in the 'loop' or 'switch' context /var/www/html/iam/application/controllers/DashboardLoan.php 75
+ERROR - 2023-03-09 11:43:36 --> Severity: Notice --> Undefined variable: color /var/www/html/iam/application/controllers/DashboardLoan.php 75
+ERROR - 2023-03-09 11:46:35 --> Severity: Warning --> Invalid argument supplied for foreach() /var/www/html/iam/application/views/chart/dash_loan.php 124
+ERROR - 2023-03-09 11:49:12 --> 404 Page Not Found: Error/index
+ERROR - 2023-03-09 11:56:56 --> 404 Page Not Found: Error/index
+ERROR - 2023-03-09 12:07:23 --> 404 Page Not Found: Error/index
+ERROR - 2023-03-09 13:39:11 --> Severity: Notice --> Trying to get property 'KOLEKTIBILITAS' of non-object /var/www/html/iam/application/views/chart/dash_loan.php 158
+ERROR - 2023-03-09 13:39:11 --> Severity: Notice --> Trying to get property 'OS' of non-object /var/www/html/iam/application/views/chart/dash_loan.php 160
+ERROR - 2023-03-09 13:39:11 --> Severity: Notice --> Trying to get property 'KOLEKTIBILITAS' of non-object /var/www/html/iam/application/views/chart/dash_loan.php 158
+ERROR - 2023-03-09 13:39:11 --> Severity: Notice --> Trying to get property 'OS' of non-object /var/www/html/iam/application/views/chart/dash_loan.php 160
+ERROR - 2023-03-09 13:39:11 --> Severity: Notice --> Trying to get property 'KOLEKTIBILITAS' of non-object /var/www/html/iam/application/views/chart/dash_loan.php 158
+ERROR - 2023-03-09 13:39:11 --> Severity: Notice --> Trying to get property 'OS' of non-object /var/www/html/iam/application/views/chart/dash_loan.php 160
+ERROR - 2023-03-09 13:39:11 --> Severity: Notice --> Trying to get property 'KOLEKTIBILITAS' of non-object /var/www/html/iam/application/views/chart/dash_loan.php 158
+ERROR - 2023-03-09 13:39:11 --> Severity: Notice --> Trying to get property 'OS' of non-object /var/www/html/iam/application/views/chart/dash_loan.php 160
+ERROR - 2023-03-09 13:39:11 --> Severity: Notice --> Trying to get property 'KOLEKTIBILITAS' of non-object /var/www/html/iam/application/views/chart/dash_loan.php 158
+ERROR - 2023-03-09 13:39:11 --> Severity: Notice --> Trying to get property 'OS' of non-object /var/www/html/iam/application/views/chart/dash_loan.php 160
+ERROR - 2023-03-09 13:39:11 --> Severity: Notice --> Trying to get property 'KOLEKTIBILITAS' of non-object /var/www/html/iam/application/views/chart/dash_loan.php 158
+ERROR - 2023-03-09 13:39:11 --> Severity: Notice --> Trying to get property 'OS' of non-object /var/www/html/iam/application/views/chart/dash_loan.php 160
+ERROR - 2023-03-09 13:39:11 --> Severity: Notice --> Trying to get property 'KOLEKTIBILITAS' of non-object /var/www/html/iam/application/views/chart/dash_loan.php 158
+ERROR - 2023-03-09 13:39:11 --> Severity: Notice --> Trying to get property 'OS' of non-object /var/www/html/iam/application/views/chart/dash_loan.php 160
+ERROR - 2023-03-09 13:39:11 --> Severity: Notice --> Trying to get property 'KOLEKTIBILITAS' of non-object /var/www/html/iam/application/views/chart/dash_loan.php 158
+ERROR - 2023-03-09 13:39:11 --> Severity: Notice --> Trying to get property 'OS' of non-object /var/www/html/iam/application/views/chart/dash_loan.php 160
+ERROR - 2023-03-09 13:39:11 --> Severity: Notice --> Trying to get property 'KOLEKTIBILITAS' of non-object /var/www/html/iam/application/views/chart/dash_loan.php 158
+ERROR - 2023-03-09 13:39:11 --> Severity: Notice --> Trying to get property 'OS' of non-object /var/www/html/iam/application/views/chart/dash_loan.php 160
+ERROR - 2023-03-09 13:39:11 --> Severity: Notice --> Trying to get property 'KOLEKTIBILITAS' of non-object /var/www/html/iam/application/views/chart/dash_loan.php 158
+ERROR - 2023-03-09 13:39:11 --> Severity: Notice --> Trying to get property 'OS' of non-object /var/www/html/iam/application/views/chart/dash_loan.php 160
+ERROR - 2023-03-09 13:39:11 --> Severity: Notice --> Trying to get property 'KOLEKTIBILITAS' of non-object /var/www/html/iam/application/views/chart/dash_loan.php 158
+ERROR - 2023-03-09 13:39:11 --> Severity: Notice --> Trying to get property 'OS' of non-object /var/www/html/iam/application/views/chart/dash_loan.php 160
+ERROR - 2023-03-09 13:39:11 --> Severity: Notice --> Trying to get property 'KOLEKTIBILITAS' of non-object /var/www/html/iam/application/views/chart/dash_loan.php 158
+ERROR - 2023-03-09 13:39:11 --> Severity: Notice --> Trying to get property 'OS' of non-object /var/www/html/iam/application/views/chart/dash_loan.php 160
+ERROR - 2023-03-09 14:09:56 --> Severity: error --> Exception: syntax error, unexpected ',' /var/www/html/iam/application/views/chart/dash_loan.php 146
+ERROR - 2023-03-09 14:10:24 --> Severity: error --> Exception: syntax error, unexpected ',' /var/www/html/iam/application/views/chart/dash_loan.php 146
+ERROR - 2023-03-09 14:10:25 --> Severity: error --> Exception: syntax error, unexpected ',' /var/www/html/iam/application/views/chart/dash_loan.php 146
+ERROR - 2023-03-09 14:10:41 --> Severity: Warning --> join(): Invalid arguments passed /var/www/html/iam/application/views/chart/dash_loan.php 146
+ERROR - 2023-03-09 14:10:41 --> Severity: Warning --> join(): Invalid arguments passed /var/www/html/iam/application/views/chart/dash_loan.php 146
+ERROR - 2023-03-09 14:10:41 --> Severity: Warning --> join(): Invalid arguments passed /var/www/html/iam/application/views/chart/dash_loan.php 146
+ERROR - 2023-03-09 14:10:41 --> Severity: Warning --> join(): Invalid arguments passed /var/www/html/iam/application/views/chart/dash_loan.php 146
+ERROR - 2023-03-09 14:10:41 --> Severity: Warning --> join(): Invalid arguments passed /var/www/html/iam/application/views/chart/dash_loan.php 146
+ERROR - 2023-03-09 14:11:36 --> Severity: Warning --> join(): Invalid arguments passed /var/www/html/iam/application/views/chart/dash_loan.php 146
+ERROR - 2023-03-09 14:11:53 --> Severity: Warning --> join(): Invalid arguments passed /var/www/html/iam/application/views/chart/dash_loan.php 146
+ERROR - 2023-03-09 14:11:53 --> Severity: Warning --> join(): Invalid arguments passed /var/www/html/iam/application/views/chart/dash_loan.php 146
+ERROR - 2023-03-09 14:11:53 --> Severity: Warning --> join(): Invalid arguments passed /var/www/html/iam/application/views/chart/dash_loan.php 146
+ERROR - 2023-03-09 14:11:53 --> Severity: Warning --> join(): Invalid arguments passed /var/www/html/iam/application/views/chart/dash_loan.php 146
+ERROR - 2023-03-09 14:11:53 --> Severity: Warning --> join(): Invalid arguments passed /var/www/html/iam/application/views/chart/dash_loan.php 146
+ERROR - 2023-03-09 14:11:55 --> Severity: Warning --> join(): Invalid arguments passed /var/www/html/iam/application/views/chart/dash_loan.php 146
+ERROR - 2023-03-09 14:11:55 --> Severity: Warning --> join(): Invalid arguments passed /var/www/html/iam/application/views/chart/dash_loan.php 146
+ERROR - 2023-03-09 14:11:55 --> Severity: Warning --> join(): Invalid arguments passed /var/www/html/iam/application/views/chart/dash_loan.php 146
+ERROR - 2023-03-09 14:11:55 --> Severity: Warning --> join(): Invalid arguments passed /var/www/html/iam/application/views/chart/dash_loan.php 146
+ERROR - 2023-03-09 14:11:55 --> Severity: Warning --> join(): Invalid arguments passed /var/www/html/iam/application/views/chart/dash_loan.php 146
+ERROR - 2023-03-09 14:26:39 --> 404 Page Not Found: Error/index
+ERROR - 2023-03-09 14:37:08 --> 404 Page Not Found: Assets/login
+ERROR - 2023-03-09 14:37:20 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-09 14:37:21 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-09 14:37:21 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-09 14:37:26 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-09 14:37:26 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-09 14:37:27 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-09 14:38:01 --> 404 Page Not Found: Error/index
+ERROR - 2023-03-09 15:30:50 --> 404 Page Not Found: Error/index
+ERROR - 2023-03-09 17:15:39 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-09 17:15:39 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-09 17:15:39 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-09 17:15:39 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-09 17:15:39 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-09 17:15:39 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-09 17:15:39 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-09 17:15:39 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-09 17:15:39 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-09 17:15:39 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-09 17:15:39 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-09 17:15:39 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-09 17:15:39 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-09 17:15:39 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-09 17:15:39 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-09 17:15:39 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-09 17:15:39 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-09 17:15:39 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-09 17:15:39 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-09 17:15:39 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-09 17:15:39 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-09 17:15:39 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-09 17:15:39 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-09 17:15:39 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-09 17:16:13 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-09 17:16:13 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-09 17:16:13 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-09 17:16:13 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-09 17:16:13 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-09 17:16:13 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-09 17:16:13 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-09 17:16:13 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-09 17:16:13 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-09 17:16:13 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-09 17:16:13 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-09 17:16:13 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-09 17:16:13 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-09 17:16:13 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-09 17:16:13 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-09 17:16:13 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-09 17:16:13 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-09 17:16:13 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-09 17:16:13 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-09 17:16:13 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-09 17:16:13 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-09 17:16:13 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-09 17:16:13 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-09 17:16:13 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-09 17:18:41 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-09 17:18:41 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-09 17:18:41 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-09 17:22:48 --> 404 Page Not Found: Perubahan_kol/index
+ERROR - 2023-03-09 17:23:21 --> 404 Page Not Found: Error/index

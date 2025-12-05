@@ -1,0 +1,231 @@
+ERROR - 2023-02-27 09:44:54 --> 404 Page Not Found: Error/index
+ERROR - 2023-02-27 09:46:35 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-27 09:46:35 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-27 09:46:35 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-27 09:46:35 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-27 09:46:35 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-27 09:46:35 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-27 09:46:35 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-27 09:46:35 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-27 09:46:35 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-27 09:46:35 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-27 09:46:35 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-27 09:46:35 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-27 09:46:35 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-27 09:46:35 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-27 09:46:35 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-27 09:46:35 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-27 09:46:35 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-27 09:46:35 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-27 09:46:35 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-27 09:46:35 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-27 09:46:35 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-27 09:46:35 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-27 09:46:35 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-27 09:46:35 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-27 09:46:46 --> 404 Page Not Found: Error/index
+ERROR - 2023-02-27 11:43:57 --> 404 Page Not Found: Error/index
+ERROR - 2023-02-27 11:55:19 --> Severity: error --> Exception: /var/www/html/iam/application/models/Model_users.php exists, but doesn't declare class Model_users /var/www/html/iam/system/core/Loader.php 341
+ERROR - 2023-02-27 11:57:40 --> Severity: Warning --> oci_execute(): ORA-00942: table or view does not exist /var/www/html/iam/system/database/drivers/oci8/oci8_driver.php 287
+ERROR - 2023-02-27 11:57:40 --> Query error: ORA-00942: table or view does not exist - Invalid query: SELECT AS_OF_DT AS TANGGAL,DIVISI,KOL_FROM , KOL_TO ,SUM(SISA_POKOK_FROM) SISA_POKOK_FROM,SUM(SISA_POKOK_TO) SISA_POKOK_TO,SUM(JUMLAH_REK) JUMLAH_REK FROM EDW.OP_UPDOWN_KOL WHERE AS_OF_DT = TO_DATE('2023-02-26','YYYY-MM-DD') AND DIVISI !='-1'
+GROUP BY AS_OF_DT,DIVISI,KOL_FROM , KOL_TO
+ERROR - 2023-02-27 11:59:57 --> 404 Page Not Found: Error/index
+ERROR - 2023-02-27 12:03:48 --> Severity: Warning --> oci_execute(): ORA-00942: table or view does not exist /var/www/html/iam/system/database/drivers/oci8/oci8_driver.php 287
+ERROR - 2023-02-27 12:03:48 --> Query error: ORA-00942: table or view does not exist - Invalid query: SELECT AS_OF_DT AS TANGGAL,DIVISI,KOL_FROM , KOL_TO ,SUM(SISA_POKOK_FROM) SISA_POKOK_FROM,SUM(SISA_POKOK_TO) SISA_POKOK_TO,SUM(JUMLAH_REK) JUMLAH_REK FROM EDW.OP_UPDOWN_KOL WHERE AS_OF_DT = TO_DATE('2023-02-26','YYYY-MM-DD') AND DIVISI !='-1'
+GROUP BY AS_OF_DT,DIVISI,KOL_FROM , KOL_TO
+ERROR - 2023-02-27 12:09:19 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-27 12:09:19 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-27 12:09:19 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-27 12:09:19 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-27 12:09:19 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-27 12:09:19 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-27 12:09:19 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-27 12:09:19 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-27 12:09:19 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-27 12:09:19 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-27 12:09:19 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-27 12:09:19 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-27 12:09:19 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-27 12:09:19 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-27 12:09:19 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-27 12:09:19 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-27 12:09:19 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-27 12:09:19 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-27 12:09:19 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-27 12:09:19 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-27 12:09:19 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-27 12:09:19 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-27 12:09:19 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-27 12:09:19 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-27 14:06:16 --> 404 Page Not Found: Dtl_perub_kol_cif/list
+ERROR - 2023-02-27 14:06:16 --> 404 Page Not Found: Dtl_perub_kol_cif/assets
+ERROR - 2023-02-27 14:06:16 --> 404 Page Not Found: Dtl_perub_kol_cif/assets
+ERROR - 2023-02-27 14:06:16 --> 404 Page Not Found: Dtl_perub_kol_cif/assets
+ERROR - 2023-02-27 14:06:16 --> 404 Page Not Found: Dtl_perub_kol_cif/assets
+ERROR - 2023-02-27 14:06:16 --> 404 Page Not Found: Dtl_perub_kol_cif/assets
+ERROR - 2023-02-27 14:06:16 --> 404 Page Not Found: Dtl_perub_kol_cif/assets
+ERROR - 2023-02-27 14:06:16 --> 404 Page Not Found: Dtl_perub_kol_cif/assets
+ERROR - 2023-02-27 14:06:16 --> 404 Page Not Found: Dtl_perub_kol_cif/assets
+ERROR - 2023-02-27 14:06:16 --> 404 Page Not Found: Dtl_perub_kol_cif/assets
+ERROR - 2023-02-27 14:06:16 --> 404 Page Not Found: Dtl_perub_kol_cif/assets
+ERROR - 2023-02-27 14:06:16 --> 404 Page Not Found: Dtl_perub_kol_cif/assets
+ERROR - 2023-02-27 14:06:16 --> 404 Page Not Found: Dtl_perub_kol_cif/assets
+ERROR - 2023-02-27 14:06:16 --> 404 Page Not Found: Dtl_perub_kol_cif/assets
+ERROR - 2023-02-27 14:06:16 --> 404 Page Not Found: Dtl_perub_kol_cif/assets
+ERROR - 2023-02-27 14:06:16 --> 404 Page Not Found: Dtl_perub_kol_cif/assets
+ERROR - 2023-02-27 14:06:16 --> 404 Page Not Found: Dtl_perub_kol_cif/assets
+ERROR - 2023-02-27 14:07:12 --> 404 Page Not Found: Dtl_perub_kol_cif/list
+ERROR - 2023-02-27 14:07:12 --> 404 Page Not Found: Dtl_perub_kol_cif/assets
+ERROR - 2023-02-27 14:07:12 --> 404 Page Not Found: Dtl_perub_kol_cif/assets
+ERROR - 2023-02-27 14:07:12 --> 404 Page Not Found: Dtl_perub_kol_cif/assets
+ERROR - 2023-02-27 14:07:12 --> 404 Page Not Found: Dtl_perub_kol_cif/assets
+ERROR - 2023-02-27 14:07:12 --> 404 Page Not Found: Dtl_perub_kol_cif/assets
+ERROR - 2023-02-27 14:07:12 --> 404 Page Not Found: Dtl_perub_kol_cif/assets
+ERROR - 2023-02-27 14:07:12 --> 404 Page Not Found: Dtl_perub_kol_cif/assets
+ERROR - 2023-02-27 14:07:12 --> 404 Page Not Found: Dtl_perub_kol_cif/assets
+ERROR - 2023-02-27 14:07:12 --> 404 Page Not Found: Dtl_perub_kol_cif/assets
+ERROR - 2023-02-27 14:07:12 --> 404 Page Not Found: Dtl_perub_kol_cif/assets
+ERROR - 2023-02-27 14:07:12 --> 404 Page Not Found: Dtl_perub_kol_cif/assets
+ERROR - 2023-02-27 14:07:12 --> 404 Page Not Found: Dtl_perub_kol_cif/assets
+ERROR - 2023-02-27 14:07:12 --> 404 Page Not Found: Dtl_perub_kol_cif/assets
+ERROR - 2023-02-27 14:07:12 --> 404 Page Not Found: Dtl_perub_kol_cif/assets
+ERROR - 2023-02-27 14:07:12 --> 404 Page Not Found: Dtl_perub_kol_cif/assets
+ERROR - 2023-02-27 14:07:15 --> 404 Page Not Found: Dtl_perub_kol_cif/index
+ERROR - 2023-02-27 14:07:15 --> 404 Page Not Found: Dtl_perub_kol_cif/assets
+ERROR - 2023-02-27 14:07:15 --> 404 Page Not Found: Dtl_perub_kol_cif/assets
+ERROR - 2023-02-27 14:07:15 --> 404 Page Not Found: Dtl_perub_kol_cif/assets
+ERROR - 2023-02-27 14:07:15 --> 404 Page Not Found: Dtl_perub_kol_cif/assets
+ERROR - 2023-02-27 14:07:15 --> 404 Page Not Found: Dtl_perub_kol_cif/assets
+ERROR - 2023-02-27 14:07:15 --> 404 Page Not Found: Dtl_perub_kol_cif/assets
+ERROR - 2023-02-27 14:07:15 --> 404 Page Not Found: Dtl_perub_kol_cif/assets
+ERROR - 2023-02-27 14:07:15 --> 404 Page Not Found: Dtl_perub_kol_cif/assets
+ERROR - 2023-02-27 14:07:15 --> 404 Page Not Found: Dtl_perub_kol_cif/assets
+ERROR - 2023-02-27 14:07:15 --> 404 Page Not Found: Dtl_perub_kol_cif/assets
+ERROR - 2023-02-27 14:07:15 --> 404 Page Not Found: Dtl_perub_kol_cif/assets
+ERROR - 2023-02-27 14:07:15 --> 404 Page Not Found: Dtl_perub_kol_cif/assets
+ERROR - 2023-02-27 14:07:15 --> 404 Page Not Found: Dtl_perub_kol_cif/assets
+ERROR - 2023-02-27 14:07:15 --> 404 Page Not Found: Dtl_perub_kol_cif/assets
+ERROR - 2023-02-27 14:07:19 --> 404 Page Not Found: Dtl_perub_kol_cif/index
+ERROR - 2023-02-27 14:07:19 --> 404 Page Not Found: Dtl_perub_kol_cif/assets
+ERROR - 2023-02-27 14:07:19 --> 404 Page Not Found: Dtl_perub_kol_cif/assets
+ERROR - 2023-02-27 14:07:19 --> 404 Page Not Found: Dtl_perub_kol_cif/assets
+ERROR - 2023-02-27 14:07:19 --> 404 Page Not Found: Dtl_perub_kol_cif/assets
+ERROR - 2023-02-27 14:07:19 --> 404 Page Not Found: Dtl_perub_kol_cif/assets
+ERROR - 2023-02-27 14:07:19 --> 404 Page Not Found: Dtl_perub_kol_cif/assets
+ERROR - 2023-02-27 14:07:19 --> 404 Page Not Found: Dtl_perub_kol_cif/assets
+ERROR - 2023-02-27 14:07:19 --> 404 Page Not Found: Dtl_perub_kol_cif/assets
+ERROR - 2023-02-27 14:07:19 --> 404 Page Not Found: Dtl_perub_kol_cif/assets
+ERROR - 2023-02-27 14:07:19 --> 404 Page Not Found: Dtl_perub_kol_cif/assets
+ERROR - 2023-02-27 14:07:19 --> 404 Page Not Found: Dtl_perub_kol_cif/assets
+ERROR - 2023-02-27 14:07:19 --> 404 Page Not Found: Dtl_perub_kol_cif/assets
+ERROR - 2023-02-27 14:07:19 --> 404 Page Not Found: Dtl_perub_kol_cif/assets
+ERROR - 2023-02-27 14:07:19 --> 404 Page Not Found: Dtl_perub_kol_cif/assets
+ERROR - 2023-02-27 14:07:31 --> 404 Page Not Found: Dtl_perub_kol_cif/list
+ERROR - 2023-02-27 14:07:31 --> 404 Page Not Found: Dtl_perub_kol_cif/assets
+ERROR - 2023-02-27 14:07:31 --> 404 Page Not Found: Dtl_perub_kol_cif/assets
+ERROR - 2023-02-27 14:07:31 --> 404 Page Not Found: Dtl_perub_kol_cif/assets
+ERROR - 2023-02-27 14:07:31 --> 404 Page Not Found: Dtl_perub_kol_cif/assets
+ERROR - 2023-02-27 14:07:31 --> 404 Page Not Found: Dtl_perub_kol_cif/assets
+ERROR - 2023-02-27 14:07:31 --> 404 Page Not Found: Dtl_perub_kol_cif/assets
+ERROR - 2023-02-27 14:07:31 --> 404 Page Not Found: Dtl_perub_kol_cif/assets
+ERROR - 2023-02-27 14:07:31 --> 404 Page Not Found: Dtl_perub_kol_cif/assets
+ERROR - 2023-02-27 14:07:31 --> 404 Page Not Found: Dtl_perub_kol_cif/assets
+ERROR - 2023-02-27 14:07:31 --> 404 Page Not Found: Dtl_perub_kol_cif/assets
+ERROR - 2023-02-27 14:07:31 --> 404 Page Not Found: Dtl_perub_kol_cif/assets
+ERROR - 2023-02-27 14:07:31 --> 404 Page Not Found: Dtl_perub_kol_cif/assets
+ERROR - 2023-02-27 14:07:31 --> 404 Page Not Found: Dtl_perub_kol_cif/assets
+ERROR - 2023-02-27 14:07:31 --> 404 Page Not Found: Dtl_perub_kol_cif/assets
+ERROR - 2023-02-27 14:07:37 --> 404 Page Not Found: Dtl_perub_kol_cif/index
+ERROR - 2023-02-27 14:07:37 --> 404 Page Not Found: Dtl_perub_kol_cif/assets
+ERROR - 2023-02-27 14:07:37 --> 404 Page Not Found: Dtl_perub_kol_cif/assets
+ERROR - 2023-02-27 14:07:37 --> 404 Page Not Found: Dtl_perub_kol_cif/assets
+ERROR - 2023-02-27 14:07:37 --> 404 Page Not Found: Dtl_perub_kol_cif/assets
+ERROR - 2023-02-27 14:07:37 --> 404 Page Not Found: Dtl_perub_kol_cif/assets
+ERROR - 2023-02-27 14:07:37 --> 404 Page Not Found: Dtl_perub_kol_cif/assets
+ERROR - 2023-02-27 14:07:37 --> 404 Page Not Found: Dtl_perub_kol_cif/assets
+ERROR - 2023-02-27 14:07:37 --> 404 Page Not Found: Dtl_perub_kol_cif/assets
+ERROR - 2023-02-27 14:07:37 --> 404 Page Not Found: Dtl_perub_kol_cif/assets
+ERROR - 2023-02-27 14:07:37 --> 404 Page Not Found: Dtl_perub_kol_cif/assets
+ERROR - 2023-02-27 14:07:37 --> 404 Page Not Found: Dtl_perub_kol_cif/assets
+ERROR - 2023-02-27 14:07:37 --> 404 Page Not Found: Dtl_perub_kol_cif/assets
+ERROR - 2023-02-27 14:07:37 --> 404 Page Not Found: Dtl_perub_kol_cif/assets
+ERROR - 2023-02-27 14:07:37 --> 404 Page Not Found: Dtl_perub_kol_cif/assets
+ERROR - 2023-02-27 14:07:38 --> 404 Page Not Found: Dtl_perub_kol_cif/index
+ERROR - 2023-02-27 14:07:38 --> 404 Page Not Found: Dtl_perub_kol_cif/assets
+ERROR - 2023-02-27 14:07:38 --> 404 Page Not Found: Dtl_perub_kol_cif/assets
+ERROR - 2023-02-27 14:07:38 --> 404 Page Not Found: Dtl_perub_kol_cif/assets
+ERROR - 2023-02-27 14:07:38 --> 404 Page Not Found: Dtl_perub_kol_cif/assets
+ERROR - 2023-02-27 14:07:38 --> 404 Page Not Found: Dtl_perub_kol_cif/assets
+ERROR - 2023-02-27 14:07:38 --> 404 Page Not Found: Dtl_perub_kol_cif/assets
+ERROR - 2023-02-27 14:07:38 --> 404 Page Not Found: Dtl_perub_kol_cif/assets
+ERROR - 2023-02-27 14:07:38 --> 404 Page Not Found: Dtl_perub_kol_cif/assets
+ERROR - 2023-02-27 14:07:38 --> 404 Page Not Found: Dtl_perub_kol_cif/assets
+ERROR - 2023-02-27 14:07:38 --> 404 Page Not Found: Dtl_perub_kol_cif/assets
+ERROR - 2023-02-27 14:07:38 --> 404 Page Not Found: Dtl_perub_kol_cif/assets
+ERROR - 2023-02-27 14:07:38 --> 404 Page Not Found: Dtl_perub_kol_cif/assets
+ERROR - 2023-02-27 14:07:38 --> 404 Page Not Found: Dtl_perub_kol_cif/assets
+ERROR - 2023-02-27 14:07:38 --> 404 Page Not Found: Dtl_perub_kol_cif/assets
+ERROR - 2023-02-27 14:07:39 --> 404 Page Not Found: Dtl_perub_kol_cif/assets
+ERROR - 2023-02-27 14:07:53 --> 404 Page Not Found: Dtl_perub_kol_cif/list
+ERROR - 2023-02-27 14:07:53 --> 404 Page Not Found: Dtl_perub_kol_cif/assets
+ERROR - 2023-02-27 14:07:53 --> 404 Page Not Found: Dtl_perub_kol_cif/assets
+ERROR - 2023-02-27 14:07:53 --> 404 Page Not Found: Dtl_perub_kol_cif/assets
+ERROR - 2023-02-27 14:07:53 --> 404 Page Not Found: Dtl_perub_kol_cif/assets
+ERROR - 2023-02-27 14:07:53 --> 404 Page Not Found: Dtl_perub_kol_cif/assets
+ERROR - 2023-02-27 14:07:53 --> 404 Page Not Found: Dtl_perub_kol_cif/assets
+ERROR - 2023-02-27 14:07:53 --> 404 Page Not Found: Dtl_perub_kol_cif/assets
+ERROR - 2023-02-27 14:07:53 --> 404 Page Not Found: Dtl_perub_kol_cif/assets
+ERROR - 2023-02-27 14:07:53 --> 404 Page Not Found: Dtl_perub_kol_cif/assets
+ERROR - 2023-02-27 14:07:53 --> 404 Page Not Found: Dtl_perub_kol_cif/assets
+ERROR - 2023-02-27 14:07:53 --> 404 Page Not Found: Dtl_perub_kol_cif/assets
+ERROR - 2023-02-27 14:07:53 --> 404 Page Not Found: Dtl_perub_kol_cif/assets
+ERROR - 2023-02-27 14:07:53 --> 404 Page Not Found: Dtl_perub_kol_cif/assets
+ERROR - 2023-02-27 14:07:53 --> 404 Page Not Found: Dtl_perub_kol_cif/assets
+ERROR - 2023-02-27 14:09:22 --> 404 Page Not Found: Dtl_perub_kol_cif/list
+ERROR - 2023-02-27 14:09:22 --> 404 Page Not Found: Dtl_perub_kol_cif/assets
+ERROR - 2023-02-27 14:09:22 --> 404 Page Not Found: Dtl_perub_kol_cif/assets
+ERROR - 2023-02-27 14:09:22 --> 404 Page Not Found: Dtl_perub_kol_cif/assets
+ERROR - 2023-02-27 14:09:22 --> 404 Page Not Found: Dtl_perub_kol_cif/assets
+ERROR - 2023-02-27 14:09:22 --> 404 Page Not Found: Dtl_perub_kol_cif/assets
+ERROR - 2023-02-27 14:09:22 --> 404 Page Not Found: Dtl_perub_kol_cif/assets
+ERROR - 2023-02-27 14:09:22 --> 404 Page Not Found: Dtl_perub_kol_cif/assets
+ERROR - 2023-02-27 14:09:22 --> 404 Page Not Found: Dtl_perub_kol_cif/assets
+ERROR - 2023-02-27 14:09:22 --> 404 Page Not Found: Dtl_perub_kol_cif/assets
+ERROR - 2023-02-27 14:09:22 --> 404 Page Not Found: Dtl_perub_kol_cif/assets
+ERROR - 2023-02-27 14:09:22 --> 404 Page Not Found: Dtl_perub_kol_cif/assets
+ERROR - 2023-02-27 14:09:22 --> 404 Page Not Found: Dtl_perub_kol_cif/assets
+ERROR - 2023-02-27 14:09:22 --> 404 Page Not Found: Dtl_perub_kol_cif/assets
+ERROR - 2023-02-27 14:09:22 --> 404 Page Not Found: Dtl_perub_kol_cif/assets
+ERROR - 2023-02-27 14:41:50 --> Severity: Warning --> oci_execute(): ORA-00904: &quot;A&quot;.&quot;SUB_BRANCH_CD&quot;: invalid identifier /var/www/html/iam/system/database/drivers/oci8/oci8_driver.php 287
+ERROR - 2023-02-27 14:41:50 --> Query error: ORA-00904: "A"."SUB_BRANCH_CD": invalid identifier - Invalid query: SELECT TO_CHAR(AS_OF_DT,'YYYY-MM-DD') AS TANGGAL,
+BRANCH_CD ||':'||b.CABANGBSI_DESK CAPEM ,
+b.AREABSI ||':'||b.AREABSI_DESK AREA , 
+b.REGIONBSI_NUMBER ||':'||b.REGIONBSI_DESK REGIONAL ,
+DIVISI,KOL_FROM , KOL_TO ,SUM(SISA_POKOK_FROM) SISA_POKOK_FROM,SUM(SISA_POKOK_TO) SISA_POKOK_TO,SUM(JUMLAH_REK) JUMLAH_REK 
+FROM EDW.OP_UPDOWN_KOL A LEFT JOIN EDW.REF_CABANG_DDM B  
+ON A.BRANCH_CD = B.CABANGBSI 
+WHERE AS_OF_DT = TO_DATE('2023-02-26','YYYY-MM-DD') AND DIVISI !='-1'  AND a.REGION_CD = '1'   AND a.SUB_BRANCH_CD = 'ID0018029'   AND ROWNUM <= 100  
+GROUP BY AS_OF_DT,DIVISI,BRANCH_CD,AREABSI,AREABSI_DESK,REGIONBSI_NUMBER,REGIONBSI_DESK,B.CABANGBSI_DESK,KOL_FROM , KOL_TO
+
+ERROR - 2023-02-27 14:42:11 --> Severity: Warning --> oci_execute(): ORA-00904: &quot;A&quot;.&quot;REGION_CD&quot;: invalid identifier /var/www/html/iam/system/database/drivers/oci8/oci8_driver.php 287
+ERROR - 2023-02-27 14:42:11 --> Query error: ORA-00904: "A"."REGION_CD": invalid identifier - Invalid query: SELECT TO_CHAR(AS_OF_DT,'YYYY-MM-DD') AS TANGGAL,
+BRANCH_CD ||':'||b.CABANGBSI_DESK CAPEM ,
+b.AREABSI ||':'||b.AREABSI_DESK AREA , 
+b.REGIONBSI_NUMBER ||':'||b.REGIONBSI_DESK REGIONAL ,
+DIVISI,KOL_FROM , KOL_TO ,SUM(SISA_POKOK_FROM) SISA_POKOK_FROM,SUM(SISA_POKOK_TO) SISA_POKOK_TO,SUM(JUMLAH_REK) JUMLAH_REK 
+FROM EDW.OP_UPDOWN_KOL A LEFT JOIN EDW.REF_CABANG_DDM B  
+ON A.BRANCH_CD = B.CABANGBSI 
+WHERE AS_OF_DT = TO_DATE('2023-02-26','YYYY-MM-DD') AND DIVISI !='-1'  AND a.REGION_CD = '1'     AND ROWNUM <= 100  
+GROUP BY AS_OF_DT,DIVISI,BRANCH_CD,AREABSI,AREABSI_DESK,REGIONBSI_NUMBER,REGIONBSI_DESK,B.CABANGBSI_DESK,KOL_FROM , KOL_TO
+
+ERROR - 2023-02-27 14:47:44 --> Severity: Warning --> oci_execute(): ORA-00904: &quot;ECOSECTOR_DESC&quot;: invalid identifier /var/www/html/iam/system/database/drivers/oci8/oci8_driver.php 287
+ERROR - 2023-02-27 14:47:44 --> Query error: ORA-00904: "ECOSECTOR_DESC": invalid identifier - Invalid query: SELECT
+TO_CHAR(AS_OF_DT,'YYYY-MM-DD') AS TANGGAL,
+BRANCH_CD ||':'||b.CABANGBSI_DESK CAPEM ,
+b.AREABSI ||':'||b.AREABSI_DESK AREA , 
+b.REGIONBSI_NUMBER ||':'||b.REGIONBSI_DESK REGIONAL ,
+DIVISI_CD , ECOSECTOR_DESC ,CIF_NO , FULLNAME , KOL_EOM , KOL_LATEST ,
+POKOK_AWAL , SISA_POKOK , TUNGGAKAN_POKOK , TUNGGAKAN_MARGIN 
+FROM EDW.OP_KOL_DETAIL A LEFT JOIN EDW.REF_CABANG_DDM B  
+ON A.BRANCH_CD = B.CABANGBSI 
+WHERE AS_OF_DT = TO_DATE('2023-02-26','YYYY-MM-DD') AND DIVISI_CD !='-1'  AND b.REGIONBSI_NUMBER = '6'   AND b.AREABSI = 'ID0019017'   AND ROWNUM <= 100  

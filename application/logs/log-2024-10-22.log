@@ -1,0 +1,132 @@
+ERROR - 2024-10-22 09:02:45 --> Severity: Warning --> oci_execute(): ORA-00920: invalid relational operator C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-10-22 09:02:45 --> Query error: ORA-00920: invalid relational operator - Invalid query: SELECT BRANCH_NM FROM edw.LOOKUP_BRANCH a where ID001001 
+ERROR - 2024-10-22 09:03:32 --> Severity: Warning --> oci_execute(): ORA-00920: invalid relational operator C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-10-22 09:03:32 --> Query error: ORA-00920: invalid relational operator - Invalid query: SELECT BRANCH_NM FROM edw.LOOKUP_BRANCH where ID001001 
+ERROR - 2024-10-22 09:05:01 --> Query error: [IBM][CLI Driver][DB2/AIX64] SQL0104N  An unexpected token "END-OF-STATEMENT" was found following "RANCH where ID001001".  Expected tokens may include:  "<interval_qualifier>".  SQLSTATE=42601
+ (SQLNumResultCols[-104] at ext\PDO_IBM-1.3.6\ibm_driver.c:153) - Invalid query: SELECT BRANCH_NM FROM edw.LOOKUP_BRANCH where ID001001 
+ERROR - 2024-10-22 09:05:38 --> Query error: [IBM][CLI Driver][DB2/AIX64] SQL0104N  An unexpected token "END-OF-STATEMENT" was found following "RANCH where ID001001".  Expected tokens may include:  "<interval_qualifier>".  SQLSTATE=42601
+ (SQLNumResultCols[-104] at ext\PDO_IBM-1.3.6\ibm_driver.c:153) - Invalid query: SELECT BRANCH_NM FROM edw.LOOKUP_BRANCH where ID001001 
+ERROR - 2024-10-22 09:06:45 --> Severity: error --> Exception: Object of class CI_DB_pdo_result could not be converted to string C:\xampp\htdocs\siap-dev\application\controllers\Migrasi.php 33
+ERROR - 2024-10-22 09:16:40 --> Severity: Notice --> Undefined variable: branchcd C:\xampp\htdocs\siap-dev\application\views\componen\v_migrasi.php 119
+ERROR - 2024-10-22 09:19:53 --> Severity: error --> Exception: Object of class CI_DB_pdo_result could not be converted to string C:\xampp\htdocs\siap-dev\application\controllers\Migrasi.php 36
+ERROR - 2024-10-22 09:22:16 --> Severity: Warning --> oci_execute(): ORA-00942: table or view does not exist C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-10-22 09:22:16 --> Query error: ORA-00942: table or view does not exist - Invalid query: SELECT 
+           A.JENIS ,
+           A.SALDO AS H1,
+           B.SALDO AS H2, 
+           NVL(C.SALDO,0) AS LAST_MONTH
+           FROM EDW.OP_DPK_01_SUM A 
+           LEFT JOIN (SELECT 
+           JENIS ,
+           SALDO
+           FROM EDW.OP_DPK_01_SUM A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+             AND FLAG = 1
+           ) B ON A.JENIS  = B.JENIS
+           LEFT JOIN (SELECT 
+           JENIS , SALDO
+           FROM EDW.OP_DPK_01_SUM  A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1 
+           ) C ON A.JENIS = C.JENIS
+           WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1
+           ORDER BY A.JENIS ASC
+ERROR - 2024-10-22 09:22:16 --> Severity: Warning --> oci_execute(): ORA-00904: &quot;PROCESSING_DT&quot;: invalid identifier C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-10-22 09:22:16 --> Query error: ORA-00904: "PROCESSING_DT": invalid identifier - Invalid query: SELECT TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'YYYY-MM-DD') H_1 , TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD')-1,'YYYY-MM-DD') H_2 , TO_CHAR(ADD_MONTHS(TRUNC(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'), 'MM'),0)-1,'YYYY-MM-DD') ABL , TO_CHAR(add_months(trunc(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'mm'),-1),'YYYYMMDD') LM FROM EDW.LOG_IAM li WHERE JOB_NM = 'OP_LOAN_01' AND JOB_STATUS = 'DONE' 
+ERROR - 2024-10-22 09:24:51 --> Severity: error --> Exception: Object of class CI_DB_oci8_result could not be converted to string C:\xampp\htdocs\siap-dev\application\controllers\Migrasi.php 38
+ERROR - 2024-10-22 09:37:02 --> Severity: Notice --> Undefined variable: db C:\xampp\htdocs\siap-dev\application\models\Model_branch.php 79
+ERROR - 2024-10-22 09:37:02 --> Severity: error --> Exception: Call to a member function database_fetch_assoc() on null C:\xampp\htdocs\siap-dev\application\models\Model_branch.php 79
+ERROR - 2024-10-22 09:40:48 --> Severity: Notice --> Undefined index: BRANCH_NM C:\xampp\htdocs\siap-dev\application\controllers\Migrasi.php 39
+ERROR - 2024-10-22 09:52:45 --> Severity: error --> Exception: Object of class CI_DB_oci8_result could not be converted to string C:\xampp\htdocs\siap-dev\application\controllers\Migrasi.php 38
+ERROR - 2024-10-22 09:55:46 --> Severity: Notice --> Trying to get property 'BRANCH_NM' of non-object C:\xampp\htdocs\siap-dev\application\models\Model_branch.php 89
+ERROR - 2024-10-22 09:56:05 --> Severity: Notice --> Trying to get property 'BRANCH_NM' of non-object C:\xampp\htdocs\siap-dev\application\models\Model_branch.php 89
+ERROR - 2024-10-22 09:56:34 --> Severity: Notice --> Undefined index: BRANCH_NM C:\xampp\htdocs\siap-dev\application\models\Model_branch.php 89
+ERROR - 2024-10-22 09:57:22 --> Severity: Notice --> Undefined index: BRANCH_NM C:\xampp\htdocs\siap-dev\application\models\Model_branch.php 90
+ERROR - 2024-10-22 09:57:48 --> Severity: Notice --> Undefined index: BRANCH_NM C:\xampp\htdocs\siap-dev\application\models\Model_branch.php 90
+ERROR - 2024-10-22 09:58:15 --> Severity: error --> Exception: Cannot use object of type stdClass as array C:\xampp\htdocs\siap-dev\application\models\Model_branch.php 90
+ERROR - 2024-10-22 10:56:32 --> Severity: Warning --> oci_execute(): ORA-00942: table or view does not exist C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-10-22 10:56:32 --> Query error: ORA-00942: table or view does not exist - Invalid query: SELECT 
+           A.JENIS ,
+           A.SALDO AS H1,
+           B.SALDO AS H2, 
+           NVL(C.SALDO,0) AS LAST_MONTH
+           FROM EDW.OP_DPK_01_SUM A 
+           LEFT JOIN (SELECT 
+           JENIS ,
+           SALDO
+           FROM EDW.OP_DPK_01_SUM A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+             AND FLAG = 1
+           ) B ON A.JENIS  = B.JENIS
+           LEFT JOIN (SELECT 
+           JENIS , SALDO
+           FROM EDW.OP_DPK_01_SUM  A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1 
+           ) C ON A.JENIS = C.JENIS
+           WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1
+           ORDER BY A.JENIS ASC
+ERROR - 2024-10-22 10:56:32 --> Severity: Warning --> oci_execute(): ORA-00904: &quot;PROCESSING_DT&quot;: invalid identifier C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-10-22 10:56:32 --> Query error: ORA-00904: "PROCESSING_DT": invalid identifier - Invalid query: SELECT TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'YYYY-MM-DD') H_1 , TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD')-1,'YYYY-MM-DD') H_2 , TO_CHAR(ADD_MONTHS(TRUNC(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'), 'MM'),0)-1,'YYYY-MM-DD') ABL , TO_CHAR(add_months(trunc(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'mm'),-1),'YYYYMMDD') LM FROM EDW.LOG_IAM li WHERE JOB_NM = 'OP_LOAN_01' AND JOB_STATUS = 'DONE' 
+ERROR - 2024-10-22 11:01:19 --> 404 Page Not Found: Assets/login
+ERROR - 2024-10-22 11:05:25 --> 404 Page Not Found: Assets/login
+ERROR - 2024-10-22 11:17:14 --> Severity: error --> Exception: C:\xampp\htdocs\siap-dev\application\models/Model_migrasi.php exists, but doesn't declare class Model_migrasi C:\xampp\htdocs\siap-dev\system\core\Loader.php 341
+ERROR - 2024-10-22 11:17:54 --> Severity: error --> Exception: C:\xampp\htdocs\siap-dev\application\models/Model_migrasi.php exists, but doesn't declare class Model_migrasi C:\xampp\htdocs\siap-dev\system\core\Loader.php 341
+ERROR - 2024-10-22 11:23:25 --> Severity: error --> Exception: Cannot use object of type stdClass as array C:\xampp\htdocs\siap-dev\application\controllers\Migrasi.php 47
+ERROR - 2024-10-22 11:23:37 --> Severity: error --> Exception: Cannot use object of type stdClass as array C:\xampp\htdocs\siap-dev\application\controllers\Migrasi.php 47
+ERROR - 2024-10-22 11:23:58 --> Severity: error --> Exception: Cannot use object of type stdClass as array C:\xampp\htdocs\siap-dev\application\controllers\Migrasi.php 47
+ERROR - 2024-10-22 11:24:38 --> Severity: Warning --> Illegal string offset 'REGION_CD' C:\xampp\htdocs\siap-dev\application\controllers\Migrasi.php 48
+ERROR - 2024-10-22 11:24:38 --> Severity: Warning --> Illegal string offset 'REGION_CD' C:\xampp\htdocs\siap-dev\application\controllers\Migrasi.php 48
+ERROR - 2024-10-22 11:24:38 --> Severity: Warning --> Illegal string offset 'REGION_CD' C:\xampp\htdocs\siap-dev\application\controllers\Migrasi.php 48
+ERROR - 2024-10-22 11:24:38 --> Severity: Warning --> Illegal string offset 'REGION_CD' C:\xampp\htdocs\siap-dev\application\controllers\Migrasi.php 48
+ERROR - 2024-10-22 11:25:12 --> Severity: error --> Exception: Cannot use object of type stdClass as array C:\xampp\htdocs\siap-dev\application\controllers\Migrasi.php 48
+ERROR - 2024-10-22 11:25:28 --> Severity: error --> Exception: Call to undefined method stdClass::result() C:\xampp\htdocs\siap-dev\application\controllers\Migrasi.php 46
+ERROR - 2024-10-22 11:50:48 --> Severity: Notice --> Undefined variable: branchcd C:\xampp\htdocs\siap-dev\application\models\Model_migrasi.php 22
+ERROR - 2024-10-22 11:50:48 --> Severity: Warning --> oci_execute(): ORA-00917: missing comma C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-10-22 11:50:48 --> Query error: ORA-00917: missing comma - Invalid query: INSERT INTO usman.SIAP_USERS (ID, NAME, EMAIL, IMAGE, PASSWORD,ROLE_ID, IS_ACTIVE, DATE_CREATED. DIVISI, BRANCH_CD, ROLE, INPUTTER, START_DT, USER_TYPE, END_DT)
+VALUES ('343', RANU PIRMANSYAH,ranu.pirmansyah@bankbsi.co.id, 'default.jpg', ,2,1,TO_DATE(TO_CHAR(SYSDATE, 'YYYY-MM-DD HH24:MI:SS'), 'YYYY-MM-DD HH24:MI:SS'), 'CABANG',, , , TO_DATE(TO_CHAR(SYSDATE, 'YYYY-MM-DD'), 'YYYY-MM-DD'), 'CABANG', TO_DATE(TO_CHAR(SYSDATE, 'YYYY-MM-DD'), 'YYYY-MM-DD')+365)
+ERROR - 2024-10-22 11:51:12 --> Severity: Warning --> oci_execute(): ORA-00917: missing comma C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-10-22 11:51:12 --> Query error: ORA-00917: missing comma - Invalid query: INSERT INTO usman.SIAP_USERS (ID, NAME, EMAIL, IMAGE, PASSWORD,ROLE_ID, IS_ACTIVE, DATE_CREATED. DIVISI, BRANCH_CD, ROLE, INPUTTER, START_DT, USER_TYPE, END_DT)
+VALUES ('343', RANU PIRMANSYAH,ranu.pirmansyah@bankbsi.co.id, 'default.jpg', ,2,1,TO_DATE(TO_CHAR(SYSDATE, 'YYYY-MM-DD HH24:MI:SS'), 'YYYY-MM-DD HH24:MI:SS'), 'CABANG',ID0010002, , , TO_DATE(TO_CHAR(SYSDATE, 'YYYY-MM-DD'), 'YYYY-MM-DD'), 'CABANG', TO_DATE(TO_CHAR(SYSDATE, 'YYYY-MM-DD'), 'YYYY-MM-DD')+365)
+ERROR - 2024-10-22 11:54:24 --> Severity: Warning --> oci_execute(): ORA-00917: missing comma C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-10-22 11:54:24 --> Query error: ORA-00917: missing comma - Invalid query: INSERT INTO usman.SIAP_USERS (ID, NAME, EMAIL, IMAGE, PASSWORD,ROLE_ID, IS_ACTIVE, DATE_CREATED. DIVISI, BRANCH_CD, ROLE, INPUTTER, START_DT, USER_TYPE, END_DT)
+VALUES ('343', RANU PIRMANSYAH,ranu.pirmansyah@bankbsi.co.id, 'default.jpg',NULL,2,1,TO_DATE(TO_CHAR(SYSDATE, 'YYYY-MM-DD HH24:MI:SS'), 'YYYY-MM-DD HH24:MI:SS'), 'CABANG',ID0010002,NULL, NULL, TO_DATE(TO_CHAR(SYSDATE, 'YYYY-MM-DD'), 'YYYY-MM-DD'), 'CABANG', TO_DATE(TO_CHAR(SYSDATE, 'YYYY-MM-DD'), 'YYYY-MM-DD')+365)
+ERROR - 2024-10-22 13:03:41 --> Severity: Warning --> oci_execute(): ORA-00913: too many values C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-10-22 13:03:41 --> Query error: ORA-00913: too many values - Invalid query: INSERT INTO usman.SIAP_USERS (ID, NAME, EMAIL, IMAGE, PASSWORD,ROLE_ID, IS_ACTIVE, DATE_CREATED. DIVISI, BRANCH_CD, ROLE, INPUTTER, START_DT, USER_TYPE, END_DT)
+VALUES ('343', 'RANU PIRMANSYAH','ranu.pirmansyah@bankbsi.co.id', 'default.jpg',NULL,2,1,TO_DATE(TO_CHAR(SYSDATE, 'YYYY-MM-DD HH24:MI:SS'), 'YYYY-MM-DD HH24:MI:SS'), 'CABANG','ID0010002',NULL, NULL, TO_DATE(TO_CHAR(SYSDATE, 'YYYY-MM-DD'), 'YYYY-MM-DD'), 'CABANG', TO_DATE(TO_CHAR(SYSDATE, 'YYYY-MM-DD'), 'YYYY-MM-DD')+365)
+ERROR - 2024-10-22 13:05:44 --> Severity: Warning --> oci_execute(): ORA-00913: too many values C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-10-22 13:05:44 --> Query error: ORA-00913: too many values - Invalid query: INSERT INTO usman.SIAP_USERS (ID, NAME, EMAIL, IMAGE, PASSWORD,ROLE_ID, IS_ACTIVE, DATE_CREATED. DIVISI, BRANCH_CD, ROLE, INPUTTER, START_DT, USER_TYPE, END_DT)
+VALUES ('343', 'RANU PIRMANSYAH','ranu.pirmansyah@bankbsi.co.id', 'default.jpg',NULL,2,1,TO_DATE(TO_CHAR(SYSDATE, 'YYYY-MM-DD HH24:MI:SS'), 'YYYY-MM-DD HH24:MI:SS'), 'CABANG','ID0010002',NULL, NULL, TO_DATE(TO_CHAR(SYSDATE, 'YYYY-MM-DD'), 'YYYY-MM-DD'), 'CABANG', TO_DATE(TO_CHAR(SYSDATE, 'YYYY-MM-DD'), 'YYYY-MM-DD')+365)
+ERROR - 2024-10-22 13:06:56 --> Severity: Warning --> oci_execute(): ORA-00913: too many values C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-10-22 13:06:56 --> Query error: ORA-00913: too many values - Invalid query: INSERT INTO usman.SIAP_USERS (ID, NAME, EMAIL, IMAGE, PASSWORD, ROLE_ID, IS_ACTIVE, DATE_CREATED. DIVISI, BRANCH_CD, ROLE, INPUTTER, START_DT, USER_TYPE, END_DT)
+VALUES ('343', 'RANU PIRMANSYAH','ranu.pirmansyah@bankbsi.co.id', 'default.jpg',NULL,2,1,TO_DATE(TO_CHAR(SYSDATE, 'YYYY-MM-DD HH24:MI:SS'), 'YYYY-MM-DD HH24:MI:SS'), 'CABANG','ID0010002',NULL, NULL, TO_DATE(TO_CHAR(SYSDATE, 'YYYY-MM-DD'), 'YYYY-MM-DD'), 'CABANG', TO_DATE(TO_CHAR(SYSDATE, 'YYYY-MM-DD'), 'YYYY-MM-DD')+365)
+ERROR - 2024-10-22 13:16:32 --> Severity: Warning --> oci_execute(): ORA-00913: too many values C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-10-22 13:16:32 --> Query error: ORA-00913: too many values - Invalid query: INSERT INTO usman.SIAP_USERS (ID, NAME, EMAIL, IMAGE, PASSWORD, ROLE_ID, IS_ACTIVE, DATE_CREATED. DIVISI, BRANCH_CD, ROLE, INPUTTER, START_DT, USER_TYPE, END_DT, LAST_LOGIN)
+VALUES ('343', 'RANU PIRMANSYAH','ranu.pirmansyah@bankbsi.co.id', 'default.jpg',NULL,2,1,TO_DATE(TO_CHAR(SYSDATE, 'YYYY-MM-DD HH24:MI:SS'), 'YYYY-MM-DD HH24:MI:SS'), 'CABANG','ID0010002',NULL, NULL, TO_DATE(TO_CHAR(SYSDATE, 'YYYY-MM-DD'), 'YYYY-MM-DD'), 'CABANG', TO_DATE(TO_CHAR(SYSDATE, 'YYYY-MM-DD'), 'YYYY-MM-DD')+365, NULL)
+ERROR - 2024-10-22 13:26:44 --> Severity: Warning --> oci_execute(): ORA-00904: &quot;PROCESSING_DT&quot;: invalid identifier C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-10-22 13:26:44 --> Query error: ORA-00904: "PROCESSING_DT": invalid identifier - Invalid query: SELECT TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'YYYY-MM-DD') H_1 , TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD')-1,'YYYY-MM-DD') H_2 , TO_CHAR(ADD_MONTHS(TRUNC(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'), 'MM'),0)-1,'YYYY-MM-DD') ABL , TO_CHAR(add_months(trunc(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'mm'),-1),'YYYYMMDD') LM FROM EDW.LOG_IAM li WHERE JOB_NM = 'OP_LOAN_01' AND JOB_STATUS = 'DONE' 
+ERROR - 2024-10-22 13:26:44 --> Severity: Warning --> oci_execute(): ORA-00942: table or view does not exist C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-10-22 13:26:44 --> Query error: ORA-00942: table or view does not exist - Invalid query: SELECT 
+           A.JENIS ,
+           A.SALDO AS H1,
+           B.SALDO AS H2, 
+           NVL(C.SALDO,0) AS LAST_MONTH
+           FROM EDW.OP_DPK_01_SUM A 
+           LEFT JOIN (SELECT 
+           JENIS ,
+           SALDO
+           FROM EDW.OP_DPK_01_SUM A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+             AND FLAG = 1
+           ) B ON A.JENIS  = B.JENIS
+           LEFT JOIN (SELECT 
+           JENIS , SALDO
+           FROM EDW.OP_DPK_01_SUM  A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1 
+           ) C ON A.JENIS = C.JENIS
+           WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1
+           ORDER BY A.JENIS ASC
+ERROR - 2024-10-22 16:09:08 --> Severity: Warning --> oci_pconnect(): ORA-12541: TNS:no listener C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 239
+ERROR - 2024-10-22 16:09:08 --> Unable to connect to the database
+ERROR - 2024-10-22 16:09:11 --> Severity: Warning --> oci_pconnect(): ORA-12541: TNS:no listener C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 239
+ERROR - 2024-10-22 16:09:11 --> Unable to connect to the database
+ERROR - 2024-10-22 16:09:14 --> Severity: Warning --> oci_pconnect(): ORA-12541: TNS:no listener C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 239
+ERROR - 2024-10-22 16:09:14 --> Unable to connect to the database

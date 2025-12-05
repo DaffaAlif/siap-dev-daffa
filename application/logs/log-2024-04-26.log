@@ -1,0 +1,1154 @@
+ERROR - 2024-04-26 09:55:42 --> 404 Page Not Found: Assets/login
+ERROR - 2024-04-26 09:55:53 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-04-26 09:55:53 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-04-26 09:55:54 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-04-26 09:55:54 --> Severity: Warning --> oci_execute(): ORA-00942: table or view does not exist C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-04-26 09:55:54 --> Query error: ORA-00942: table or view does not exist - Invalid query: SELECT 
+           A.JENIS ,
+           A.SALDO AS H1,
+           B.SALDO AS H2, 
+           NVL(C.SALDO,0) AS LAST_MONTH
+           FROM EDW.OP_DPK_01_SUM A 
+           LEFT JOIN (SELECT 
+           JENIS ,
+           SALDO
+           FROM EDW.OP_DPK_01_SUM A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+             AND FLAG = 1
+           ) B ON A.JENIS  = B.JENIS
+           LEFT JOIN (SELECT 
+           JENIS , SALDO
+           FROM EDW.OP_DPK_01_SUM  A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1 
+           ) C ON A.JENIS = C.JENIS
+           WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1
+           ORDER BY A.JENIS ASC
+ERROR - 2024-04-26 09:55:54 --> Severity: Warning --> oci_execute(): ORA-00904: &quot;PROCESSING_DT&quot;: invalid identifier C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-04-26 09:55:54 --> Query error: ORA-00904: "PROCESSING_DT": invalid identifier - Invalid query: SELECT TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'YYYY-MM-DD') H_1 , TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD')-1,'YYYY-MM-DD') H_2 , TO_CHAR(ADD_MONTHS(TRUNC(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'), 'MM'),0)-1,'YYYY-MM-DD') ABL , TO_CHAR(add_months(trunc(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'mm'),-1),'YYYYMMDD') LM FROM EDW.LOG_IAM li WHERE JOB_NM = 'OP_LOAN_01' AND JOB_STATUS = 'DONE' 
+ERROR - 2024-04-26 09:56:04 --> 404 Page Not Found: Error/index
+ERROR - 2024-04-26 09:56:07 --> Severity: Warning --> oci_execute(): ORA-00942: table or view does not exist C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-04-26 09:56:07 --> Query error: ORA-00942: table or view does not exist - Invalid query: SELECT 
+           A.JENIS ,
+           A.SALDO AS H1,
+           B.SALDO AS H2, 
+           NVL(C.SALDO,0) AS LAST_MONTH
+           FROM EDW.OP_DPK_01_SUM A 
+           LEFT JOIN (SELECT 
+           JENIS ,
+           SALDO
+           FROM EDW.OP_DPK_01_SUM A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+             AND FLAG = 1
+           ) B ON A.JENIS  = B.JENIS
+           LEFT JOIN (SELECT 
+           JENIS , SALDO
+           FROM EDW.OP_DPK_01_SUM  A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1 
+           ) C ON A.JENIS = C.JENIS
+           WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1
+           ORDER BY A.JENIS ASC
+ERROR - 2024-04-26 09:56:07 --> Severity: Warning --> oci_execute(): ORA-00904: &quot;PROCESSING_DT&quot;: invalid identifier C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-04-26 09:56:07 --> Query error: ORA-00904: "PROCESSING_DT": invalid identifier - Invalid query: SELECT TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'YYYY-MM-DD') H_1 , TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD')-1,'YYYY-MM-DD') H_2 , TO_CHAR(ADD_MONTHS(TRUNC(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'), 'MM'),0)-1,'YYYY-MM-DD') ABL , TO_CHAR(add_months(trunc(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'mm'),-1),'YYYYMMDD') LM FROM EDW.LOG_IAM li WHERE JOB_NM = 'OP_LOAN_01' AND JOB_STATUS = 'DONE' 
+ERROR - 2024-04-26 09:57:25 --> 404 Page Not Found: Error/index
+ERROR - 2024-04-26 09:57:28 --> Severity: Warning --> oci_execute(): ORA-00942: table or view does not exist C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-04-26 09:57:28 --> Query error: ORA-00942: table or view does not exist - Invalid query: SELECT 
+           A.JENIS ,
+           A.SALDO AS H1,
+           B.SALDO AS H2, 
+           NVL(C.SALDO,0) AS LAST_MONTH
+           FROM EDW.OP_DPK_01_SUM A 
+           LEFT JOIN (SELECT 
+           JENIS ,
+           SALDO
+           FROM EDW.OP_DPK_01_SUM A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+             AND FLAG = 1
+           ) B ON A.JENIS  = B.JENIS
+           LEFT JOIN (SELECT 
+           JENIS , SALDO
+           FROM EDW.OP_DPK_01_SUM  A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1 
+           ) C ON A.JENIS = C.JENIS
+           WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1
+           ORDER BY A.JENIS ASC
+ERROR - 2024-04-26 09:57:28 --> Severity: Warning --> oci_execute(): ORA-00904: &quot;PROCESSING_DT&quot;: invalid identifier C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-04-26 09:57:28 --> Query error: ORA-00904: "PROCESSING_DT": invalid identifier - Invalid query: SELECT TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'YYYY-MM-DD') H_1 , TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD')-1,'YYYY-MM-DD') H_2 , TO_CHAR(ADD_MONTHS(TRUNC(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'), 'MM'),0)-1,'YYYY-MM-DD') ABL , TO_CHAR(add_months(trunc(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'mm'),-1),'YYYYMMDD') LM FROM EDW.LOG_IAM li WHERE JOB_NM = 'OP_LOAN_01' AND JOB_STATUS = 'DONE' 
+ERROR - 2024-04-26 09:57:38 --> 404 Page Not Found: UploadPaguphp/index
+ERROR - 2024-04-26 09:57:41 --> 404 Page Not Found: UploadPagu/index
+ERROR - 2024-04-26 09:57:45 --> Severity: Warning --> oci_execute(): ORA-00904: &quot;PROCESSING_DT&quot;: invalid identifier C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-04-26 09:57:45 --> Query error: ORA-00904: "PROCESSING_DT": invalid identifier - Invalid query: SELECT TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'YYYY-MM-DD') H_1 , TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD')-1,'YYYY-MM-DD') H_2 , TO_CHAR(ADD_MONTHS(TRUNC(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'), 'MM'),0)-1,'YYYY-MM-DD') ABL , TO_CHAR(add_months(trunc(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'mm'),-1),'YYYYMMDD') LM FROM EDW.LOG_IAM li WHERE JOB_NM = 'OP_LOAN_01' AND JOB_STATUS = 'DONE' 
+ERROR - 2024-04-26 09:57:45 --> Severity: Warning --> oci_execute(): ORA-00942: table or view does not exist C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-04-26 09:57:45 --> Query error: ORA-00942: table or view does not exist - Invalid query: SELECT 
+           A.JENIS ,
+           A.SALDO AS H1,
+           B.SALDO AS H2, 
+           NVL(C.SALDO,0) AS LAST_MONTH
+           FROM EDW.OP_DPK_01_SUM A 
+           LEFT JOIN (SELECT 
+           JENIS ,
+           SALDO
+           FROM EDW.OP_DPK_01_SUM A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+             AND FLAG = 1
+           ) B ON A.JENIS  = B.JENIS
+           LEFT JOIN (SELECT 
+           JENIS , SALDO
+           FROM EDW.OP_DPK_01_SUM  A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1 
+           ) C ON A.JENIS = C.JENIS
+           WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1
+           ORDER BY A.JENIS ASC
+ERROR - 2024-04-26 09:57:50 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-04-26 09:57:50 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-04-26 09:57:50 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-04-26 09:57:57 --> 404 Page Not Found: Error/index
+ERROR - 2024-04-26 09:58:23 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-04-26 09:58:23 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-04-26 09:58:23 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-04-26 09:58:23 --> Severity: Warning --> oci_execute(): ORA-00904: &quot;PROCESSING_DT&quot;: invalid identifier C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-04-26 09:58:23 --> Query error: ORA-00904: "PROCESSING_DT": invalid identifier - Invalid query: SELECT TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'YYYY-MM-DD') H_1 , TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD')-1,'YYYY-MM-DD') H_2 , TO_CHAR(ADD_MONTHS(TRUNC(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'), 'MM'),0)-1,'YYYY-MM-DD') ABL , TO_CHAR(add_months(trunc(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'mm'),-1),'YYYYMMDD') LM FROM EDW.LOG_IAM li WHERE JOB_NM = 'OP_LOAN_01' AND JOB_STATUS = 'DONE' 
+ERROR - 2024-04-26 09:58:23 --> Severity: Warning --> oci_execute(): ORA-00942: table or view does not exist C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-04-26 09:58:23 --> Query error: ORA-00942: table or view does not exist - Invalid query: SELECT 
+           A.JENIS ,
+           A.SALDO AS H1,
+           B.SALDO AS H2, 
+           NVL(C.SALDO,0) AS LAST_MONTH
+           FROM EDW.OP_DPK_01_SUM A 
+           LEFT JOIN (SELECT 
+           JENIS ,
+           SALDO
+           FROM EDW.OP_DPK_01_SUM A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+             AND FLAG = 1
+           ) B ON A.JENIS  = B.JENIS
+           LEFT JOIN (SELECT 
+           JENIS , SALDO
+           FROM EDW.OP_DPK_01_SUM  A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1 
+           ) C ON A.JENIS = C.JENIS
+           WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1
+           ORDER BY A.JENIS ASC
+ERROR - 2024-04-26 09:58:29 --> 404 Page Not Found: Error/index
+ERROR - 2024-04-26 09:58:58 --> Severity: Warning --> oci_execute(): ORA-00942: table or view does not exist C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-04-26 09:58:58 --> Query error: ORA-00942: table or view does not exist - Invalid query: SELECT 
+           A.JENIS ,
+           A.SALDO AS H1,
+           B.SALDO AS H2, 
+           NVL(C.SALDO,0) AS LAST_MONTH
+           FROM EDW.OP_DPK_01_SUM A 
+           LEFT JOIN (SELECT 
+           JENIS ,
+           SALDO
+           FROM EDW.OP_DPK_01_SUM A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+             AND FLAG = 1
+           ) B ON A.JENIS  = B.JENIS
+           LEFT JOIN (SELECT 
+           JENIS , SALDO
+           FROM EDW.OP_DPK_01_SUM  A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1 
+           ) C ON A.JENIS = C.JENIS
+           WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1
+           ORDER BY A.JENIS ASC
+ERROR - 2024-04-26 09:58:58 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-04-26 09:58:58 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-04-26 09:58:58 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-04-26 09:58:58 --> Severity: Warning --> oci_execute(): ORA-00904: &quot;PROCESSING_DT&quot;: invalid identifier C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-04-26 09:58:58 --> Query error: ORA-00904: "PROCESSING_DT": invalid identifier - Invalid query: SELECT TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'YYYY-MM-DD') H_1 , TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD')-1,'YYYY-MM-DD') H_2 , TO_CHAR(ADD_MONTHS(TRUNC(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'), 'MM'),0)-1,'YYYY-MM-DD') ABL , TO_CHAR(add_months(trunc(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'mm'),-1),'YYYYMMDD') LM FROM EDW.LOG_IAM li WHERE JOB_NM = 'OP_LOAN_01' AND JOB_STATUS = 'DONE' 
+ERROR - 2024-04-26 09:59:05 --> 404 Page Not Found: Error/index
+ERROR - 2024-04-26 10:00:33 --> Severity: Warning --> oci_execute(): ORA-00942: table or view does not exist C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-04-26 10:00:33 --> Query error: ORA-00942: table or view does not exist - Invalid query: SELECT 
+           A.JENIS ,
+           A.SALDO AS H1,
+           B.SALDO AS H2, 
+           NVL(C.SALDO,0) AS LAST_MONTH
+           FROM EDW.OP_DPK_01_SUM A 
+           LEFT JOIN (SELECT 
+           JENIS ,
+           SALDO
+           FROM EDW.OP_DPK_01_SUM A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+             AND FLAG = 1
+           ) B ON A.JENIS  = B.JENIS
+           LEFT JOIN (SELECT 
+           JENIS , SALDO
+           FROM EDW.OP_DPK_01_SUM  A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1 
+           ) C ON A.JENIS = C.JENIS
+           WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1
+           ORDER BY A.JENIS ASC
+ERROR - 2024-04-26 10:00:33 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-04-26 10:00:33 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-04-26 10:00:33 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-04-26 10:00:33 --> Severity: Warning --> oci_execute(): ORA-00904: &quot;PROCESSING_DT&quot;: invalid identifier C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-04-26 10:00:33 --> Query error: ORA-00904: "PROCESSING_DT": invalid identifier - Invalid query: SELECT TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'YYYY-MM-DD') H_1 , TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD')-1,'YYYY-MM-DD') H_2 , TO_CHAR(ADD_MONTHS(TRUNC(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'), 'MM'),0)-1,'YYYY-MM-DD') ABL , TO_CHAR(add_months(trunc(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'mm'),-1),'YYYYMMDD') LM FROM EDW.LOG_IAM li WHERE JOB_NM = 'OP_LOAN_01' AND JOB_STATUS = 'DONE' 
+ERROR - 2024-04-26 10:01:38 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-04-26 10:01:38 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-04-26 10:01:38 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-04-26 10:01:38 --> Severity: Warning --> oci_execute(): ORA-00942: table or view does not exist C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-04-26 10:01:38 --> Query error: ORA-00942: table or view does not exist - Invalid query: SELECT 
+           A.JENIS ,
+           A.SALDO AS H1,
+           B.SALDO AS H2, 
+           NVL(C.SALDO,0) AS LAST_MONTH
+           FROM EDW.OP_DPK_01_SUM A 
+           LEFT JOIN (SELECT 
+           JENIS ,
+           SALDO
+           FROM EDW.OP_DPK_01_SUM A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+             AND FLAG = 1
+           ) B ON A.JENIS  = B.JENIS
+           LEFT JOIN (SELECT 
+           JENIS , SALDO
+           FROM EDW.OP_DPK_01_SUM  A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1 
+           ) C ON A.JENIS = C.JENIS
+           WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1
+           ORDER BY A.JENIS ASC
+ERROR - 2024-04-26 10:01:38 --> Severity: Warning --> oci_execute(): ORA-00904: &quot;PROCESSING_DT&quot;: invalid identifier C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-04-26 10:01:38 --> Query error: ORA-00904: "PROCESSING_DT": invalid identifier - Invalid query: SELECT TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'YYYY-MM-DD') H_1 , TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD')-1,'YYYY-MM-DD') H_2 , TO_CHAR(ADD_MONTHS(TRUNC(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'), 'MM'),0)-1,'YYYY-MM-DD') ABL , TO_CHAR(add_months(trunc(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'mm'),-1),'YYYYMMDD') LM FROM EDW.LOG_IAM li WHERE JOB_NM = 'OP_LOAN_01' AND JOB_STATUS = 'DONE' 
+ERROR - 2024-04-26 10:01:49 --> 404 Page Not Found: Assets/login
+ERROR - 2024-04-26 10:01:55 --> Severity: Warning --> oci_execute(): ORA-00942: table or view does not exist C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-04-26 10:01:55 --> Query error: ORA-00942: table or view does not exist - Invalid query: SELECT 
+           A.JENIS ,
+           A.SALDO AS H1,
+           B.SALDO AS H2, 
+           NVL(C.SALDO,0) AS LAST_MONTH
+           FROM EDW.OP_DPK_01_SUM A 
+           LEFT JOIN (SELECT 
+           JENIS ,
+           SALDO
+           FROM EDW.OP_DPK_01_SUM A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+             AND FLAG = 1
+           ) B ON A.JENIS  = B.JENIS
+           LEFT JOIN (SELECT 
+           JENIS , SALDO
+           FROM EDW.OP_DPK_01_SUM  A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1 
+           ) C ON A.JENIS = C.JENIS
+           WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1
+           ORDER BY A.JENIS ASC
+ERROR - 2024-04-26 10:01:55 --> Severity: Warning --> oci_execute(): ORA-00904: &quot;PROCESSING_DT&quot;: invalid identifier C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-04-26 10:01:55 --> Query error: ORA-00904: "PROCESSING_DT": invalid identifier - Invalid query: SELECT TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'YYYY-MM-DD') H_1 , TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD')-1,'YYYY-MM-DD') H_2 , TO_CHAR(ADD_MONTHS(TRUNC(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'), 'MM'),0)-1,'YYYY-MM-DD') ABL , TO_CHAR(add_months(trunc(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'mm'),-1),'YYYYMMDD') LM FROM EDW.LOG_IAM li WHERE JOB_NM = 'OP_LOAN_01' AND JOB_STATUS = 'DONE' 
+ERROR - 2024-04-26 10:01:55 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-04-26 10:01:55 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-04-26 10:01:55 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-04-26 10:11:12 --> 404 Page Not Found: Assets/login
+ERROR - 2024-04-26 10:11:21 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-04-26 10:11:21 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-04-26 10:11:21 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-04-26 10:11:21 --> Severity: Warning --> oci_execute(): ORA-00904: &quot;PROCESSING_DT&quot;: invalid identifier C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-04-26 10:11:21 --> Query error: ORA-00904: "PROCESSING_DT": invalid identifier - Invalid query: SELECT TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'YYYY-MM-DD') H_1 , TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD')-1,'YYYY-MM-DD') H_2 , TO_CHAR(ADD_MONTHS(TRUNC(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'), 'MM'),0)-1,'YYYY-MM-DD') ABL , TO_CHAR(add_months(trunc(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'mm'),-1),'YYYYMMDD') LM FROM EDW.LOG_IAM li WHERE JOB_NM = 'OP_LOAN_01' AND JOB_STATUS = 'DONE' 
+ERROR - 2024-04-26 10:11:21 --> Severity: Warning --> oci_execute(): ORA-00942: table or view does not exist C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-04-26 10:11:21 --> Query error: ORA-00942: table or view does not exist - Invalid query: SELECT 
+           A.JENIS ,
+           A.SALDO AS H1,
+           B.SALDO AS H2, 
+           NVL(C.SALDO,0) AS LAST_MONTH
+           FROM EDW.OP_DPK_01_SUM A 
+           LEFT JOIN (SELECT 
+           JENIS ,
+           SALDO
+           FROM EDW.OP_DPK_01_SUM A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+             AND FLAG = 1
+           ) B ON A.JENIS  = B.JENIS
+           LEFT JOIN (SELECT 
+           JENIS , SALDO
+           FROM EDW.OP_DPK_01_SUM  A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1 
+           ) C ON A.JENIS = C.JENIS
+           WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1
+           ORDER BY A.JENIS ASC
+ERROR - 2024-04-26 10:11:31 --> 404 Page Not Found: Error/index
+ERROR - 2024-04-26 10:13:21 --> Severity: Warning --> oci_execute(): ORA-00942: table or view does not exist C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-04-26 10:13:21 --> Query error: ORA-00942: table or view does not exist - Invalid query: SELECT 
+           A.JENIS ,
+           A.SALDO AS H1,
+           B.SALDO AS H2, 
+           NVL(C.SALDO,0) AS LAST_MONTH
+           FROM EDW.OP_DPK_01_SUM A 
+           LEFT JOIN (SELECT 
+           JENIS ,
+           SALDO
+           FROM EDW.OP_DPK_01_SUM A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+             AND FLAG = 1
+           ) B ON A.JENIS  = B.JENIS
+           LEFT JOIN (SELECT 
+           JENIS , SALDO
+           FROM EDW.OP_DPK_01_SUM  A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1 
+           ) C ON A.JENIS = C.JENIS
+           WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1
+           ORDER BY A.JENIS ASC
+ERROR - 2024-04-26 10:13:21 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-04-26 10:13:21 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-04-26 10:13:21 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-04-26 10:13:21 --> Severity: Warning --> oci_execute(): ORA-00904: &quot;PROCESSING_DT&quot;: invalid identifier C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-04-26 10:13:21 --> Query error: ORA-00904: "PROCESSING_DT": invalid identifier - Invalid query: SELECT TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'YYYY-MM-DD') H_1 , TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD')-1,'YYYY-MM-DD') H_2 , TO_CHAR(ADD_MONTHS(TRUNC(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'), 'MM'),0)-1,'YYYY-MM-DD') ABL , TO_CHAR(add_months(trunc(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'mm'),-1),'YYYYMMDD') LM FROM EDW.LOG_IAM li WHERE JOB_NM = 'OP_LOAN_01' AND JOB_STATUS = 'DONE' 
+ERROR - 2024-04-26 10:13:24 --> 404 Page Not Found: Assets/login
+ERROR - 2024-04-26 10:13:33 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-04-26 10:13:33 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-04-26 10:13:33 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-04-26 10:13:33 --> Severity: Warning --> oci_execute(): ORA-00904: &quot;PROCESSING_DT&quot;: invalid identifier C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-04-26 10:13:33 --> Query error: ORA-00904: "PROCESSING_DT": invalid identifier - Invalid query: SELECT TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'YYYY-MM-DD') H_1 , TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD')-1,'YYYY-MM-DD') H_2 , TO_CHAR(ADD_MONTHS(TRUNC(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'), 'MM'),0)-1,'YYYY-MM-DD') ABL , TO_CHAR(add_months(trunc(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'mm'),-1),'YYYYMMDD') LM FROM EDW.LOG_IAM li WHERE JOB_NM = 'OP_LOAN_01' AND JOB_STATUS = 'DONE' 
+ERROR - 2024-04-26 10:13:33 --> Severity: Warning --> oci_execute(): ORA-00942: table or view does not exist C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-04-26 10:13:33 --> Query error: ORA-00942: table or view does not exist - Invalid query: SELECT 
+           A.JENIS ,
+           A.SALDO AS H1,
+           B.SALDO AS H2, 
+           NVL(C.SALDO,0) AS LAST_MONTH
+           FROM EDW.OP_DPK_01_SUM A 
+           LEFT JOIN (SELECT 
+           JENIS ,
+           SALDO
+           FROM EDW.OP_DPK_01_SUM A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+             AND FLAG = 1
+           ) B ON A.JENIS  = B.JENIS
+           LEFT JOIN (SELECT 
+           JENIS , SALDO
+           FROM EDW.OP_DPK_01_SUM  A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1 
+           ) C ON A.JENIS = C.JENIS
+           WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1
+           ORDER BY A.JENIS ASC
+ERROR - 2024-04-26 10:13:38 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-04-26 10:13:38 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-04-26 10:13:38 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-04-26 10:13:47 --> 404 Page Not Found: Error/index
+ERROR - 2024-04-26 10:14:03 --> Severity: Warning --> oci_execute(): ORA-00942: table or view does not exist C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-04-26 10:14:03 --> Query error: ORA-00942: table or view does not exist - Invalid query: SELECT 
+           A.JENIS ,
+           A.SALDO AS H1,
+           B.SALDO AS H2, 
+           NVL(C.SALDO,0) AS LAST_MONTH
+           FROM EDW.OP_DPK_01_SUM A 
+           LEFT JOIN (SELECT 
+           JENIS ,
+           SALDO
+           FROM EDW.OP_DPK_01_SUM A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+             AND FLAG = 1
+           ) B ON A.JENIS  = B.JENIS
+           LEFT JOIN (SELECT 
+           JENIS , SALDO
+           FROM EDW.OP_DPK_01_SUM  A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1 
+           ) C ON A.JENIS = C.JENIS
+           WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1
+           ORDER BY A.JENIS ASC
+ERROR - 2024-04-26 10:14:03 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-04-26 10:14:03 --> Severity: Warning --> oci_execute(): ORA-00904: &quot;PROCESSING_DT&quot;: invalid identifier C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-04-26 10:14:03 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-04-26 10:14:03 --> Query error: ORA-00904: "PROCESSING_DT": invalid identifier - Invalid query: SELECT TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'YYYY-MM-DD') H_1 , TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD')-1,'YYYY-MM-DD') H_2 , TO_CHAR(ADD_MONTHS(TRUNC(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'), 'MM'),0)-1,'YYYY-MM-DD') ABL , TO_CHAR(add_months(trunc(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'mm'),-1),'YYYYMMDD') LM FROM EDW.LOG_IAM li WHERE JOB_NM = 'OP_LOAN_01' AND JOB_STATUS = 'DONE' 
+ERROR - 2024-04-26 10:14:03 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-04-26 10:14:07 --> 404 Page Not Found: Error/index
+ERROR - 2024-04-26 10:14:19 --> 404 Page Not Found: Error/index
+ERROR - 2024-04-26 10:16:47 --> Severity: Warning --> oci_execute(): ORA-00942: table or view does not exist C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-04-26 10:16:47 --> Query error: ORA-00942: table or view does not exist - Invalid query: SELECT 
+           A.JENIS ,
+           A.SALDO AS H1,
+           B.SALDO AS H2, 
+           NVL(C.SALDO,0) AS LAST_MONTH
+           FROM EDW.OP_DPK_01_SUM A 
+           LEFT JOIN (SELECT 
+           JENIS ,
+           SALDO
+           FROM EDW.OP_DPK_01_SUM A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+             AND FLAG = 1
+           ) B ON A.JENIS  = B.JENIS
+           LEFT JOIN (SELECT 
+           JENIS , SALDO
+           FROM EDW.OP_DPK_01_SUM  A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1 
+           ) C ON A.JENIS = C.JENIS
+           WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1
+           ORDER BY A.JENIS ASC
+ERROR - 2024-04-26 10:16:47 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-04-26 10:16:47 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-04-26 10:16:47 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-04-26 10:16:47 --> Severity: Warning --> oci_execute(): ORA-00904: &quot;PROCESSING_DT&quot;: invalid identifier C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-04-26 10:16:47 --> Query error: ORA-00904: "PROCESSING_DT": invalid identifier - Invalid query: SELECT TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'YYYY-MM-DD') H_1 , TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD')-1,'YYYY-MM-DD') H_2 , TO_CHAR(ADD_MONTHS(TRUNC(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'), 'MM'),0)-1,'YYYY-MM-DD') ABL , TO_CHAR(add_months(trunc(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'mm'),-1),'YYYYMMDD') LM FROM EDW.LOG_IAM li WHERE JOB_NM = 'OP_LOAN_01' AND JOB_STATUS = 'DONE' 
+ERROR - 2024-04-26 10:19:19 --> Severity: Warning --> oci_execute(): ORA-00942: table or view does not exist C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-04-26 10:19:19 --> Query error: ORA-00942: table or view does not exist - Invalid query: SELECT 
+           A.JENIS ,
+           A.SALDO AS H1,
+           B.SALDO AS H2, 
+           NVL(C.SALDO,0) AS LAST_MONTH
+           FROM EDW.OP_DPK_01_SUM A 
+           LEFT JOIN (SELECT 
+           JENIS ,
+           SALDO
+           FROM EDW.OP_DPK_01_SUM A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+             AND FLAG = 1
+           ) B ON A.JENIS  = B.JENIS
+           LEFT JOIN (SELECT 
+           JENIS , SALDO
+           FROM EDW.OP_DPK_01_SUM  A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1 
+           ) C ON A.JENIS = C.JENIS
+           WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1
+           ORDER BY A.JENIS ASC
+ERROR - 2024-04-26 10:19:19 --> Severity: Warning --> oci_execute(): ORA-00904: &quot;PROCESSING_DT&quot;: invalid identifier C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-04-26 10:19:19 --> Query error: ORA-00904: "PROCESSING_DT": invalid identifier - Invalid query: SELECT TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'YYYY-MM-DD') H_1 , TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD')-1,'YYYY-MM-DD') H_2 , TO_CHAR(ADD_MONTHS(TRUNC(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'), 'MM'),0)-1,'YYYY-MM-DD') ABL , TO_CHAR(add_months(trunc(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'mm'),-1),'YYYYMMDD') LM FROM EDW.LOG_IAM li WHERE JOB_NM = 'OP_LOAN_01' AND JOB_STATUS = 'DONE' 
+ERROR - 2024-04-26 10:19:35 --> Severity: Warning --> oci_execute(): ORA-00942: table or view does not exist C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-04-26 10:19:35 --> Query error: ORA-00942: table or view does not exist - Invalid query: SELECT 
+           A.JENIS ,
+           A.SALDO AS H1,
+           B.SALDO AS H2, 
+           NVL(C.SALDO,0) AS LAST_MONTH
+           FROM EDW.OP_DPK_01_SUM A 
+           LEFT JOIN (SELECT 
+           JENIS ,
+           SALDO
+           FROM EDW.OP_DPK_01_SUM A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+             AND FLAG = 1
+           ) B ON A.JENIS  = B.JENIS
+           LEFT JOIN (SELECT 
+           JENIS , SALDO
+           FROM EDW.OP_DPK_01_SUM  A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1 
+           ) C ON A.JENIS = C.JENIS
+           WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1
+           ORDER BY A.JENIS ASC
+ERROR - 2024-04-26 10:19:35 --> Severity: Warning --> oci_execute(): ORA-00904: &quot;PROCESSING_DT&quot;: invalid identifier C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-04-26 10:19:35 --> Query error: ORA-00904: "PROCESSING_DT": invalid identifier - Invalid query: SELECT TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'YYYY-MM-DD') H_1 , TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD')-1,'YYYY-MM-DD') H_2 , TO_CHAR(ADD_MONTHS(TRUNC(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'), 'MM'),0)-1,'YYYY-MM-DD') ABL , TO_CHAR(add_months(trunc(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'mm'),-1),'YYYYMMDD') LM FROM EDW.LOG_IAM li WHERE JOB_NM = 'OP_LOAN_01' AND JOB_STATUS = 'DONE' 
+ERROR - 2024-04-26 10:19:41 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-04-26 10:19:41 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-04-26 10:19:41 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-04-26 10:19:50 --> 404 Page Not Found: UploadPagu/index
+ERROR - 2024-04-26 10:20:49 --> Severity: Warning --> oci_execute(): ORA-00942: table or view does not exist C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-04-26 10:20:49 --> Query error: ORA-00942: table or view does not exist - Invalid query: SELECT 
+           A.JENIS ,
+           A.SALDO AS H1,
+           B.SALDO AS H2, 
+           NVL(C.SALDO,0) AS LAST_MONTH
+           FROM EDW.OP_DPK_01_SUM A 
+           LEFT JOIN (SELECT 
+           JENIS ,
+           SALDO
+           FROM EDW.OP_DPK_01_SUM A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+             AND FLAG = 1
+           ) B ON A.JENIS  = B.JENIS
+           LEFT JOIN (SELECT 
+           JENIS , SALDO
+           FROM EDW.OP_DPK_01_SUM  A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1 
+           ) C ON A.JENIS = C.JENIS
+           WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1
+           ORDER BY A.JENIS ASC
+ERROR - 2024-04-26 10:20:49 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-04-26 10:20:49 --> Severity: Warning --> oci_execute(): ORA-00904: &quot;PROCESSING_DT&quot;: invalid identifier C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-04-26 10:20:49 --> Query error: ORA-00904: "PROCESSING_DT": invalid identifier - Invalid query: SELECT TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'YYYY-MM-DD') H_1 , TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD')-1,'YYYY-MM-DD') H_2 , TO_CHAR(ADD_MONTHS(TRUNC(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'), 'MM'),0)-1,'YYYY-MM-DD') ABL , TO_CHAR(add_months(trunc(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'mm'),-1),'YYYYMMDD') LM FROM EDW.LOG_IAM li WHERE JOB_NM = 'OP_LOAN_01' AND JOB_STATUS = 'DONE' 
+ERROR - 2024-04-26 10:20:49 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-04-26 10:20:49 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-04-26 10:20:54 --> 404 Page Not Found: Error/index
+ERROR - 2024-04-26 10:26:06 --> Severity: Warning --> oci_execute(): ORA-00942: table or view does not exist C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-04-26 10:26:06 --> Query error: ORA-00942: table or view does not exist - Invalid query: SELECT 
+           A.JENIS ,
+           A.SALDO AS H1,
+           B.SALDO AS H2, 
+           NVL(C.SALDO,0) AS LAST_MONTH
+           FROM EDW.OP_DPK_01_SUM A 
+           LEFT JOIN (SELECT 
+           JENIS ,
+           SALDO
+           FROM EDW.OP_DPK_01_SUM A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+             AND FLAG = 1
+           ) B ON A.JENIS  = B.JENIS
+           LEFT JOIN (SELECT 
+           JENIS , SALDO
+           FROM EDW.OP_DPK_01_SUM  A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1 
+           ) C ON A.JENIS = C.JENIS
+           WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1
+           ORDER BY A.JENIS ASC
+ERROR - 2024-04-26 10:26:06 --> Severity: Warning --> oci_execute(): ORA-00904: &quot;PROCESSING_DT&quot;: invalid identifier C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-04-26 10:26:06 --> Query error: ORA-00904: "PROCESSING_DT": invalid identifier - Invalid query: SELECT TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'YYYY-MM-DD') H_1 , TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD')-1,'YYYY-MM-DD') H_2 , TO_CHAR(ADD_MONTHS(TRUNC(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'), 'MM'),0)-1,'YYYY-MM-DD') ABL , TO_CHAR(add_months(trunc(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'mm'),-1),'YYYYMMDD') LM FROM EDW.LOG_IAM li WHERE JOB_NM = 'OP_LOAN_01' AND JOB_STATUS = 'DONE' 
+ERROR - 2024-04-26 10:26:12 --> 404 Page Not Found: Error/index
+ERROR - 2024-04-26 10:26:18 --> Severity: Warning --> oci_execute(): ORA-00942: table or view does not exist C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-04-26 10:26:18 --> Query error: ORA-00942: table or view does not exist - Invalid query: SELECT 
+           A.JENIS ,
+           A.SALDO AS H1,
+           B.SALDO AS H2, 
+           NVL(C.SALDO,0) AS LAST_MONTH
+           FROM EDW.OP_DPK_01_SUM A 
+           LEFT JOIN (SELECT 
+           JENIS ,
+           SALDO
+           FROM EDW.OP_DPK_01_SUM A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+             AND FLAG = 1
+           ) B ON A.JENIS  = B.JENIS
+           LEFT JOIN (SELECT 
+           JENIS , SALDO
+           FROM EDW.OP_DPK_01_SUM  A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1 
+           ) C ON A.JENIS = C.JENIS
+           WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1
+           ORDER BY A.JENIS ASC
+ERROR - 2024-04-26 10:26:18 --> Severity: Warning --> oci_execute(): ORA-00904: &quot;PROCESSING_DT&quot;: invalid identifier C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-04-26 10:26:18 --> Query error: ORA-00904: "PROCESSING_DT": invalid identifier - Invalid query: SELECT TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'YYYY-MM-DD') H_1 , TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD')-1,'YYYY-MM-DD') H_2 , TO_CHAR(ADD_MONTHS(TRUNC(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'), 'MM'),0)-1,'YYYY-MM-DD') ABL , TO_CHAR(add_months(trunc(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'mm'),-1),'YYYYMMDD') LM FROM EDW.LOG_IAM li WHERE JOB_NM = 'OP_LOAN_01' AND JOB_STATUS = 'DONE' 
+ERROR - 2024-04-26 10:26:22 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-04-26 10:26:22 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-04-26 10:26:22 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-04-26 10:26:37 --> 404 Page Not Found: Error/index
+ERROR - 2024-04-26 10:35:18 --> 404 Page Not Found: UploadPagu/index
+ERROR - 2024-04-26 10:35:32 --> Severity: Warning --> oci_execute(): ORA-00942: table or view does not exist C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-04-26 10:35:32 --> Query error: ORA-00942: table or view does not exist - Invalid query: SELECT 
+           A.JENIS ,
+           A.SALDO AS H1,
+           B.SALDO AS H2, 
+           NVL(C.SALDO,0) AS LAST_MONTH
+           FROM EDW.OP_DPK_01_SUM A 
+           LEFT JOIN (SELECT 
+           JENIS ,
+           SALDO
+           FROM EDW.OP_DPK_01_SUM A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+             AND FLAG = 1
+           ) B ON A.JENIS  = B.JENIS
+           LEFT JOIN (SELECT 
+           JENIS , SALDO
+           FROM EDW.OP_DPK_01_SUM  A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1 
+           ) C ON A.JENIS = C.JENIS
+           WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1
+           ORDER BY A.JENIS ASC
+ERROR - 2024-04-26 10:35:32 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-04-26 10:35:32 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-04-26 10:35:32 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-04-26 10:35:32 --> Severity: Warning --> oci_execute(): ORA-00904: &quot;PROCESSING_DT&quot;: invalid identifier C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-04-26 10:35:32 --> Query error: ORA-00904: "PROCESSING_DT": invalid identifier - Invalid query: SELECT TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'YYYY-MM-DD') H_1 , TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD')-1,'YYYY-MM-DD') H_2 , TO_CHAR(ADD_MONTHS(TRUNC(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'), 'MM'),0)-1,'YYYY-MM-DD') ABL , TO_CHAR(add_months(trunc(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'mm'),-1),'YYYYMMDD') LM FROM EDW.LOG_IAM li WHERE JOB_NM = 'OP_LOAN_01' AND JOB_STATUS = 'DONE' 
+ERROR - 2024-04-26 10:35:41 --> 404 Page Not Found: Error/index
+ERROR - 2024-04-26 10:44:54 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-04-26 10:44:54 --> Severity: Warning --> oci_execute(): ORA-00942: table or view does not exist C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-04-26 10:44:54 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-04-26 10:44:54 --> Query error: ORA-00942: table or view does not exist - Invalid query: SELECT 
+           A.JENIS ,
+           A.SALDO AS H1,
+           B.SALDO AS H2, 
+           NVL(C.SALDO,0) AS LAST_MONTH
+           FROM EDW.OP_DPK_01_SUM A 
+           LEFT JOIN (SELECT 
+           JENIS ,
+           SALDO
+           FROM EDW.OP_DPK_01_SUM A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+             AND FLAG = 1
+           ) B ON A.JENIS  = B.JENIS
+           LEFT JOIN (SELECT 
+           JENIS , SALDO
+           FROM EDW.OP_DPK_01_SUM  A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1 
+           ) C ON A.JENIS = C.JENIS
+           WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1
+           ORDER BY A.JENIS ASC
+ERROR - 2024-04-26 10:44:54 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-04-26 10:44:54 --> Severity: Warning --> oci_execute(): ORA-00904: &quot;PROCESSING_DT&quot;: invalid identifier C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-04-26 10:44:54 --> Query error: ORA-00904: "PROCESSING_DT": invalid identifier - Invalid query: SELECT TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'YYYY-MM-DD') H_1 , TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD')-1,'YYYY-MM-DD') H_2 , TO_CHAR(ADD_MONTHS(TRUNC(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'), 'MM'),0)-1,'YYYY-MM-DD') ABL , TO_CHAR(add_months(trunc(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'mm'),-1),'YYYYMMDD') LM FROM EDW.LOG_IAM li WHERE JOB_NM = 'OP_LOAN_01' AND JOB_STATUS = 'DONE' 
+ERROR - 2024-04-26 10:45:00 --> 404 Page Not Found: Error/index
+ERROR - 2024-04-26 10:46:05 --> Severity: Warning --> oci_execute(): ORA-00942: table or view does not exist C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-04-26 10:46:05 --> Query error: ORA-00942: table or view does not exist - Invalid query: SELECT 
+           A.JENIS ,
+           A.SALDO AS H1,
+           B.SALDO AS H2, 
+           NVL(C.SALDO,0) AS LAST_MONTH
+           FROM EDW.OP_DPK_01_SUM A 
+           LEFT JOIN (SELECT 
+           JENIS ,
+           SALDO
+           FROM EDW.OP_DPK_01_SUM A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+             AND FLAG = 1
+           ) B ON A.JENIS  = B.JENIS
+           LEFT JOIN (SELECT 
+           JENIS , SALDO
+           FROM EDW.OP_DPK_01_SUM  A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1 
+           ) C ON A.JENIS = C.JENIS
+           WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1
+           ORDER BY A.JENIS ASC
+ERROR - 2024-04-26 10:46:05 --> Severity: Warning --> oci_execute(): ORA-00904: &quot;PROCESSING_DT&quot;: invalid identifier C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-04-26 10:46:06 --> Query error: ORA-00904: "PROCESSING_DT": invalid identifier - Invalid query: SELECT TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'YYYY-MM-DD') H_1 , TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD')-1,'YYYY-MM-DD') H_2 , TO_CHAR(ADD_MONTHS(TRUNC(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'), 'MM'),0)-1,'YYYY-MM-DD') ABL , TO_CHAR(add_months(trunc(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'mm'),-1),'YYYYMMDD') LM FROM EDW.LOG_IAM li WHERE JOB_NM = 'OP_LOAN_01' AND JOB_STATUS = 'DONE' 
+ERROR - 2024-04-26 10:46:06 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-04-26 10:46:06 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-04-26 10:46:06 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-04-26 10:46:14 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-04-26 10:46:14 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-04-26 10:46:14 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-04-26 10:46:39 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-04-26 10:46:39 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-04-26 10:46:39 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-04-26 10:52:59 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-04-26 10:52:59 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-04-26 10:52:59 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-04-26 11:08:29 --> 404 Page Not Found: MonitoringPagu/list
+ERROR - 2024-04-26 11:12:21 --> Severity: Notice --> Undefined variable: region C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 81
+ERROR - 2024-04-26 11:12:21 --> Severity: error --> Exception: Call to a member function result() on null C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 81
+ERROR - 2024-04-26 11:13:13 --> Severity: Warning --> oci_execute(): ORA-00904: &quot;PROCESSING_DT&quot;: invalid identifier C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-04-26 11:13:13 --> Query error: ORA-00904: "PROCESSING_DT": invalid identifier - Invalid query: SELECT TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'YYYY-MM-DD') H_1 , TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD')-1,'YYYY-MM-DD') H_2 , TO_CHAR(ADD_MONTHS(TRUNC(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'), 'MM'),0)-1,'YYYY-MM-DD') ABL , TO_CHAR(add_months(trunc(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'mm'),-1),'YYYYMMDD') LM FROM EDW.LOG_IAM li WHERE JOB_NM = 'OP_LOAN_01' AND JOB_STATUS = 'DONE' 
+ERROR - 2024-04-26 11:13:13 --> Severity: Warning --> oci_execute(): ORA-00942: table or view does not exist C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-04-26 11:13:13 --> Query error: ORA-00942: table or view does not exist - Invalid query: SELECT 
+           A.JENIS ,
+           A.SALDO AS H1,
+           B.SALDO AS H2, 
+           NVL(C.SALDO,0) AS LAST_MONTH
+           FROM EDW.OP_DPK_01_SUM A 
+           LEFT JOIN (SELECT 
+           JENIS ,
+           SALDO
+           FROM EDW.OP_DPK_01_SUM A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+             AND FLAG = 1
+           ) B ON A.JENIS  = B.JENIS
+           LEFT JOIN (SELECT 
+           JENIS , SALDO
+           FROM EDW.OP_DPK_01_SUM  A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1 
+           ) C ON A.JENIS = C.JENIS
+           WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1
+           ORDER BY A.JENIS ASC
+ERROR - 2024-04-26 11:13:28 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-04-26 11:13:28 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-04-26 11:13:28 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-04-26 11:14:08 --> Severity: Notice --> Undefined variable: region C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 81
+ERROR - 2024-04-26 11:14:08 --> Severity: error --> Exception: Call to a member function result() on null C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 81
+ERROR - 2024-04-26 11:15:56 --> Severity: Notice --> Undefined variable: region C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 87
+ERROR - 2024-04-26 11:15:56 --> Severity: error --> Exception: Call to a member function result() on null C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 87
+ERROR - 2024-04-26 11:19:30 --> Severity: Warning --> oci_execute(): ORA-00942: table or view does not exist C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-04-26 11:19:30 --> Query error: ORA-00942: table or view does not exist - Invalid query: SELECT 
+           A.JENIS ,
+           A.SALDO AS H1,
+           B.SALDO AS H2, 
+           NVL(C.SALDO,0) AS LAST_MONTH
+           FROM EDW.OP_DPK_01_SUM A 
+           LEFT JOIN (SELECT 
+           JENIS ,
+           SALDO
+           FROM EDW.OP_DPK_01_SUM A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+             AND FLAG = 1
+           ) B ON A.JENIS  = B.JENIS
+           LEFT JOIN (SELECT 
+           JENIS , SALDO
+           FROM EDW.OP_DPK_01_SUM  A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1 
+           ) C ON A.JENIS = C.JENIS
+           WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1
+           ORDER BY A.JENIS ASC
+ERROR - 2024-04-26 11:19:30 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-04-26 11:19:30 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-04-26 11:19:30 --> Severity: Warning --> oci_execute(): ORA-00904: &quot;PROCESSING_DT&quot;: invalid identifier C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-04-26 11:19:30 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-04-26 11:19:30 --> Query error: ORA-00904: "PROCESSING_DT": invalid identifier - Invalid query: SELECT TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'YYYY-MM-DD') H_1 , TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD')-1,'YYYY-MM-DD') H_2 , TO_CHAR(ADD_MONTHS(TRUNC(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'), 'MM'),0)-1,'YYYY-MM-DD') ABL , TO_CHAR(add_months(trunc(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'mm'),-1),'YYYYMMDD') LM FROM EDW.LOG_IAM li WHERE JOB_NM = 'OP_LOAN_01' AND JOB_STATUS = 'DONE' 
+ERROR - 2024-04-26 11:19:35 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-04-26 11:19:35 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-04-26 11:19:35 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-04-26 11:22:45 --> Severity: Warning --> oci_execute(): ORA-00942: table or view does not exist C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-04-26 11:22:45 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-04-26 11:22:45 --> Query error: ORA-00942: table or view does not exist - Invalid query: SELECT 
+           A.JENIS ,
+           A.SALDO AS H1,
+           B.SALDO AS H2, 
+           NVL(C.SALDO,0) AS LAST_MONTH
+           FROM EDW.OP_DPK_01_SUM A 
+           LEFT JOIN (SELECT 
+           JENIS ,
+           SALDO
+           FROM EDW.OP_DPK_01_SUM A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+             AND FLAG = 1
+           ) B ON A.JENIS  = B.JENIS
+           LEFT JOIN (SELECT 
+           JENIS , SALDO
+           FROM EDW.OP_DPK_01_SUM  A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1 
+           ) C ON A.JENIS = C.JENIS
+           WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1
+           ORDER BY A.JENIS ASC
+ERROR - 2024-04-26 11:22:45 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-04-26 11:22:45 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-04-26 11:22:45 --> Severity: Warning --> oci_execute(): ORA-00904: &quot;PROCESSING_DT&quot;: invalid identifier C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-04-26 11:22:45 --> Query error: ORA-00904: "PROCESSING_DT": invalid identifier - Invalid query: SELECT TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'YYYY-MM-DD') H_1 , TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD')-1,'YYYY-MM-DD') H_2 , TO_CHAR(ADD_MONTHS(TRUNC(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'), 'MM'),0)-1,'YYYY-MM-DD') ABL , TO_CHAR(add_months(trunc(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'mm'),-1),'YYYYMMDD') LM FROM EDW.LOG_IAM li WHERE JOB_NM = 'OP_LOAN_01' AND JOB_STATUS = 'DONE' 
+ERROR - 2024-04-26 11:25:47 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-04-26 11:25:47 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-04-26 11:25:47 --> Severity: Warning --> oci_execute(): ORA-00942: table or view does not exist C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-04-26 11:25:47 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-04-26 11:25:47 --> Query error: ORA-00942: table or view does not exist - Invalid query: SELECT 
+           A.JENIS ,
+           A.SALDO AS H1,
+           B.SALDO AS H2, 
+           NVL(C.SALDO,0) AS LAST_MONTH
+           FROM EDW.OP_DPK_01_SUM A 
+           LEFT JOIN (SELECT 
+           JENIS ,
+           SALDO
+           FROM EDW.OP_DPK_01_SUM A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+             AND FLAG = 1
+           ) B ON A.JENIS  = B.JENIS
+           LEFT JOIN (SELECT 
+           JENIS , SALDO
+           FROM EDW.OP_DPK_01_SUM  A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1 
+           ) C ON A.JENIS = C.JENIS
+           WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1
+           ORDER BY A.JENIS ASC
+ERROR - 2024-04-26 11:25:47 --> Severity: Warning --> oci_execute(): ORA-00904: &quot;PROCESSING_DT&quot;: invalid identifier C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-04-26 11:25:47 --> Query error: ORA-00904: "PROCESSING_DT": invalid identifier - Invalid query: SELECT TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'YYYY-MM-DD') H_1 , TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD')-1,'YYYY-MM-DD') H_2 , TO_CHAR(ADD_MONTHS(TRUNC(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'), 'MM'),0)-1,'YYYY-MM-DD') ABL , TO_CHAR(add_months(trunc(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'mm'),-1),'YYYYMMDD') LM FROM EDW.LOG_IAM li WHERE JOB_NM = 'OP_LOAN_01' AND JOB_STATUS = 'DONE' 
+ERROR - 2024-04-26 11:31:03 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-04-26 11:31:03 --> Severity: Warning --> oci_execute(): ORA-00942: table or view does not exist C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-04-26 11:31:03 --> Query error: ORA-00942: table or view does not exist - Invalid query: SELECT 
+           A.JENIS ,
+           A.SALDO AS H1,
+           B.SALDO AS H2, 
+           NVL(C.SALDO,0) AS LAST_MONTH
+           FROM EDW.OP_DPK_01_SUM A 
+           LEFT JOIN (SELECT 
+           JENIS ,
+           SALDO
+           FROM EDW.OP_DPK_01_SUM A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+             AND FLAG = 1
+           ) B ON A.JENIS  = B.JENIS
+           LEFT JOIN (SELECT 
+           JENIS , SALDO
+           FROM EDW.OP_DPK_01_SUM  A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1 
+           ) C ON A.JENIS = C.JENIS
+           WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1
+           ORDER BY A.JENIS ASC
+ERROR - 2024-04-26 11:31:03 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-04-26 11:31:03 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-04-26 11:31:03 --> Severity: Warning --> oci_execute(): ORA-00904: &quot;PROCESSING_DT&quot;: invalid identifier C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-04-26 11:31:03 --> Query error: ORA-00904: "PROCESSING_DT": invalid identifier - Invalid query: SELECT TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'YYYY-MM-DD') H_1 , TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD')-1,'YYYY-MM-DD') H_2 , TO_CHAR(ADD_MONTHS(TRUNC(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'), 'MM'),0)-1,'YYYY-MM-DD') ABL , TO_CHAR(add_months(trunc(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'mm'),-1),'YYYYMMDD') LM FROM EDW.LOG_IAM li WHERE JOB_NM = 'OP_LOAN_01' AND JOB_STATUS = 'DONE' 
+ERROR - 2024-04-26 11:32:31 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-04-26 11:32:32 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-04-26 11:32:32 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-04-26 11:32:32 --> Severity: Warning --> oci_execute(): ORA-00942: table or view does not exist C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-04-26 11:32:32 --> Query error: ORA-00942: table or view does not exist - Invalid query: SELECT 
+           A.JENIS ,
+           A.SALDO AS H1,
+           B.SALDO AS H2, 
+           NVL(C.SALDO,0) AS LAST_MONTH
+           FROM EDW.OP_DPK_01_SUM A 
+           LEFT JOIN (SELECT 
+           JENIS ,
+           SALDO
+           FROM EDW.OP_DPK_01_SUM A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+             AND FLAG = 1
+           ) B ON A.JENIS  = B.JENIS
+           LEFT JOIN (SELECT 
+           JENIS , SALDO
+           FROM EDW.OP_DPK_01_SUM  A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1 
+           ) C ON A.JENIS = C.JENIS
+           WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1
+           ORDER BY A.JENIS ASC
+ERROR - 2024-04-26 11:32:32 --> Severity: Warning --> oci_execute(): ORA-00904: &quot;PROCESSING_DT&quot;: invalid identifier C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-04-26 11:32:32 --> Query error: ORA-00904: "PROCESSING_DT": invalid identifier - Invalid query: SELECT TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'YYYY-MM-DD') H_1 , TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD')-1,'YYYY-MM-DD') H_2 , TO_CHAR(ADD_MONTHS(TRUNC(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'), 'MM'),0)-1,'YYYY-MM-DD') ABL , TO_CHAR(add_months(trunc(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'mm'),-1),'YYYYMMDD') LM FROM EDW.LOG_IAM li WHERE JOB_NM = 'OP_LOAN_01' AND JOB_STATUS = 'DONE' 
+ERROR - 2024-04-26 11:33:52 --> Severity: Warning --> oci_execute(): ORA-00942: table or view does not exist C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-04-26 11:33:52 --> Query error: ORA-00942: table or view does not exist - Invalid query: SELECT 
+           A.JENIS ,
+           A.SALDO AS H1,
+           B.SALDO AS H2, 
+           NVL(C.SALDO,0) AS LAST_MONTH
+           FROM EDW.OP_DPK_01_SUM A 
+           LEFT JOIN (SELECT 
+           JENIS ,
+           SALDO
+           FROM EDW.OP_DPK_01_SUM A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+             AND FLAG = 1
+           ) B ON A.JENIS  = B.JENIS
+           LEFT JOIN (SELECT 
+           JENIS , SALDO
+           FROM EDW.OP_DPK_01_SUM  A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1 
+           ) C ON A.JENIS = C.JENIS
+           WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1
+           ORDER BY A.JENIS ASC
+ERROR - 2024-04-26 11:33:52 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-04-26 11:33:52 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-04-26 11:33:52 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-04-26 11:33:52 --> Severity: Warning --> oci_execute(): ORA-00904: &quot;PROCESSING_DT&quot;: invalid identifier C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-04-26 11:33:52 --> Query error: ORA-00904: "PROCESSING_DT": invalid identifier - Invalid query: SELECT TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'YYYY-MM-DD') H_1 , TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD')-1,'YYYY-MM-DD') H_2 , TO_CHAR(ADD_MONTHS(TRUNC(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'), 'MM'),0)-1,'YYYY-MM-DD') ABL , TO_CHAR(add_months(trunc(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'mm'),-1),'YYYYMMDD') LM FROM EDW.LOG_IAM li WHERE JOB_NM = 'OP_LOAN_01' AND JOB_STATUS = 'DONE' 
+ERROR - 2024-04-26 11:37:40 --> Severity: Warning --> oci_execute(): ORA-00942: table or view does not exist C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-04-26 11:37:40 --> Query error: ORA-00942: table or view does not exist - Invalid query: SELECT 
+           A.JENIS ,
+           A.SALDO AS H1,
+           B.SALDO AS H2, 
+           NVL(C.SALDO,0) AS LAST_MONTH
+           FROM EDW.OP_DPK_01_SUM A 
+           LEFT JOIN (SELECT 
+           JENIS ,
+           SALDO
+           FROM EDW.OP_DPK_01_SUM A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+             AND FLAG = 1
+           ) B ON A.JENIS  = B.JENIS
+           LEFT JOIN (SELECT 
+           JENIS , SALDO
+           FROM EDW.OP_DPK_01_SUM  A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1 
+           ) C ON A.JENIS = C.JENIS
+           WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1
+           ORDER BY A.JENIS ASC
+ERROR - 2024-04-26 11:37:40 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-04-26 11:37:40 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-04-26 11:37:40 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-04-26 11:37:40 --> Severity: Warning --> oci_execute(): ORA-00904: &quot;PROCESSING_DT&quot;: invalid identifier C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-04-26 11:37:40 --> Query error: ORA-00904: "PROCESSING_DT": invalid identifier - Invalid query: SELECT TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'YYYY-MM-DD') H_1 , TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD')-1,'YYYY-MM-DD') H_2 , TO_CHAR(ADD_MONTHS(TRUNC(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'), 'MM'),0)-1,'YYYY-MM-DD') ABL , TO_CHAR(add_months(trunc(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'mm'),-1),'YYYYMMDD') LM FROM EDW.LOG_IAM li WHERE JOB_NM = 'OP_LOAN_01' AND JOB_STATUS = 'DONE' 
+ERROR - 2024-04-26 11:37:43 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_dpk.php 144
+ERROR - 2024-04-26 11:37:43 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_dpk.php 144
+ERROR - 2024-04-26 11:37:43 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_dpk.php 144
+ERROR - 2024-04-26 11:37:43 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_dpk.php 144
+ERROR - 2024-04-26 11:37:43 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_dpk.php 144
+ERROR - 2024-04-26 11:37:43 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_dpk.php 144
+ERROR - 2024-04-26 11:37:44 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_dpk.php 144
+ERROR - 2024-04-26 11:37:44 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_dpk.php 144
+ERROR - 2024-04-26 11:37:44 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_dpk.php 144
+ERROR - 2024-04-26 11:37:44 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_dpk.php 144
+ERROR - 2024-04-26 11:37:44 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_dpk.php 144
+ERROR - 2024-04-26 11:37:44 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_dpk.php 144
+ERROR - 2024-04-26 11:37:44 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_dpk.php 144
+ERROR - 2024-04-26 11:37:44 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_dpk.php 144
+ERROR - 2024-04-26 11:37:44 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_dpk.php 144
+ERROR - 2024-04-26 11:37:44 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_dpk.php 144
+ERROR - 2024-04-26 11:37:44 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_dpk.php 144
+ERROR - 2024-04-26 11:37:44 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_dpk.php 144
+ERROR - 2024-04-26 11:37:44 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_dpk.php 144
+ERROR - 2024-04-26 11:37:44 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_dpk.php 144
+ERROR - 2024-04-26 11:37:44 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_dpk.php 144
+ERROR - 2024-04-26 11:37:44 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_dpk.php 144
+ERROR - 2024-04-26 11:37:44 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_dpk.php 144
+ERROR - 2024-04-26 11:37:44 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_dpk.php 144
+ERROR - 2024-04-26 11:37:44 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-04-26 11:37:44 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-04-26 11:37:44 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-04-26 11:37:58 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_dpk.php 144
+ERROR - 2024-04-26 11:37:58 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_dpk.php 144
+ERROR - 2024-04-26 11:37:58 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_dpk.php 144
+ERROR - 2024-04-26 11:37:58 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_dpk.php 144
+ERROR - 2024-04-26 11:37:58 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_dpk.php 144
+ERROR - 2024-04-26 11:37:58 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_dpk.php 144
+ERROR - 2024-04-26 11:37:58 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_dpk.php 144
+ERROR - 2024-04-26 11:37:58 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_dpk.php 144
+ERROR - 2024-04-26 11:37:58 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_dpk.php 144
+ERROR - 2024-04-26 11:37:58 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_dpk.php 144
+ERROR - 2024-04-26 11:37:58 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_dpk.php 144
+ERROR - 2024-04-26 11:37:58 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_dpk.php 144
+ERROR - 2024-04-26 11:37:58 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_dpk.php 144
+ERROR - 2024-04-26 11:37:58 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_dpk.php 144
+ERROR - 2024-04-26 11:37:58 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_dpk.php 144
+ERROR - 2024-04-26 11:37:58 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_dpk.php 144
+ERROR - 2024-04-26 11:37:58 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_dpk.php 144
+ERROR - 2024-04-26 11:37:58 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_dpk.php 144
+ERROR - 2024-04-26 11:37:58 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_dpk.php 144
+ERROR - 2024-04-26 11:37:58 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_dpk.php 144
+ERROR - 2024-04-26 11:37:58 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_dpk.php 144
+ERROR - 2024-04-26 11:37:58 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_dpk.php 144
+ERROR - 2024-04-26 11:37:58 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_dpk.php 144
+ERROR - 2024-04-26 11:37:58 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_dpk.php 144
+ERROR - 2024-04-26 11:37:59 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-04-26 11:37:59 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-04-26 11:37:59 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-04-26 13:23:31 --> Severity: Notice --> Undefined variable: jenistrr C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 115
+ERROR - 2024-04-26 13:23:31 --> Severity: error --> Exception: Call to a member function result() on null C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 115
+ERROR - 2024-04-26 13:26:35 --> Severity: Notice --> Undefined variable: jenistrr C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 115
+ERROR - 2024-04-26 13:26:35 --> Severity: error --> Exception: Call to a member function result() on null C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 115
+ERROR - 2024-04-26 13:27:12 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-04-26 13:27:13 --> Severity: Warning --> oci_execute(): ORA-00904: &quot;PROCESSING_DT&quot;: invalid identifier C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-04-26 13:27:13 --> Query error: ORA-00904: "PROCESSING_DT": invalid identifier - Invalid query: SELECT TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'YYYY-MM-DD') H_1 , TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD')-1,'YYYY-MM-DD') H_2 , TO_CHAR(ADD_MONTHS(TRUNC(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'), 'MM'),0)-1,'YYYY-MM-DD') ABL , TO_CHAR(add_months(trunc(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'mm'),-1),'YYYYMMDD') LM FROM EDW.LOG_IAM li WHERE JOB_NM = 'OP_LOAN_01' AND JOB_STATUS = 'DONE' 
+ERROR - 2024-04-26 13:27:13 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-04-26 13:27:13 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-04-26 13:27:13 --> Severity: Warning --> oci_execute(): ORA-00942: table or view does not exist C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-04-26 13:27:13 --> Query error: ORA-00942: table or view does not exist - Invalid query: SELECT 
+           A.JENIS ,
+           A.SALDO AS H1,
+           B.SALDO AS H2, 
+           NVL(C.SALDO,0) AS LAST_MONTH
+           FROM EDW.OP_DPK_01_SUM A 
+           LEFT JOIN (SELECT 
+           JENIS ,
+           SALDO
+           FROM EDW.OP_DPK_01_SUM A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+             AND FLAG = 1
+           ) B ON A.JENIS  = B.JENIS
+           LEFT JOIN (SELECT 
+           JENIS , SALDO
+           FROM EDW.OP_DPK_01_SUM  A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1 
+           ) C ON A.JENIS = C.JENIS
+           WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1
+           ORDER BY A.JENIS ASC
+ERROR - 2024-04-26 13:27:16 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 144
+ERROR - 2024-04-26 13:27:16 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 144
+ERROR - 2024-04-26 13:27:16 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 144
+ERROR - 2024-04-26 13:27:16 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 144
+ERROR - 2024-04-26 13:27:16 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 144
+ERROR - 2024-04-26 13:27:16 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 144
+ERROR - 2024-04-26 13:27:16 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 144
+ERROR - 2024-04-26 13:27:16 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 144
+ERROR - 2024-04-26 13:27:16 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 144
+ERROR - 2024-04-26 13:27:16 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 144
+ERROR - 2024-04-26 13:27:16 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 144
+ERROR - 2024-04-26 13:27:16 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 144
+ERROR - 2024-04-26 13:27:16 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 144
+ERROR - 2024-04-26 13:27:16 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 144
+ERROR - 2024-04-26 13:27:16 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 144
+ERROR - 2024-04-26 13:27:16 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 144
+ERROR - 2024-04-26 13:27:16 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 144
+ERROR - 2024-04-26 13:27:16 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 144
+ERROR - 2024-04-26 13:27:16 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 144
+ERROR - 2024-04-26 13:27:16 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 144
+ERROR - 2024-04-26 13:27:16 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 144
+ERROR - 2024-04-26 13:27:16 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 144
+ERROR - 2024-04-26 13:27:16 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 144
+ERROR - 2024-04-26 13:27:16 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 144
+ERROR - 2024-04-26 13:27:17 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-04-26 13:27:17 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-04-26 13:27:17 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-04-26 13:27:58 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 144
+ERROR - 2024-04-26 13:27:58 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 144
+ERROR - 2024-04-26 13:27:58 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 144
+ERROR - 2024-04-26 13:27:58 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 144
+ERROR - 2024-04-26 13:27:58 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 144
+ERROR - 2024-04-26 13:27:58 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 144
+ERROR - 2024-04-26 13:27:58 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 144
+ERROR - 2024-04-26 13:27:58 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 144
+ERROR - 2024-04-26 13:27:58 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 144
+ERROR - 2024-04-26 13:27:58 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 144
+ERROR - 2024-04-26 13:27:58 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 144
+ERROR - 2024-04-26 13:27:58 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 144
+ERROR - 2024-04-26 13:27:58 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 144
+ERROR - 2024-04-26 13:27:58 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 144
+ERROR - 2024-04-26 13:27:58 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 144
+ERROR - 2024-04-26 13:27:58 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 144
+ERROR - 2024-04-26 13:27:58 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 144
+ERROR - 2024-04-26 13:27:58 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 144
+ERROR - 2024-04-26 13:27:58 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 144
+ERROR - 2024-04-26 13:27:58 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 144
+ERROR - 2024-04-26 13:27:58 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 144
+ERROR - 2024-04-26 13:27:58 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 144
+ERROR - 2024-04-26 13:27:58 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 144
+ERROR - 2024-04-26 13:27:58 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 144
+ERROR - 2024-04-26 13:27:58 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-04-26 13:27:58 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-04-26 13:27:59 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-04-26 13:28:39 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 144
+ERROR - 2024-04-26 13:28:39 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 144
+ERROR - 2024-04-26 13:28:39 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 144
+ERROR - 2024-04-26 13:28:39 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 144
+ERROR - 2024-04-26 13:28:39 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 144
+ERROR - 2024-04-26 13:28:39 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 144
+ERROR - 2024-04-26 13:28:39 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 144
+ERROR - 2024-04-26 13:28:39 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 144
+ERROR - 2024-04-26 13:28:39 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 144
+ERROR - 2024-04-26 13:28:39 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 144
+ERROR - 2024-04-26 13:28:39 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 144
+ERROR - 2024-04-26 13:28:39 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 144
+ERROR - 2024-04-26 13:28:39 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 144
+ERROR - 2024-04-26 13:28:39 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 144
+ERROR - 2024-04-26 13:28:39 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 144
+ERROR - 2024-04-26 13:28:39 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 144
+ERROR - 2024-04-26 13:28:39 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 144
+ERROR - 2024-04-26 13:28:39 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 144
+ERROR - 2024-04-26 13:28:39 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 144
+ERROR - 2024-04-26 13:28:39 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 144
+ERROR - 2024-04-26 13:28:39 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 144
+ERROR - 2024-04-26 13:28:39 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 144
+ERROR - 2024-04-26 13:28:39 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 144
+ERROR - 2024-04-26 13:28:39 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 144
+ERROR - 2024-04-26 13:28:39 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-04-26 13:28:39 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-04-26 13:28:39 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-04-26 13:30:05 --> Severity: Notice --> Undefined property: MonitoringPagu::$Model_dpk C:\xampp\htdocs\siap-dev\application\controllers\MonitoringPagu.php 38
+ERROR - 2024-04-26 13:30:05 --> Severity: error --> Exception: Call to a member function list_dpk() on null C:\xampp\htdocs\siap-dev\application\controllers\MonitoringPagu.php 38
+ERROR - 2024-04-26 13:34:10 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 144
+ERROR - 2024-04-26 13:34:10 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 144
+ERROR - 2024-04-26 13:34:10 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 144
+ERROR - 2024-04-26 13:34:10 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 144
+ERROR - 2024-04-26 13:34:10 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 144
+ERROR - 2024-04-26 13:34:10 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 144
+ERROR - 2024-04-26 13:34:10 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 144
+ERROR - 2024-04-26 13:34:10 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 144
+ERROR - 2024-04-26 13:34:10 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 144
+ERROR - 2024-04-26 13:34:10 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 144
+ERROR - 2024-04-26 13:34:10 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 144
+ERROR - 2024-04-26 13:34:10 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 144
+ERROR - 2024-04-26 13:34:10 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 144
+ERROR - 2024-04-26 13:34:10 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 144
+ERROR - 2024-04-26 13:34:10 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 144
+ERROR - 2024-04-26 13:34:10 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 144
+ERROR - 2024-04-26 13:34:10 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 144
+ERROR - 2024-04-26 13:34:10 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 144
+ERROR - 2024-04-26 13:34:10 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 144
+ERROR - 2024-04-26 13:34:10 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 144
+ERROR - 2024-04-26 13:34:10 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 144
+ERROR - 2024-04-26 13:34:10 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 144
+ERROR - 2024-04-26 13:34:10 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 144
+ERROR - 2024-04-26 13:34:10 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 144
+ERROR - 2024-04-26 13:34:10 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-04-26 13:34:10 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-04-26 13:34:10 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-04-26 13:34:54 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-04-26 13:34:54 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-04-26 13:34:54 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-04-26 13:35:04 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-04-26 13:35:04 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-04-26 13:35:04 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-04-26 13:35:09 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-04-26 13:35:09 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-04-26 13:35:09 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-04-26 15:57:29 --> Severity: Warning --> oci_execute(): ORA-00942: table or view does not exist C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-04-26 15:57:29 --> Query error: ORA-00942: table or view does not exist - Invalid query: SELECT 
+           A.JENIS ,
+           A.SALDO AS H1,
+           B.SALDO AS H2, 
+           NVL(C.SALDO,0) AS LAST_MONTH
+           FROM EDW.OP_DPK_01_SUM A 
+           LEFT JOIN (SELECT 
+           JENIS ,
+           SALDO
+           FROM EDW.OP_DPK_01_SUM A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+             AND FLAG = 1
+           ) B ON A.JENIS  = B.JENIS
+           LEFT JOIN (SELECT 
+           JENIS , SALDO
+           FROM EDW.OP_DPK_01_SUM  A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1 
+           ) C ON A.JENIS = C.JENIS
+           WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1
+           ORDER BY A.JENIS ASC
+ERROR - 2024-04-26 15:57:29 --> Severity: Warning --> oci_execute(): ORA-00904: &quot;PROCESSING_DT&quot;: invalid identifier C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-04-26 15:57:29 --> Query error: ORA-00904: "PROCESSING_DT": invalid identifier - Invalid query: SELECT TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'YYYY-MM-DD') H_1 , TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD')-1,'YYYY-MM-DD') H_2 , TO_CHAR(ADD_MONTHS(TRUNC(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'), 'MM'),0)-1,'YYYY-MM-DD') ABL , TO_CHAR(add_months(trunc(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'mm'),-1),'YYYYMMDD') LM FROM EDW.LOG_IAM li WHERE JOB_NM = 'OP_LOAN_01' AND JOB_STATUS = 'DONE' 
+ERROR - 2024-04-26 15:59:31 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_dpk.php 144
+ERROR - 2024-04-26 15:59:31 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_dpk.php 144
+ERROR - 2024-04-26 15:59:31 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_dpk.php 144
+ERROR - 2024-04-26 15:59:31 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_dpk.php 144
+ERROR - 2024-04-26 15:59:31 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_dpk.php 144
+ERROR - 2024-04-26 15:59:31 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_dpk.php 144
+ERROR - 2024-04-26 15:59:31 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_dpk.php 144
+ERROR - 2024-04-26 15:59:31 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_dpk.php 144
+ERROR - 2024-04-26 15:59:31 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_dpk.php 144
+ERROR - 2024-04-26 15:59:31 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_dpk.php 144
+ERROR - 2024-04-26 15:59:31 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_dpk.php 144
+ERROR - 2024-04-26 15:59:31 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_dpk.php 144
+ERROR - 2024-04-26 15:59:31 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_dpk.php 144
+ERROR - 2024-04-26 15:59:31 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_dpk.php 144
+ERROR - 2024-04-26 15:59:31 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_dpk.php 144
+ERROR - 2024-04-26 15:59:31 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_dpk.php 144
+ERROR - 2024-04-26 15:59:31 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_dpk.php 144
+ERROR - 2024-04-26 15:59:31 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_dpk.php 144
+ERROR - 2024-04-26 15:59:31 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_dpk.php 144
+ERROR - 2024-04-26 15:59:31 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_dpk.php 144
+ERROR - 2024-04-26 15:59:32 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_dpk.php 144
+ERROR - 2024-04-26 15:59:32 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_dpk.php 144
+ERROR - 2024-04-26 15:59:32 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_dpk.php 144
+ERROR - 2024-04-26 15:59:32 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_dpk.php 144
+ERROR - 2024-04-26 16:04:35 --> Severity: Warning --> oci_execute(): ORA-00942: table or view does not exist C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-04-26 16:04:35 --> Query error: ORA-00942: table or view does not exist - Invalid query: SELECT 
+           A.JENIS ,
+           A.SALDO AS H1,
+           B.SALDO AS H2, 
+           NVL(C.SALDO,0) AS LAST_MONTH
+           FROM EDW.OP_DPK_01_SUM A 
+           LEFT JOIN (SELECT 
+           JENIS ,
+           SALDO
+           FROM EDW.OP_DPK_01_SUM A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+             AND FLAG = 1
+           ) B ON A.JENIS  = B.JENIS
+           LEFT JOIN (SELECT 
+           JENIS , SALDO
+           FROM EDW.OP_DPK_01_SUM  A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1 
+           ) C ON A.JENIS = C.JENIS
+           WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1
+           ORDER BY A.JENIS ASC
+ERROR - 2024-04-26 16:04:36 --> Severity: Warning --> oci_execute(): ORA-00904: &quot;PROCESSING_DT&quot;: invalid identifier C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-04-26 16:04:36 --> Query error: ORA-00904: "PROCESSING_DT": invalid identifier - Invalid query: SELECT TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'YYYY-MM-DD') H_1 , TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD')-1,'YYYY-MM-DD') H_2 , TO_CHAR(ADD_MONTHS(TRUNC(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'), 'MM'),0)-1,'YYYY-MM-DD') ABL , TO_CHAR(add_months(trunc(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'mm'),-1),'YYYYMMDD') LM FROM EDW.LOG_IAM li WHERE JOB_NM = 'OP_LOAN_01' AND JOB_STATUS = 'DONE' 
+ERROR - 2024-04-26 16:04:51 --> Severity: Warning --> oci_execute(): ORA-00942: table or view does not exist C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-04-26 16:04:51 --> Query error: ORA-00942: table or view does not exist - Invalid query: SELECT 
+           A.JENIS ,
+           A.SALDO AS H1,
+           B.SALDO AS H2, 
+           NVL(C.SALDO,0) AS LAST_MONTH
+           FROM EDW.OP_DPK_01_SUM A 
+           LEFT JOIN (SELECT 
+           JENIS ,
+           SALDO
+           FROM EDW.OP_DPK_01_SUM A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+             AND FLAG = 1
+           ) B ON A.JENIS  = B.JENIS
+           LEFT JOIN (SELECT 
+           JENIS , SALDO
+           FROM EDW.OP_DPK_01_SUM  A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1 
+           ) C ON A.JENIS = C.JENIS
+           WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1
+           ORDER BY A.JENIS ASC
+ERROR - 2024-04-26 16:04:51 --> Severity: Warning --> oci_execute(): ORA-00904: &quot;PROCESSING_DT&quot;: invalid identifier C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-04-26 16:04:51 --> Query error: ORA-00904: "PROCESSING_DT": invalid identifier - Invalid query: SELECT TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'YYYY-MM-DD') H_1 , TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD')-1,'YYYY-MM-DD') H_2 , TO_CHAR(ADD_MONTHS(TRUNC(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'), 'MM'),0)-1,'YYYY-MM-DD') ABL , TO_CHAR(add_months(trunc(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'mm'),-1),'YYYYMMDD') LM FROM EDW.LOG_IAM li WHERE JOB_NM = 'OP_LOAN_01' AND JOB_STATUS = 'DONE' 
+ERROR - 2024-04-26 16:05:01 --> Severity: Warning --> oci_execute(): ORA-00942: table or view does not exist C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-04-26 16:05:01 --> Query error: ORA-00942: table or view does not exist - Invalid query: SELECT 
+           A.JENIS ,
+           A.SALDO AS H1,
+           B.SALDO AS H2, 
+           NVL(C.SALDO,0) AS LAST_MONTH
+           FROM EDW.OP_DPK_01_SUM A 
+           LEFT JOIN (SELECT 
+           JENIS ,
+           SALDO
+           FROM EDW.OP_DPK_01_SUM A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+             AND FLAG = 1
+           ) B ON A.JENIS  = B.JENIS
+           LEFT JOIN (SELECT 
+           JENIS , SALDO
+           FROM EDW.OP_DPK_01_SUM  A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1 
+           ) C ON A.JENIS = C.JENIS
+           WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1
+           ORDER BY A.JENIS ASC
+ERROR - 2024-04-26 16:05:01 --> Severity: Warning --> oci_execute(): ORA-00904: &quot;PROCESSING_DT&quot;: invalid identifier C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-04-26 16:05:01 --> Query error: ORA-00904: "PROCESSING_DT": invalid identifier - Invalid query: SELECT TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'YYYY-MM-DD') H_1 , TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD')-1,'YYYY-MM-DD') H_2 , TO_CHAR(ADD_MONTHS(TRUNC(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'), 'MM'),0)-1,'YYYY-MM-DD') ABL , TO_CHAR(add_months(trunc(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'mm'),-1),'YYYYMMDD') LM FROM EDW.LOG_IAM li WHERE JOB_NM = 'OP_LOAN_01' AND JOB_STATUS = 'DONE' 
+ERROR - 2024-04-26 16:06:47 --> Severity: Warning --> oci_execute(): ORA-00942: table or view does not exist C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-04-26 16:06:47 --> Query error: ORA-00942: table or view does not exist - Invalid query: SELECT 
+           A.JENIS ,
+           A.SALDO AS H1,
+           B.SALDO AS H2, 
+           NVL(C.SALDO,0) AS LAST_MONTH
+           FROM EDW.OP_DPK_01_SUM A 
+           LEFT JOIN (SELECT 
+           JENIS ,
+           SALDO
+           FROM EDW.OP_DPK_01_SUM A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+             AND FLAG = 1
+           ) B ON A.JENIS  = B.JENIS
+           LEFT JOIN (SELECT 
+           JENIS , SALDO
+           FROM EDW.OP_DPK_01_SUM  A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1 
+           ) C ON A.JENIS = C.JENIS
+           WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1
+           ORDER BY A.JENIS ASC
+ERROR - 2024-04-26 16:06:47 --> Severity: Warning --> oci_execute(): ORA-00904: &quot;PROCESSING_DT&quot;: invalid identifier C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-04-26 16:06:47 --> Query error: ORA-00904: "PROCESSING_DT": invalid identifier - Invalid query: SELECT TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'YYYY-MM-DD') H_1 , TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD')-1,'YYYY-MM-DD') H_2 , TO_CHAR(ADD_MONTHS(TRUNC(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'), 'MM'),0)-1,'YYYY-MM-DD') ABL , TO_CHAR(add_months(trunc(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'mm'),-1),'YYYYMMDD') LM FROM EDW.LOG_IAM li WHERE JOB_NM = 'OP_LOAN_01' AND JOB_STATUS = 'DONE' 

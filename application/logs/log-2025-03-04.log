@@ -1,0 +1,233 @@
+ERROR - 2025-03-04 08:09:04 --> Severity: Warning --> oci_execute(): ORA-00942: table or view does not exist C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2025-03-04 08:09:04 --> Query error: ORA-00942: table or view does not exist - Invalid query: SELECT 
+           A.JENIS ,
+           A.SALDO AS H1,
+           B.SALDO AS H2, 
+           NVL(C.SALDO,0) AS LAST_MONTH
+           FROM EDW.OP_DPK_01_SUM A 
+           LEFT JOIN (SELECT 
+           JENIS ,
+           SALDO
+           FROM EDW.OP_DPK_01_SUM A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+             AND FLAG = 1
+           ) B ON A.JENIS  = B.JENIS
+           LEFT JOIN (SELECT 
+           JENIS , SALDO
+           FROM EDW.OP_DPK_01_SUM  A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1 
+           ) C ON A.JENIS = C.JENIS
+           WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1
+           ORDER BY A.JENIS ASC
+ERROR - 2025-03-04 08:09:04 --> Severity: Warning --> oci_execute(): ORA-00904: &quot;PROCESSING_DT&quot;: invalid identifier C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2025-03-04 08:09:04 --> Query error: ORA-00904: "PROCESSING_DT": invalid identifier - Invalid query: SELECT TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'YYYY-MM-DD') H_1 , TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD')-1,'YYYY-MM-DD') H_2 , TO_CHAR(ADD_MONTHS(TRUNC(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'), 'MM'),0)-1,'YYYY-MM-DD') ABL , TO_CHAR(add_months(trunc(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'mm'),-1),'YYYYMMDD') LM FROM EDW.LOG_IAM li WHERE JOB_NM = 'OP_LOAN_01' AND JOB_STATUS = 'DONE' 
+ERROR - 2025-03-04 08:09:10 --> Severity: Notice --> Undefined variable: datapagu C:\xampp\htdocs\siap-dev\application\views\Pages\v_infopajakdjp.php 112
+ERROR - 2025-03-04 08:09:10 --> Severity: Warning --> Invalid argument supplied for foreach() C:\xampp\htdocs\siap-dev\application\views\Pages\v_infopajakdjp.php 112
+ERROR - 2025-03-04 09:52:12 --> Severity: Notice --> Undefined variable: datapagu C:\xampp\htdocs\siap-dev\application\views\Pages\v_infopajakdjp.php 112
+ERROR - 2025-03-04 09:52:12 --> Severity: Warning --> Invalid argument supplied for foreach() C:\xampp\htdocs\siap-dev\application\views\Pages\v_infopajakdjp.php 112
+ERROR - 2025-03-04 09:52:23 --> Severity: Notice --> Undefined variable: datapagu C:\xampp\htdocs\siap-dev\application\views\Pages\v_infopajakdjp.php 112
+ERROR - 2025-03-04 09:52:23 --> Severity: Warning --> Invalid argument supplied for foreach() C:\xampp\htdocs\siap-dev\application\views\Pages\v_infopajakdjp.php 112
+ERROR - 2025-03-04 09:52:36 --> 404 Page Not Found: Datatagihannasabah/list
+ERROR - 2025-03-04 09:52:37 --> Severity: Notice --> Undefined variable: datapagu C:\xampp\htdocs\siap-dev\application\views\Pages\v_infopajakdjp.php 112
+ERROR - 2025-03-04 09:52:37 --> Severity: Warning --> Invalid argument supplied for foreach() C:\xampp\htdocs\siap-dev\application\views\Pages\v_infopajakdjp.php 112
+ERROR - 2025-03-04 09:53:34 --> Severity: Notice --> Undefined variable: datapagu C:\xampp\htdocs\siap-dev\application\views\Pages\v_infopajakdjp.php 121
+ERROR - 2025-03-04 09:53:34 --> Severity: Warning --> Invalid argument supplied for foreach() C:\xampp\htdocs\siap-dev\application\views\Pages\v_infopajakdjp.php 121
+ERROR - 2025-03-04 09:54:02 --> Severity: Notice --> Undefined variable: datapagu C:\xampp\htdocs\siap-dev\application\views\Pages\v_infopajakdjp.php 121
+ERROR - 2025-03-04 09:54:02 --> Severity: Warning --> Invalid argument supplied for foreach() C:\xampp\htdocs\siap-dev\application\views\Pages\v_infopajakdjp.php 121
+ERROR - 2025-03-04 09:55:20 --> Severity: Notice --> Undefined variable: datapagu C:\xampp\htdocs\siap-dev\application\views\Pages\v_infopajakdjp.php 121
+ERROR - 2025-03-04 09:55:20 --> Severity: Warning --> Invalid argument supplied for foreach() C:\xampp\htdocs\siap-dev\application\views\Pages\v_infopajakdjp.php 121
+ERROR - 2025-03-04 09:59:18 --> Severity: Notice --> Undefined variable: datapagu C:\xampp\htdocs\siap-dev\application\views\Pages\v_infopajakdjp.php 121
+ERROR - 2025-03-04 09:59:18 --> Severity: Warning --> Invalid argument supplied for foreach() C:\xampp\htdocs\siap-dev\application\views\Pages\v_infopajakdjp.php 121
+ERROR - 2025-03-04 10:00:11 --> Severity: Notice --> Undefined variable: datapagu C:\xampp\htdocs\siap-dev\application\views\Pages\v_infopajakdjp.php 121
+ERROR - 2025-03-04 10:00:11 --> Severity: Warning --> Invalid argument supplied for foreach() C:\xampp\htdocs\siap-dev\application\views\Pages\v_infopajakdjp.php 121
+ERROR - 2025-03-04 10:00:47 --> Severity: Notice --> Undefined variable: datapagu C:\xampp\htdocs\siap-dev\application\views\Pages\v_infopajakdjp.php 122
+ERROR - 2025-03-04 10:00:47 --> Severity: Warning --> Invalid argument supplied for foreach() C:\xampp\htdocs\siap-dev\application\views\Pages\v_infopajakdjp.php 122
+ERROR - 2025-03-04 10:03:50 --> Severity: Notice --> Undefined variable: datapagu C:\xampp\htdocs\siap-dev\application\views\Pages\v_infopajakdjp.php 122
+ERROR - 2025-03-04 10:03:50 --> Severity: Warning --> Invalid argument supplied for foreach() C:\xampp\htdocs\siap-dev\application\views\Pages\v_infopajakdjp.php 122
+ERROR - 2025-03-04 10:04:57 --> Severity: Notice --> Undefined variable: datapagu C:\xampp\htdocs\siap-dev\application\views\Pages\v_infopajakdjp.php 122
+ERROR - 2025-03-04 10:04:57 --> Severity: Warning --> Invalid argument supplied for foreach() C:\xampp\htdocs\siap-dev\application\views\Pages\v_infopajakdjp.php 122
+ERROR - 2025-03-04 10:05:26 --> 404 Page Not Found: Assets/libs
+ERROR - 2025-03-04 10:05:26 --> 404 Page Not Found: Assets/libs
+ERROR - 2025-03-04 10:05:26 --> 404 Page Not Found: Assets/libs
+ERROR - 2025-03-04 10:06:26 --> Severity: Notice --> Undefined variable: datapagu C:\xampp\htdocs\siap-dev\application\views\Pages\v_infopajakdjp.php 122
+ERROR - 2025-03-04 10:06:26 --> Severity: Warning --> Invalid argument supplied for foreach() C:\xampp\htdocs\siap-dev\application\views\Pages\v_infopajakdjp.php 122
+ERROR - 2025-03-04 10:06:28 --> 404 Page Not Found: Assets/libs
+ERROR - 2025-03-04 10:06:28 --> 404 Page Not Found: Assets/libs
+ERROR - 2025-03-04 10:06:29 --> 404 Page Not Found: Assets/libs
+ERROR - 2025-03-04 10:08:48 --> Severity: Notice --> Undefined variable: datapagu C:\xampp\htdocs\siap-dev\application\views\Pages\v_infopajakdjp.php 122
+ERROR - 2025-03-04 10:08:48 --> Severity: Warning --> Invalid argument supplied for foreach() C:\xampp\htdocs\siap-dev\application\views\Pages\v_infopajakdjp.php 122
+ERROR - 2025-03-04 10:11:00 --> Severity: Notice --> Undefined variable: datapagu C:\xampp\htdocs\siap-dev\application\views\Pages\v_infopajakdjp.php 122
+ERROR - 2025-03-04 10:11:00 --> Severity: Warning --> Invalid argument supplied for foreach() C:\xampp\htdocs\siap-dev\application\views\Pages\v_infopajakdjp.php 122
+ERROR - 2025-03-04 10:12:08 --> Severity: Notice --> Undefined variable: datapagu C:\xampp\htdocs\siap-dev\application\views\Pages\v_infopajakdjp.php 122
+ERROR - 2025-03-04 10:12:08 --> Severity: Warning --> Invalid argument supplied for foreach() C:\xampp\htdocs\siap-dev\application\views\Pages\v_infopajakdjp.php 122
+ERROR - 2025-03-04 10:12:31 --> Severity: Notice --> Undefined variable: datapagu C:\xampp\htdocs\siap-dev\application\views\Pages\v_infopajakdjp.php 122
+ERROR - 2025-03-04 10:12:31 --> Severity: Warning --> Invalid argument supplied for foreach() C:\xampp\htdocs\siap-dev\application\views\Pages\v_infopajakdjp.php 122
+ERROR - 2025-03-04 10:18:45 --> Severity: Notice --> Undefined variable: datapagu C:\xampp\htdocs\siap-dev\application\views\Pages\v_infopajakdjp.php 122
+ERROR - 2025-03-04 10:18:45 --> Severity: Warning --> Invalid argument supplied for foreach() C:\xampp\htdocs\siap-dev\application\views\Pages\v_infopajakdjp.php 122
+ERROR - 2025-03-04 10:22:07 --> Severity: Notice --> Undefined variable: datapagu C:\xampp\htdocs\siap-dev\application\views\Pages\v_infopajakdjp.php 122
+ERROR - 2025-03-04 10:22:07 --> Severity: Warning --> Invalid argument supplied for foreach() C:\xampp\htdocs\siap-dev\application\views\Pages\v_infopajakdjp.php 122
+ERROR - 2025-03-04 10:22:08 --> Severity: Notice --> Undefined variable: datapagu C:\xampp\htdocs\siap-dev\application\views\Pages\v_infopajakdjp.php 122
+ERROR - 2025-03-04 10:22:08 --> Severity: Warning --> Invalid argument supplied for foreach() C:\xampp\htdocs\siap-dev\application\views\Pages\v_infopajakdjp.php 122
+ERROR - 2025-03-04 10:25:09 --> Severity: Notice --> Undefined variable: datapagu C:\xampp\htdocs\siap-dev\application\views\Pages\v_infopajakdjp.php 122
+ERROR - 2025-03-04 10:25:09 --> Severity: Warning --> Invalid argument supplied for foreach() C:\xampp\htdocs\siap-dev\application\views\Pages\v_infopajakdjp.php 122
+ERROR - 2025-03-04 10:25:53 --> Severity: Notice --> Undefined variable: datapagu C:\xampp\htdocs\siap-dev\application\views\Pages\v_infopajakdjp.php 122
+ERROR - 2025-03-04 10:25:53 --> Severity: Warning --> Invalid argument supplied for foreach() C:\xampp\htdocs\siap-dev\application\views\Pages\v_infopajakdjp.php 122
+ERROR - 2025-03-04 10:26:18 --> Severity: Notice --> Undefined variable: datapagu C:\xampp\htdocs\siap-dev\application\views\Pages\v_infopajakdjp.php 122
+ERROR - 2025-03-04 10:26:18 --> Severity: Warning --> Invalid argument supplied for foreach() C:\xampp\htdocs\siap-dev\application\views\Pages\v_infopajakdjp.php 122
+ERROR - 2025-03-04 10:29:39 --> Severity: Notice --> Undefined variable: datapagu C:\xampp\htdocs\siap-dev\application\views\Pages\v_infopajakdjp.php 122
+ERROR - 2025-03-04 10:29:39 --> Severity: Warning --> Invalid argument supplied for foreach() C:\xampp\htdocs\siap-dev\application\views\Pages\v_infopajakdjp.php 122
+ERROR - 2025-03-04 10:29:41 --> Severity: Notice --> Undefined variable: datapagu C:\xampp\htdocs\siap-dev\application\views\Pages\v_infopajakdjp.php 122
+ERROR - 2025-03-04 10:29:41 --> Severity: Warning --> Invalid argument supplied for foreach() C:\xampp\htdocs\siap-dev\application\views\Pages\v_infopajakdjp.php 122
+ERROR - 2025-03-04 10:30:01 --> Severity: Notice --> Undefined variable: datapagu C:\xampp\htdocs\siap-dev\application\views\Pages\v_infopajakdjp.php 122
+ERROR - 2025-03-04 10:30:01 --> Severity: Warning --> Invalid argument supplied for foreach() C:\xampp\htdocs\siap-dev\application\views\Pages\v_infopajakdjp.php 122
+ERROR - 2025-03-04 10:34:44 --> Severity: Notice --> Undefined variable: datapagu C:\xampp\htdocs\siap-dev\application\views\Pages\v_infopajakdjp.php 122
+ERROR - 2025-03-04 10:34:44 --> Severity: Warning --> Invalid argument supplied for foreach() C:\xampp\htdocs\siap-dev\application\views\Pages\v_infopajakdjp.php 122
+ERROR - 2025-03-04 10:34:59 --> 404 Page Not Found: InfoPajakDjp/%3C
+ERROR - 2025-03-04 10:35:52 --> Severity: Notice --> Undefined variable: datapagu C:\xampp\htdocs\siap-dev\application\views\Pages\v_infopajakdjp.php 122
+ERROR - 2025-03-04 10:35:52 --> Severity: Warning --> Invalid argument supplied for foreach() C:\xampp\htdocs\siap-dev\application\views\Pages\v_infopajakdjp.php 122
+ERROR - 2025-03-04 10:43:42 --> Severity: Notice --> Undefined variable: datapagu C:\xampp\htdocs\siap-dev\application\views\Pages\v_infopajakdjp.php 122
+ERROR - 2025-03-04 10:43:42 --> Severity: Warning --> Invalid argument supplied for foreach() C:\xampp\htdocs\siap-dev\application\views\Pages\v_infopajakdjp.php 122
+ERROR - 2025-03-04 10:43:51 --> 404 Page Not Found: InfoPajakDjp/Pages
+ERROR - 2025-03-04 10:46:50 --> 404 Page Not Found: InfoPajakDjp/index
+ERROR - 2025-03-04 10:46:53 --> 404 Page Not Found: I/index
+ERROR - 2025-03-04 10:46:57 --> Severity: Warning --> oci_execute(): ORA-00942: table or view does not exist C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2025-03-04 10:46:57 --> Query error: ORA-00942: table or view does not exist - Invalid query: SELECT 
+           A.JENIS ,
+           A.SALDO AS H1,
+           B.SALDO AS H2, 
+           NVL(C.SALDO,0) AS LAST_MONTH
+           FROM EDW.OP_DPK_01_SUM A 
+           LEFT JOIN (SELECT 
+           JENIS ,
+           SALDO
+           FROM EDW.OP_DPK_01_SUM A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+             AND FLAG = 1
+           ) B ON A.JENIS  = B.JENIS
+           LEFT JOIN (SELECT 
+           JENIS , SALDO
+           FROM EDW.OP_DPK_01_SUM  A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1 
+           ) C ON A.JENIS = C.JENIS
+           WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1
+           ORDER BY A.JENIS ASC
+ERROR - 2025-03-04 10:46:57 --> Severity: Warning --> oci_execute(): ORA-00904: &quot;PROCESSING_DT&quot;: invalid identifier C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2025-03-04 10:46:57 --> Query error: ORA-00904: "PROCESSING_DT": invalid identifier - Invalid query: SELECT TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'YYYY-MM-DD') H_1 , TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD')-1,'YYYY-MM-DD') H_2 , TO_CHAR(ADD_MONTHS(TRUNC(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'), 'MM'),0)-1,'YYYY-MM-DD') ABL , TO_CHAR(add_months(trunc(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'mm'),-1),'YYYYMMDD') LM FROM EDW.LOG_IAM li WHERE JOB_NM = 'OP_LOAN_01' AND JOB_STATUS = 'DONE' 
+ERROR - 2025-03-04 10:47:17 --> 404 Page Not Found: InfoPajakDjp/Pages
+ERROR - 2025-03-04 10:49:50 --> 404 Page Not Found: InfoPajakDjp/Pages
+ERROR - 2025-03-04 10:53:19 --> Severity: Warning --> oci_execute(): ORA-00942: table or view does not exist C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2025-03-04 10:53:19 --> Query error: ORA-00942: table or view does not exist - Invalid query: SELECT 
+           A.JENIS ,
+           A.SALDO AS H1,
+           B.SALDO AS H2, 
+           NVL(C.SALDO,0) AS LAST_MONTH
+           FROM EDW.OP_DPK_01_SUM A 
+           LEFT JOIN (SELECT 
+           JENIS ,
+           SALDO
+           FROM EDW.OP_DPK_01_SUM A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+             AND FLAG = 1
+           ) B ON A.JENIS  = B.JENIS
+           LEFT JOIN (SELECT 
+           JENIS , SALDO
+           FROM EDW.OP_DPK_01_SUM  A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1 
+           ) C ON A.JENIS = C.JENIS
+           WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1
+           ORDER BY A.JENIS ASC
+ERROR - 2025-03-04 10:53:19 --> Severity: Warning --> oci_execute(): ORA-00904: &quot;PROCESSING_DT&quot;: invalid identifier C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2025-03-04 10:53:19 --> Query error: ORA-00904: "PROCESSING_DT": invalid identifier - Invalid query: SELECT TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'YYYY-MM-DD') H_1 , TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD')-1,'YYYY-MM-DD') H_2 , TO_CHAR(ADD_MONTHS(TRUNC(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'), 'MM'),0)-1,'YYYY-MM-DD') ABL , TO_CHAR(add_months(trunc(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'mm'),-1),'YYYYMMDD') LM FROM EDW.LOG_IAM li WHERE JOB_NM = 'OP_LOAN_01' AND JOB_STATUS = 'DONE' 
+ERROR - 2025-03-04 10:53:24 --> Severity: error --> Exception: syntax error, unexpected 'elseif' (T_ELSEIF), expecting end of file C:\xampp\htdocs\siap-dev\application\views\Pages\v_infopajakdjp.php 110
+ERROR - 2025-03-04 10:54:19 --> Severity: Warning --> oci_execute(): ORA-00942: table or view does not exist C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2025-03-04 10:54:19 --> Query error: ORA-00942: table or view does not exist - Invalid query: SELECT 
+           A.JENIS ,
+           A.SALDO AS H1,
+           B.SALDO AS H2, 
+           NVL(C.SALDO,0) AS LAST_MONTH
+           FROM EDW.OP_DPK_01_SUM A 
+           LEFT JOIN (SELECT 
+           JENIS ,
+           SALDO
+           FROM EDW.OP_DPK_01_SUM A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+             AND FLAG = 1
+           ) B ON A.JENIS  = B.JENIS
+           LEFT JOIN (SELECT 
+           JENIS , SALDO
+           FROM EDW.OP_DPK_01_SUM  A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1 
+           ) C ON A.JENIS = C.JENIS
+           WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1
+           ORDER BY A.JENIS ASC
+ERROR - 2025-03-04 10:54:19 --> Severity: Warning --> oci_execute(): ORA-00904: &quot;PROCESSING_DT&quot;: invalid identifier C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2025-03-04 10:54:19 --> Query error: ORA-00904: "PROCESSING_DT": invalid identifier - Invalid query: SELECT TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'YYYY-MM-DD') H_1 , TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD')-1,'YYYY-MM-DD') H_2 , TO_CHAR(ADD_MONTHS(TRUNC(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'), 'MM'),0)-1,'YYYY-MM-DD') ABL , TO_CHAR(add_months(trunc(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'mm'),-1),'YYYYMMDD') LM FROM EDW.LOG_IAM li WHERE JOB_NM = 'OP_LOAN_01' AND JOB_STATUS = 'DONE' 
+ERROR - 2025-03-04 10:54:22 --> Severity: Warning --> oci_execute(): ORA-00942: table or view does not exist C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2025-03-04 10:54:22 --> Query error: ORA-00942: table or view does not exist - Invalid query: SELECT 
+           A.JENIS ,
+           A.SALDO AS H1,
+           B.SALDO AS H2, 
+           NVL(C.SALDO,0) AS LAST_MONTH
+           FROM EDW.OP_DPK_01_SUM A 
+           LEFT JOIN (SELECT 
+           JENIS ,
+           SALDO
+           FROM EDW.OP_DPK_01_SUM A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+             AND FLAG = 1
+           ) B ON A.JENIS  = B.JENIS
+           LEFT JOIN (SELECT 
+           JENIS , SALDO
+           FROM EDW.OP_DPK_01_SUM  A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1 
+           ) C ON A.JENIS = C.JENIS
+           WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1
+           ORDER BY A.JENIS ASC
+ERROR - 2025-03-04 10:54:23 --> Severity: Warning --> oci_execute(): ORA-00904: &quot;PROCESSING_DT&quot;: invalid identifier C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2025-03-04 10:54:23 --> Query error: ORA-00904: "PROCESSING_DT": invalid identifier - Invalid query: SELECT TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'YYYY-MM-DD') H_1 , TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD')-1,'YYYY-MM-DD') H_2 , TO_CHAR(ADD_MONTHS(TRUNC(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'), 'MM'),0)-1,'YYYY-MM-DD') ABL , TO_CHAR(add_months(trunc(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'mm'),-1),'YYYYMMDD') LM FROM EDW.LOG_IAM li WHERE JOB_NM = 'OP_LOAN_01' AND JOB_STATUS = 'DONE' 
+ERROR - 2025-03-04 11:13:47 --> Severity: Warning --> oci_execute(): ORA-00942: table or view does not exist C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2025-03-04 11:13:47 --> Query error: ORA-00942: table or view does not exist - Invalid query: SELECT 
+           A.JENIS ,
+           A.SALDO AS H1,
+           B.SALDO AS H2, 
+           NVL(C.SALDO,0) AS LAST_MONTH
+           FROM EDW.OP_DPK_01_SUM A 
+           LEFT JOIN (SELECT 
+           JENIS ,
+           SALDO
+           FROM EDW.OP_DPK_01_SUM A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+             AND FLAG = 1
+           ) B ON A.JENIS  = B.JENIS
+           LEFT JOIN (SELECT 
+           JENIS , SALDO
+           FROM EDW.OP_DPK_01_SUM  A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1 
+           ) C ON A.JENIS = C.JENIS
+           WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1
+           ORDER BY A.JENIS ASC
+ERROR - 2025-03-04 11:13:47 --> Severity: Warning --> oci_execute(): ORA-00904: &quot;PROCESSING_DT&quot;: invalid identifier C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2025-03-04 11:13:47 --> Query error: ORA-00904: "PROCESSING_DT": invalid identifier - Invalid query: SELECT TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'YYYY-MM-DD') H_1 , TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD')-1,'YYYY-MM-DD') H_2 , TO_CHAR(ADD_MONTHS(TRUNC(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'), 'MM'),0)-1,'YYYY-MM-DD') ABL , TO_CHAR(add_months(trunc(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'mm'),-1),'YYYYMMDD') LM FROM EDW.LOG_IAM li WHERE JOB_NM = 'OP_LOAN_01' AND JOB_STATUS = 'DONE' 
+ERROR - 2025-03-04 11:13:58 --> Severity: Warning --> oci_execute(): ORA-00942: table or view does not exist C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2025-03-04 11:13:58 --> Query error: ORA-00942: table or view does not exist - Invalid query: SELECT 
+           A.JENIS ,
+           A.SALDO AS H1,
+           B.SALDO AS H2, 
+           NVL(C.SALDO,0) AS LAST_MONTH
+           FROM EDW.OP_DPK_01_SUM A 
+           LEFT JOIN (SELECT 
+           JENIS ,
+           SALDO
+           FROM EDW.OP_DPK_01_SUM A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+             AND FLAG = 1
+           ) B ON A.JENIS  = B.JENIS
+           LEFT JOIN (SELECT 
+           JENIS , SALDO
+           FROM EDW.OP_DPK_01_SUM  A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1 
+           ) C ON A.JENIS = C.JENIS
+           WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1
+           ORDER BY A.JENIS ASC
+ERROR - 2025-03-04 11:13:58 --> Severity: Warning --> oci_execute(): ORA-00904: &quot;PROCESSING_DT&quot;: invalid identifier C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2025-03-04 11:13:59 --> Query error: ORA-00904: "PROCESSING_DT": invalid identifier - Invalid query: SELECT TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'YYYY-MM-DD') H_1 , TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD')-1,'YYYY-MM-DD') H_2 , TO_CHAR(ADD_MONTHS(TRUNC(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'), 'MM'),0)-1,'YYYY-MM-DD') ABL , TO_CHAR(add_months(trunc(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'mm'),-1),'YYYYMMDD') LM FROM EDW.LOG_IAM li WHERE JOB_NM = 'OP_LOAN_01' AND JOB_STATUS = 'DONE' 

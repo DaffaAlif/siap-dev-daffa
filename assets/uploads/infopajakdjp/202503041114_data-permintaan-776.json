@@ -1,0 +1,36 @@
+[
+    {
+        "pmtHdr": {
+            "idSrtHdr": 776,
+            "noSurat": "SR-15/IBK/WPJ.30/KP.02/2021",
+            "tglSurat": "2021-07-26",
+            "tahun": 2021,
+            "nipPejabat": "196709061993101001",
+            "namaPejabat": "WINAHJU MAHARTONO",
+            "nmJabatan": "Kepala Kantor",
+            "kdUnitPengusul": "019",
+            "nmUnitPengusul": "KPP Pratama Jakarta Kebayoran Baru Dua",
+            "periodeAwal": "01-01-2023",
+            "periodeAkhir": "31-12-2023",
+            "status": null
+        },
+        "pmtDtls": [
+            {
+                "idSrtDtl": 1163,
+                "idSrtHdr": 776,
+                "nikNasabah": "3601232011840001",
+                "nmNasabah": "ACHMAD LUTHFI",
+                "npwpNasabah": "255871659419000",
+                "alamatNasabah": "KAMPUNG MASJID RT. 03 RW. 02, KUBANG KONDANG KONDANGJAYA CISATA KAB. PANDEGLANG"
+            },
+            {
+                "idSrtDtl": 1164,
+                "idSrtHdr": 776,
+                "nikNasabah": "3173031504890005",
+                "nmNasabah": "PRASETYO WINATA",
+                "npwpNasabah": "076493360032000",
+                "alamatNasabah": "JL. TANGKI IBRAHIM NO.14 RT/RW 004/006 TANGKI TAMAN SARI KOTA ADM. JAKARTA BARAT"
+            }
+        ]
+    }
+]

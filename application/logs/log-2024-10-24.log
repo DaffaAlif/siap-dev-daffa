@@ -1,0 +1,364 @@
+ERROR - 2024-10-24 10:53:57 --> 404 Page Not Found: Error/index
+ERROR - 2024-10-24 11:00:55 --> Severity: Warning --> oci_execute(): ORA-00904: &quot;PROCESSING_DT&quot;: invalid identifier C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-10-24 11:00:55 --> Query error: ORA-00904: "PROCESSING_DT": invalid identifier - Invalid query: SELECT TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'YYYY-MM-DD') H_1 , TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD')-1,'YYYY-MM-DD') H_2 , TO_CHAR(ADD_MONTHS(TRUNC(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'), 'MM'),0)-1,'YYYY-MM-DD') ABL , TO_CHAR(add_months(trunc(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'mm'),-1),'YYYYMMDD') LM FROM EDW.LOG_IAM li WHERE JOB_NM = 'OP_LOAN_01' AND JOB_STATUS = 'DONE' 
+ERROR - 2024-10-24 11:00:55 --> Severity: Warning --> oci_execute(): ORA-00942: table or view does not exist C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-10-24 11:00:55 --> Query error: ORA-00942: table or view does not exist - Invalid query: SELECT 
+           A.JENIS ,
+           A.SALDO AS H1,
+           B.SALDO AS H2, 
+           NVL(C.SALDO,0) AS LAST_MONTH
+           FROM EDW.OP_DPK_01_SUM A 
+           LEFT JOIN (SELECT 
+           JENIS ,
+           SALDO
+           FROM EDW.OP_DPK_01_SUM A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+             AND FLAG = 1
+           ) B ON A.JENIS  = B.JENIS
+           LEFT JOIN (SELECT 
+           JENIS , SALDO
+           FROM EDW.OP_DPK_01_SUM  A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1 
+           ) C ON A.JENIS = C.JENIS
+           WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1
+           ORDER BY A.JENIS ASC
+ERROR - 2024-10-24 11:00:59 --> Query error: [IBM][CLI Driver] SQL30081N  A communication error has been detected. Communication protocol being used: "TCP/IP".  Communication API being used: "SOCKETS".  Location where the error was detected: "10.0.118.60".  Communication function detecting the error: "send".  Protocol specific error code(s): "10054", "*", "0".  SQLSTATE=08001
+ (SQLNumResultCols[-30081] at ext\PDO_IBM-1.3.6\ibm_driver.c:153) - Invalid query: SELECT DISTINCT il.NAMA FROM edw.IA_LATEST il
+ERROR - 2024-10-24 11:01:00 --> Query error: [IBM][CLI Driver] SQL30081N  A communication error has been detected. Communication protocol being used: "TCP/IP".  Communication API being used: "SOCKETS".  Location where the error was detected: "10.0.118.60".  Communication function detecting the error: "send".  Protocol specific error code(s): "10054", "*", "0".  SQLSTATE=08001
+ (SQLNumResultCols[-30081] at ext\PDO_IBM-1.3.6\ibm_driver.c:153) - Invalid query: SELECT DISTINCT il.NAMA FROM edw.IA_LATEST il
+ERROR - 2024-10-24 11:01:07 --> Severity: Warning --> oci_execute(): ORA-00942: table or view does not exist C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-10-24 11:01:07 --> Query error: ORA-00942: table or view does not exist - Invalid query: SELECT 
+           A.JENIS ,
+           A.SALDO AS H1,
+           B.SALDO AS H2, 
+           NVL(C.SALDO,0) AS LAST_MONTH
+           FROM EDW.OP_DPK_01_SUM A 
+           LEFT JOIN (SELECT 
+           JENIS ,
+           SALDO
+           FROM EDW.OP_DPK_01_SUM A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+             AND FLAG = 1
+           ) B ON A.JENIS  = B.JENIS
+           LEFT JOIN (SELECT 
+           JENIS , SALDO
+           FROM EDW.OP_DPK_01_SUM  A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1 
+           ) C ON A.JENIS = C.JENIS
+           WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1
+           ORDER BY A.JENIS ASC
+ERROR - 2024-10-24 11:01:07 --> Severity: Warning --> oci_execute(): ORA-00904: &quot;PROCESSING_DT&quot;: invalid identifier C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-10-24 11:01:07 --> Query error: ORA-00904: "PROCESSING_DT": invalid identifier - Invalid query: SELECT TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'YYYY-MM-DD') H_1 , TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD')-1,'YYYY-MM-DD') H_2 , TO_CHAR(ADD_MONTHS(TRUNC(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'), 'MM'),0)-1,'YYYY-MM-DD') ABL , TO_CHAR(add_months(trunc(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'mm'),-1),'YYYYMMDD') LM FROM EDW.LOG_IAM li WHERE JOB_NM = 'OP_LOAN_01' AND JOB_STATUS = 'DONE' 
+ERROR - 2024-10-24 11:01:53 --> Severity: Warning --> oci_execute(): ORA-00942: table or view does not exist C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-10-24 11:01:53 --> Query error: ORA-00942: table or view does not exist - Invalid query: SELECT 
+           A.JENIS ,
+           A.SALDO AS H1,
+           B.SALDO AS H2, 
+           NVL(C.SALDO,0) AS LAST_MONTH
+           FROM EDW.OP_DPK_01_SUM A 
+           LEFT JOIN (SELECT 
+           JENIS ,
+           SALDO
+           FROM EDW.OP_DPK_01_SUM A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+             AND FLAG = 1
+           ) B ON A.JENIS  = B.JENIS
+           LEFT JOIN (SELECT 
+           JENIS , SALDO
+           FROM EDW.OP_DPK_01_SUM  A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1 
+           ) C ON A.JENIS = C.JENIS
+           WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1
+           ORDER BY A.JENIS ASC
+ERROR - 2024-10-24 11:01:53 --> Severity: Warning --> oci_execute(): ORA-00904: &quot;PROCESSING_DT&quot;: invalid identifier C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-10-24 11:01:53 --> Query error: ORA-00904: "PROCESSING_DT": invalid identifier - Invalid query: SELECT TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'YYYY-MM-DD') H_1 , TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD')-1,'YYYY-MM-DD') H_2 , TO_CHAR(ADD_MONTHS(TRUNC(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'), 'MM'),0)-1,'YYYY-MM-DD') ABL , TO_CHAR(add_months(trunc(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'mm'),-1),'YYYYMMDD') LM FROM EDW.LOG_IAM li WHERE JOB_NM = 'OP_LOAN_01' AND JOB_STATUS = 'DONE' 
+ERROR - 2024-10-24 11:20:02 --> 404 Page Not Found: Assets/login
+ERROR - 2024-10-24 11:22:08 --> 404 Page Not Found: Assets/login
+ERROR - 2024-10-24 11:22:44 --> 404 Page Not Found: Assets/login
+ERROR - 2024-10-24 11:22:49 --> 404 Page Not Found: Assets/login
+ERROR - 2024-10-24 11:24:14 --> 404 Page Not Found: Assets/login
+ERROR - 2024-10-24 11:24:33 --> 404 Page Not Found: Assets/login
+ERROR - 2024-10-24 11:24:59 --> 404 Page Not Found: Assets/login
+ERROR - 2024-10-24 11:25:38 --> 404 Page Not Found: Assets/login
+ERROR - 2024-10-24 11:26:04 --> 404 Page Not Found: Assets/login
+ERROR - 2024-10-24 11:26:38 --> 404 Page Not Found: Assets/login
+ERROR - 2024-10-24 14:05:14 --> Severity: Warning --> oci_execute(): ORA-00904: &quot;PROCESSING_DT&quot;: invalid identifier C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-10-24 14:05:14 --> Query error: ORA-00904: "PROCESSING_DT": invalid identifier - Invalid query: SELECT TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'YYYY-MM-DD') H_1 , TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD')-1,'YYYY-MM-DD') H_2 , TO_CHAR(ADD_MONTHS(TRUNC(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'), 'MM'),0)-1,'YYYY-MM-DD') ABL , TO_CHAR(add_months(trunc(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'mm'),-1),'YYYYMMDD') LM FROM EDW.LOG_IAM li WHERE JOB_NM = 'OP_LOAN_01' AND JOB_STATUS = 'DONE' 
+ERROR - 2024-10-24 14:05:14 --> Severity: Warning --> oci_execute(): ORA-00942: table or view does not exist C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-10-24 14:05:14 --> Query error: ORA-00942: table or view does not exist - Invalid query: SELECT 
+           A.JENIS ,
+           A.SALDO AS H1,
+           B.SALDO AS H2, 
+           NVL(C.SALDO,0) AS LAST_MONTH
+           FROM EDW.OP_DPK_01_SUM A 
+           LEFT JOIN (SELECT 
+           JENIS ,
+           SALDO
+           FROM EDW.OP_DPK_01_SUM A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+             AND FLAG = 4 AND CO_CD = 'ID0010003' 
+           ) B ON A.JENIS  = B.JENIS
+           LEFT JOIN (SELECT 
+           JENIS , SALDO
+           FROM EDW.OP_DPK_01_SUM  A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 4 AND CO_CD = 'ID0010003'  
+           ) C ON A.JENIS = C.JENIS
+           WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 4 AND CO_CD = 'ID0010003' 
+           ORDER BY A.JENIS ASC
+ERROR - 2024-10-24 14:36:50 --> 404 Page Not Found: Assets/login
+ERROR - 2024-10-24 14:37:34 --> 404 Page Not Found: Assets/login
+ERROR - 2024-10-24 14:38:10 --> 404 Page Not Found: Assets/login
+ERROR - 2024-10-24 14:38:17 --> 404 Page Not Found: Assets/login
+ERROR - 2024-10-24 14:43:11 --> Severity: Warning --> oci_execute(): ORA-00942: table or view does not exist C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-10-24 14:43:11 --> Query error: ORA-00942: table or view does not exist - Invalid query: SELECT 
+           A.JENIS ,
+           A.SALDO AS H1,
+           B.SALDO AS H2, 
+           NVL(C.SALDO,0) AS LAST_MONTH
+           FROM EDW.OP_DPK_01_SUM A 
+           LEFT JOIN (SELECT 
+           JENIS ,
+           SALDO
+           FROM EDW.OP_DPK_01_SUM A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+             AND FLAG = 1
+           ) B ON A.JENIS  = B.JENIS
+           LEFT JOIN (SELECT 
+           JENIS , SALDO
+           FROM EDW.OP_DPK_01_SUM  A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1 
+           ) C ON A.JENIS = C.JENIS
+           WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1
+           ORDER BY A.JENIS ASC
+ERROR - 2024-10-24 14:43:11 --> Severity: Warning --> oci_execute(): ORA-00904: &quot;PROCESSING_DT&quot;: invalid identifier C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-10-24 14:43:11 --> Query error: ORA-00904: "PROCESSING_DT": invalid identifier - Invalid query: SELECT TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'YYYY-MM-DD') H_1 , TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD')-1,'YYYY-MM-DD') H_2 , TO_CHAR(ADD_MONTHS(TRUNC(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'), 'MM'),0)-1,'YYYY-MM-DD') ABL , TO_CHAR(add_months(trunc(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'mm'),-1),'YYYYMMDD') LM FROM EDW.LOG_IAM li WHERE JOB_NM = 'OP_LOAN_01' AND JOB_STATUS = 'DONE' 
+ERROR - 2024-10-24 14:43:13 --> Severity: Warning --> oci_execute(): ORA-00904: &quot;PROCESSING_DT&quot;: invalid identifier C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-10-24 14:43:13 --> Query error: ORA-00904: "PROCESSING_DT": invalid identifier - Invalid query: SELECT TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'YYYY-MM-DD') H_1 , TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD')-1,'YYYY-MM-DD') H_2 , TO_CHAR(ADD_MONTHS(TRUNC(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'), 'MM'),0)-1,'YYYY-MM-DD') ABL , TO_CHAR(add_months(trunc(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'mm'),-1),'YYYYMMDD') LM FROM EDW.LOG_IAM li WHERE JOB_NM = 'OP_LOAN_01' AND JOB_STATUS = 'DONE' 
+ERROR - 2024-10-24 14:43:13 --> Severity: Warning --> oci_execute(): ORA-00942: table or view does not exist C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-10-24 14:43:13 --> Query error: ORA-00942: table or view does not exist - Invalid query: SELECT 
+           A.JENIS ,
+           A.SALDO AS H1,
+           B.SALDO AS H2, 
+           NVL(C.SALDO,0) AS LAST_MONTH
+           FROM EDW.OP_DPK_01_SUM A 
+           LEFT JOIN (SELECT 
+           JENIS ,
+           SALDO
+           FROM EDW.OP_DPK_01_SUM A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+             AND FLAG = 1
+           ) B ON A.JENIS  = B.JENIS
+           LEFT JOIN (SELECT 
+           JENIS , SALDO
+           FROM EDW.OP_DPK_01_SUM  A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1 
+           ) C ON A.JENIS = C.JENIS
+           WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1
+           ORDER BY A.JENIS ASC
+ERROR - 2024-10-24 14:43:30 --> Severity: Warning --> oci_execute(): ORA-00942: table or view does not exist C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-10-24 14:43:30 --> Query error: ORA-00942: table or view does not exist - Invalid query: SELECT 
+           A.JENIS ,
+           A.SALDO AS H1,
+           B.SALDO AS H2, 
+           NVL(C.SALDO,0) AS LAST_MONTH
+           FROM EDW.OP_DPK_01_SUM A 
+           LEFT JOIN (SELECT 
+           JENIS ,
+           SALDO
+           FROM EDW.OP_DPK_01_SUM A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+             AND FLAG = 4 AND CO_CD = 'ID0010003' 
+           ) B ON A.JENIS  = B.JENIS
+           LEFT JOIN (SELECT 
+           JENIS , SALDO
+           FROM EDW.OP_DPK_01_SUM  A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 4 AND CO_CD = 'ID0010003'  
+           ) C ON A.JENIS = C.JENIS
+           WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 4 AND CO_CD = 'ID0010003' 
+           ORDER BY A.JENIS ASC
+ERROR - 2024-10-24 14:43:30 --> Severity: Warning --> oci_execute(): ORA-00904: &quot;PROCESSING_DT&quot;: invalid identifier C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-10-24 14:43:30 --> Query error: ORA-00904: "PROCESSING_DT": invalid identifier - Invalid query: SELECT TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'YYYY-MM-DD') H_1 , TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD')-1,'YYYY-MM-DD') H_2 , TO_CHAR(ADD_MONTHS(TRUNC(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'), 'MM'),0)-1,'YYYY-MM-DD') ABL , TO_CHAR(add_months(trunc(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'mm'),-1),'YYYYMMDD') LM FROM EDW.LOG_IAM li WHERE JOB_NM = 'OP_LOAN_01' AND JOB_STATUS = 'DONE' 
+ERROR - 2024-10-24 14:47:51 --> 404 Page Not Found: Migrasi/%3C
+ERROR - 2024-10-24 14:47:51 --> 404 Page Not Found: Migrasi/%3C
+ERROR - 2024-10-24 14:48:07 --> 404 Page Not Found: Migrasi/%3C
+ERROR - 2024-10-24 14:48:08 --> 404 Page Not Found: Assets/login
+ERROR - 2024-10-24 14:48:16 --> 404 Page Not Found: Migrasi/%3C
+ERROR - 2024-10-24 14:48:16 --> 404 Page Not Found: Migrasi/%3C
+ERROR - 2024-10-24 14:48:16 --> 404 Page Not Found: Assets/login
+ERROR - 2024-10-24 14:50:14 --> 404 Page Not Found: Migrasi/%3C
+ERROR - 2024-10-24 14:50:14 --> 404 Page Not Found: Migrasi/%3C
+ERROR - 2024-10-24 14:50:32 --> 404 Page Not Found: Migrasi/%3C
+ERROR - 2024-10-24 14:50:32 --> 404 Page Not Found: Migrasi/%3C
+ERROR - 2024-10-24 14:50:33 --> 404 Page Not Found: Assets/login
+ERROR - 2024-10-24 14:51:06 --> 404 Page Not Found: Migrasi/%3C
+ERROR - 2024-10-24 14:51:06 --> 404 Page Not Found: Migrasi/%3C
+ERROR - 2024-10-24 14:51:15 --> 404 Page Not Found: Migrasi/%3C
+ERROR - 2024-10-24 14:51:15 --> 404 Page Not Found: Migrasi/%3C
+ERROR - 2024-10-24 14:51:15 --> 404 Page Not Found: Assets/login
+ERROR - 2024-10-24 14:51:23 --> 404 Page Not Found: Migrasi/%3C
+ERROR - 2024-10-24 14:51:23 --> 404 Page Not Found: Migrasi/%3C
+ERROR - 2024-10-24 14:51:28 --> 404 Page Not Found: Migrasi/%3C
+ERROR - 2024-10-24 14:51:28 --> 404 Page Not Found: Migrasi/%3C
+ERROR - 2024-10-24 14:51:29 --> 404 Page Not Found: Assets/login
+ERROR - 2024-10-24 14:51:40 --> 404 Page Not Found: Migrasi/%3C
+ERROR - 2024-10-24 14:51:40 --> 404 Page Not Found: Migrasi/%3C
+ERROR - 2024-10-24 14:55:53 --> Severity: Warning --> oci_execute(): ORA-01400: cannot insert NULL into (&quot;USMAN&quot;.&quot;SIAP_USERS&quot;.&quot;EMAIL&quot;) C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-10-24 14:55:53 --> Query error: ORA-01400: cannot insert NULL into ("USMAN"."SIAP_USERS"."EMAIL") - Invalid query: INSERT INTO usman.SIAP_USERS (ID, NAME, EMAIL, IMAGE, PASSWORD, ROLE_ID, IS_ACTIVE, DATE_CREATED, DIVISI, BRANCH_CD, ROLE, INPUTTER, START_DT, USER_TYPE, END_DT, LAST_LOGIN)
+VALUES ('343', 'RANU PIRMANSYAH','', 'default.jpg',NULL,2,1,TO_CHAR(SYSDATE, 'YYYY-MM-DD HH24:MI:SS'), 'CABANG','',NULL, NULL, TO_CHAR(SYSDATE, 'YYYY-MM-DD'), 'CABANG', TO_CHAR(SYSDATE+365, 'YYYY-MM-DD'), NULL)
+ERROR - 2024-10-24 14:55:57 --> Severity: Warning --> oci_execute(): ORA-01400: cannot insert NULL into (&quot;USMAN&quot;.&quot;SIAP_USERS&quot;.&quot;EMAIL&quot;) C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-10-24 14:55:57 --> Query error: ORA-01400: cannot insert NULL into ("USMAN"."SIAP_USERS"."EMAIL") - Invalid query: INSERT INTO usman.SIAP_USERS (ID, NAME, EMAIL, IMAGE, PASSWORD, ROLE_ID, IS_ACTIVE, DATE_CREATED, DIVISI, BRANCH_CD, ROLE, INPUTTER, START_DT, USER_TYPE, END_DT, LAST_LOGIN)
+VALUES ('343', 'RANU PIRMANSYAH','', 'default.jpg',NULL,2,1,TO_CHAR(SYSDATE, 'YYYY-MM-DD HH24:MI:SS'), 'CABANG','',NULL, NULL, TO_CHAR(SYSDATE, 'YYYY-MM-DD'), 'CABANG', TO_CHAR(SYSDATE+365, 'YYYY-MM-DD'), NULL)
+ERROR - 2024-10-24 14:55:59 --> Severity: Warning --> oci_execute(): ORA-01400: cannot insert NULL into (&quot;USMAN&quot;.&quot;SIAP_USERS&quot;.&quot;EMAIL&quot;) C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-10-24 14:55:59 --> Query error: ORA-01400: cannot insert NULL into ("USMAN"."SIAP_USERS"."EMAIL") - Invalid query: INSERT INTO usman.SIAP_USERS (ID, NAME, EMAIL, IMAGE, PASSWORD, ROLE_ID, IS_ACTIVE, DATE_CREATED, DIVISI, BRANCH_CD, ROLE, INPUTTER, START_DT, USER_TYPE, END_DT, LAST_LOGIN)
+VALUES ('343', 'RANU PIRMANSYAH','', 'default.jpg',NULL,2,1,TO_CHAR(SYSDATE, 'YYYY-MM-DD HH24:MI:SS'), 'CABANG','',NULL, NULL, TO_CHAR(SYSDATE, 'YYYY-MM-DD'), 'CABANG', TO_CHAR(SYSDATE+365, 'YYYY-MM-DD'), NULL)
+ERROR - 2024-10-24 14:56:05 --> 404 Page Not Found: Assets/login
+ERROR - 2024-10-24 14:56:41 --> 404 Page Not Found: Assets/login
+ERROR - 2024-10-24 14:57:06 --> 404 Page Not Found: Assets/login
+ERROR - 2024-10-24 14:57:20 --> 404 Page Not Found: Migrasi/%3C
+ERROR - 2024-10-24 14:57:20 --> 404 Page Not Found: Migrasi/%3C
+ERROR - 2024-10-24 14:57:20 --> 404 Page Not Found: Assets/login
+ERROR - 2024-10-24 14:58:31 --> 404 Page Not Found: Migrasi/%3C
+ERROR - 2024-10-24 14:58:31 --> 404 Page Not Found: Migrasi/%3C
+ERROR - 2024-10-24 14:58:31 --> 404 Page Not Found: Assets/login
+ERROR - 2024-10-24 14:59:01 --> 404 Page Not Found: Migrasi/%3C
+ERROR - 2024-10-24 14:59:01 --> 404 Page Not Found: Migrasi/%3C
+ERROR - 2024-10-24 14:59:01 --> 404 Page Not Found: Assets/login
+ERROR - 2024-10-24 14:59:09 --> 404 Page Not Found: Migrasi/%3C
+ERROR - 2024-10-24 14:59:09 --> 404 Page Not Found: Migrasi/%3C
+ERROR - 2024-10-24 14:59:09 --> 404 Page Not Found: Assets/login
+ERROR - 2024-10-24 14:59:11 --> 404 Page Not Found: Migrasi/%3C
+ERROR - 2024-10-24 14:59:11 --> 404 Page Not Found: Migrasi/%3C
+ERROR - 2024-10-24 14:59:12 --> 404 Page Not Found: Assets/login
+ERROR - 2024-10-24 14:59:14 --> 404 Page Not Found: Migrasi/%3C
+ERROR - 2024-10-24 14:59:15 --> 404 Page Not Found: Migrasi/%3C
+ERROR - 2024-10-24 14:59:15 --> 404 Page Not Found: Assets/login
+ERROR - 2024-10-24 15:00:26 --> 404 Page Not Found: Migrasi/%3C
+ERROR - 2024-10-24 15:00:26 --> 404 Page Not Found: Migrasi/%3C
+ERROR - 2024-10-24 15:00:26 --> 404 Page Not Found: Assets/login
+ERROR - 2024-10-24 15:01:09 --> 404 Page Not Found: Migrasi/%3C
+ERROR - 2024-10-24 15:01:09 --> 404 Page Not Found: Migrasi/%3C
+ERROR - 2024-10-24 15:01:09 --> 404 Page Not Found: Assets/login
+ERROR - 2024-10-24 15:04:12 --> 404 Page Not Found: Assets/login
+ERROR - 2024-10-24 15:10:48 --> Severity: Notice --> Undefined variable: berhasil C:\xampp\htdocs\siap-dev\application\controllers\Migrasi.php 38
+ERROR - 2024-10-24 15:11:20 --> Severity: Notice --> Undefined variable: berhasil C:\xampp\htdocs\siap-dev\application\views\componen\v_migrasi.php 50
+ERROR - 2024-10-24 15:11:43 --> 404 Page Not Found: Migrasi/%3C
+ERROR - 2024-10-24 15:11:43 --> 404 Page Not Found: Migrasi/%3C
+ERROR - 2024-10-24 16:12:30 --> Severity: Warning --> oci_execute(): ORA-00942: table or view does not exist C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-10-24 16:12:30 --> Query error: ORA-00942: table or view does not exist - Invalid query: SELECT 
+           A.JENIS ,
+           A.SALDO AS H1,
+           B.SALDO AS H2, 
+           NVL(C.SALDO,0) AS LAST_MONTH
+           FROM EDW.OP_DPK_01_SUM A 
+           LEFT JOIN (SELECT 
+           JENIS ,
+           SALDO
+           FROM EDW.OP_DPK_01_SUM A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+             AND FLAG = 4 AND CO_CD = 'ID0010002' 
+           ) B ON A.JENIS  = B.JENIS
+           LEFT JOIN (SELECT 
+           JENIS , SALDO
+           FROM EDW.OP_DPK_01_SUM  A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 4 AND CO_CD = 'ID0010002'  
+           ) C ON A.JENIS = C.JENIS
+           WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 4 AND CO_CD = 'ID0010002' 
+           ORDER BY A.JENIS ASC
+ERROR - 2024-10-24 16:12:30 --> Severity: Warning --> oci_execute(): ORA-00904: &quot;PROCESSING_DT&quot;: invalid identifier C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-10-24 16:12:30 --> Query error: ORA-00904: "PROCESSING_DT": invalid identifier - Invalid query: SELECT TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'YYYY-MM-DD') H_1 , TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD')-1,'YYYY-MM-DD') H_2 , TO_CHAR(ADD_MONTHS(TRUNC(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'), 'MM'),0)-1,'YYYY-MM-DD') ABL , TO_CHAR(add_months(trunc(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'mm'),-1),'YYYYMMDD') LM FROM EDW.LOG_IAM li WHERE JOB_NM = 'OP_LOAN_01' AND JOB_STATUS = 'DONE' 
+ERROR - 2024-10-24 16:34:42 --> Severity: Warning --> oci_pconnect(): ORA-12170: TNS:Connect timeout occurred C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 239
+ERROR - 2024-10-24 16:34:42 --> Unable to connect to the database
+ERROR - 2024-10-24 16:35:30 --> Severity: Warning --> oci_pconnect(): ORA-12170: TNS:Connect timeout occurred C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 239
+ERROR - 2024-10-24 16:35:30 --> Unable to connect to the database
+ERROR - 2024-10-24 16:36:30 --> Severity: Warning --> oci_pconnect(): ORA-12170: TNS:Connect timeout occurred C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 239
+ERROR - 2024-10-24 16:36:30 --> Unable to connect to the database
+ERROR - 2024-10-24 16:36:57 --> Severity: Warning --> oci_pconnect(): ORA-12170: TNS:Connect timeout occurred C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 239
+ERROR - 2024-10-24 16:36:57 --> Unable to connect to the database
+ERROR - 2024-10-24 16:37:25 --> Severity: Warning --> oci_execute(): ORA-00942: table or view does not exist C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-10-24 16:37:25 --> Query error: ORA-00942: table or view does not exist - Invalid query: SELECT 
+           A.JENIS ,
+           A.SALDO AS H1,
+           B.SALDO AS H2, 
+           NVL(C.SALDO,0) AS LAST_MONTH
+           FROM EDW.OP_DPK_01_SUM A 
+           LEFT JOIN (SELECT 
+           JENIS ,
+           SALDO
+           FROM EDW.OP_DPK_01_SUM A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+             AND FLAG = 4 AND CO_CD = 'ID0010002' 
+           ) B ON A.JENIS  = B.JENIS
+           LEFT JOIN (SELECT 
+           JENIS , SALDO
+           FROM EDW.OP_DPK_01_SUM  A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 4 AND CO_CD = 'ID0010002'  
+           ) C ON A.JENIS = C.JENIS
+           WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 4 AND CO_CD = 'ID0010002' 
+           ORDER BY A.JENIS ASC
+ERROR - 2024-10-24 16:37:25 --> Severity: Warning --> oci_execute(): ORA-00904: &quot;PROCESSING_DT&quot;: invalid identifier C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-10-24 16:37:25 --> Query error: ORA-00904: "PROCESSING_DT": invalid identifier - Invalid query: SELECT TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'YYYY-MM-DD') H_1 , TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD')-1,'YYYY-MM-DD') H_2 , TO_CHAR(ADD_MONTHS(TRUNC(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'), 'MM'),0)-1,'YYYY-MM-DD') ABL , TO_CHAR(add_months(trunc(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'mm'),-1),'YYYYMMDD') LM FROM EDW.LOG_IAM li WHERE JOB_NM = 'OP_LOAN_01' AND JOB_STATUS = 'DONE' 
+ERROR - 2024-10-24 16:40:05 --> 404 Page Not Found: Assets/login
+ERROR - 2024-10-24 16:40:43 --> 404 Page Not Found: Assets/login
+ERROR - 2024-10-24 16:40:46 --> 404 Page Not Found: Assets/login
+ERROR - 2024-10-24 16:41:01 --> 404 Page Not Found: Assets/login
+ERROR - 2024-10-24 16:41:09 --> 404 Page Not Found: Assets/login
+ERROR - 2024-10-24 16:41:57 --> 404 Page Not Found: Assets/login
+ERROR - 2024-10-24 16:41:59 --> 404 Page Not Found: Assets/login
+ERROR - 2024-10-24 16:52:00 --> Severity: Warning --> oci_execute(): ORA-12899: value too large for column &quot;USMAN&quot;.&quot;SIAP_USERS&quot;.&quot;BRANCH_CD&quot; (actual: 22, maximum: 15) C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-10-24 16:52:00 --> Query error: ORA-12899: value too large for column "USMAN"."SIAP_USERS"."BRANCH_CD" (actual: 22, maximum: 15) - Invalid query: INSERT INTO usman.SIAP_USERS (ID, NAME, EMAIL, IMAGE, PASSWORD, ROLE_ID, IS_ACTIVE, DATE_CREATED, DIVISI, BRANCH_CD, ROLE, INPUTTER, START_DT, USER_TYPE, END_DT, LAST_LOGIN)
+VALUES ('343', 'RANU PIRMANSYAH','ranu.pirmansyah@bankbsi.co.id', 'default.jpg',NULL,2,1,TO_CHAR(SYSDATE, 'YYYY-MM-DD HH24:MI:SS'), 'CABANG','ID0010001 - KP NON OPR',NULL, NULL, TO_CHAR(SYSDATE, 'YYYY-MM-DD'), 'CABANG', TO_CHAR(SYSDATE+365, 'YYYY-MM-DD'), NULL)
+ERROR - 2024-10-24 16:53:33 --> Severity: Warning --> oci_execute(): ORA-12899: value too large for column &quot;USMAN&quot;.&quot;SIAP_USERS&quot;.&quot;BRANCH_CD&quot; (actual: 22, maximum: 15) C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-10-24 16:53:33 --> Query error: ORA-12899: value too large for column "USMAN"."SIAP_USERS"."BRANCH_CD" (actual: 22, maximum: 15) - Invalid query: INSERT INTO usman.SIAP_USERS (ID, NAME, EMAIL, IMAGE, PASSWORD, ROLE_ID, IS_ACTIVE, DATE_CREATED, DIVISI, BRANCH_CD, ROLE, INPUTTER, START_DT, USER_TYPE, END_DT, LAST_LOGIN)
+VALUES ('343', 'RANU PIRMANSYAH','ranu.pirmansyah@bankbsi.co.id', 'default.jpg',NULL,2,1,TO_CHAR(SYSDATE, 'YYYY-MM-DD HH24:MI:SS'), 'CABANG','ID0010001 - KP NON OPR',NULL, NULL, TO_CHAR(SYSDATE, 'YYYY-MM-DD'), 'CABANG', TO_CHAR(SYSDATE+365, 'YYYY-MM-DD'), NULL)
+ERROR - 2024-10-24 16:54:44 --> Severity: Warning --> oci_execute(): ORA-12899: value too large for column &quot;USMAN&quot;.&quot;SIAP_USERS&quot;.&quot;BRANCH_CD&quot; (actual: 22, maximum: 15) C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-10-24 16:54:44 --> Query error: ORA-12899: value too large for column "USMAN"."SIAP_USERS"."BRANCH_CD" (actual: 22, maximum: 15) - Invalid query: INSERT INTO usman.SIAP_USERS (ID, NAME, EMAIL, IMAGE, PASSWORD, ROLE_ID, IS_ACTIVE, DATE_CREATED, DIVISI, BRANCH_CD, ROLE, INPUTTER, START_DT, USER_TYPE, END_DT, LAST_LOGIN)
+VALUES ('343', 'RANU PIRMANSYAH','ranu.pirmansyah@bankbsi.co.id', 'default.jpg',NULL,2,1,TO_CHAR(SYSDATE, 'YYYY-MM-DD HH24:MI:SS'), 'CABANG','ID0010001 - KP NON OPR',NULL, NULL, TO_CHAR(SYSDATE, 'YYYY-MM-DD'), 'CABANG', TO_CHAR(SYSDATE+365, 'YYYY-MM-DD'), NULL)
+ERROR - 2024-10-24 16:54:44 --> Severity: Warning --> oci_execute(): ORA-12899: value too large for column &quot;USMAN&quot;.&quot;SIAP_USERS&quot;.&quot;BRANCH_CD&quot; (actual: 22, maximum: 15) C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-10-24 16:54:44 --> Query error: ORA-12899: value too large for column "USMAN"."SIAP_USERS"."BRANCH_CD" (actual: 22, maximum: 15) - Invalid query: INSERT INTO usman.SIAP_USERS (ID, NAME, EMAIL, IMAGE, PASSWORD, ROLE_ID, IS_ACTIVE, DATE_CREATED, DIVISI, BRANCH_CD, ROLE, INPUTTER, START_DT, USER_TYPE, END_DT, LAST_LOGIN)
+VALUES ('343', 'RANU PIRMANSYAH','ranu.pirmansyah@bankbsi.co.id', 'default.jpg',NULL,2,1,TO_CHAR(SYSDATE, 'YYYY-MM-DD HH24:MI:SS'), 'CABANG','ID0010001 - KP NON OPR',NULL, NULL, TO_CHAR(SYSDATE, 'YYYY-MM-DD'), 'CABANG', TO_CHAR(SYSDATE+365, 'YYYY-MM-DD'), NULL)
+ERROR - 2024-10-24 16:57:49 --> Severity: Warning --> oci_execute(): ORA-00904: &quot;PROCESSING_DT&quot;: invalid identifier C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-10-24 16:57:49 --> Query error: ORA-00904: "PROCESSING_DT": invalid identifier - Invalid query: SELECT TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'YYYY-MM-DD') H_1 , TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD')-1,'YYYY-MM-DD') H_2 , TO_CHAR(ADD_MONTHS(TRUNC(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'), 'MM'),0)-1,'YYYY-MM-DD') ABL , TO_CHAR(add_months(trunc(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'mm'),-1),'YYYYMMDD') LM FROM EDW.LOG_IAM li WHERE JOB_NM = 'OP_LOAN_01' AND JOB_STATUS = 'DONE' 
+ERROR - 2024-10-24 16:57:50 --> Severity: Warning --> oci_execute(): ORA-00942: table or view does not exist C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-10-24 16:57:50 --> Query error: ORA-00942: table or view does not exist - Invalid query: SELECT 
+           A.JENIS ,
+           A.SALDO AS H1,
+           B.SALDO AS H2, 
+           NVL(C.SALDO,0) AS LAST_MONTH
+           FROM EDW.OP_DPK_01_SUM A 
+           LEFT JOIN (SELECT 
+           JENIS ,
+           SALDO
+           FROM EDW.OP_DPK_01_SUM A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+             AND FLAG = 4 AND CO_CD = 'ID0010005' 
+           ) B ON A.JENIS  = B.JENIS
+           LEFT JOIN (SELECT 
+           JENIS , SALDO
+           FROM EDW.OP_DPK_01_SUM  A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 4 AND CO_CD = 'ID0010005'  
+           ) C ON A.JENIS = C.JENIS
+           WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 4 AND CO_CD = 'ID0010005' 
+           ORDER BY A.JENIS ASC
+ERROR - 2024-10-24 17:04:14 --> Severity: Warning --> oci_execute(): ORA-00942: table or view does not exist C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-10-24 17:04:14 --> Query error: ORA-00942: table or view does not exist - Invalid query: SELECT 
+           A.JENIS ,
+           A.SALDO AS H1,
+           B.SALDO AS H2, 
+           NVL(C.SALDO,0) AS LAST_MONTH
+           FROM EDW.OP_DPK_01_SUM A 
+           LEFT JOIN (SELECT 
+           JENIS ,
+           SALDO
+           FROM EDW.OP_DPK_01_SUM A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+             AND FLAG = 4 AND CO_CD = 'ID0010006' 
+           ) B ON A.JENIS  = B.JENIS
+           LEFT JOIN (SELECT 
+           JENIS , SALDO
+           FROM EDW.OP_DPK_01_SUM  A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 4 AND CO_CD = 'ID0010006'  
+           ) C ON A.JENIS = C.JENIS
+           WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 4 AND CO_CD = 'ID0010006' 
+           ORDER BY A.JENIS ASC
+ERROR - 2024-10-24 17:04:14 --> Severity: Warning --> oci_execute(): ORA-00904: &quot;PROCESSING_DT&quot;: invalid identifier C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-10-24 17:04:14 --> Query error: ORA-00904: "PROCESSING_DT": invalid identifier - Invalid query: SELECT TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'YYYY-MM-DD') H_1 , TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD')-1,'YYYY-MM-DD') H_2 , TO_CHAR(ADD_MONTHS(TRUNC(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'), 'MM'),0)-1,'YYYY-MM-DD') ABL , TO_CHAR(add_months(trunc(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'mm'),-1),'YYYYMMDD') LM FROM EDW.LOG_IAM li WHERE JOB_NM = 'OP_LOAN_01' AND JOB_STATUS = 'DONE' 

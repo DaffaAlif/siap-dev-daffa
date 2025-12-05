@@ -1,0 +1,83 @@
+ERROR - 2025-06-19 14:57:18 --> Severity: Warning --> oci_execute(): ORA-00942: table or view does not exist C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2025-06-19 14:57:18 --> Query error: ORA-00942: table or view does not exist - Invalid query: SELECT 
+           A.JENIS ,
+           A.SALDO AS H1,
+           B.SALDO AS H2, 
+           NVL(C.SALDO,0) AS LAST_MONTH
+           FROM EDW.OP_DPK_01_SUM A 
+           LEFT JOIN (SELECT 
+           JENIS ,
+           SALDO
+           FROM EDW.OP_DPK_01_SUM A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+             AND FLAG = 1
+           ) B ON A.JENIS  = B.JENIS
+           LEFT JOIN (SELECT 
+           JENIS , SALDO
+           FROM EDW.OP_DPK_01_SUM  A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1 
+           ) C ON A.JENIS = C.JENIS
+           WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1
+           ORDER BY A.JENIS ASC
+ERROR - 2025-06-19 14:57:18 --> Severity: Warning --> oci_execute(): ORA-00904: &quot;PROCESSING_DT&quot;: invalid identifier C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2025-06-19 14:57:18 --> Query error: ORA-00904: "PROCESSING_DT": invalid identifier - Invalid query: SELECT TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'YYYY-MM-DD') H_1 , TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD')-1,'YYYY-MM-DD') H_2 , TO_CHAR(ADD_MONTHS(TRUNC(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'), 'MM'),0)-1,'YYYY-MM-DD') ABL , TO_CHAR(add_months(trunc(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'mm'),-1),'YYYYMMDD') LM FROM EDW.LOG_IAM li WHERE JOB_NM = 'OP_LOAN_01' AND JOB_STATUS = 'DONE' 
+ERROR - 2025-06-19 14:57:32 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrdaily.php 188
+ERROR - 2025-06-19 14:57:32 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrdaily.php 189
+ERROR - 2025-06-19 15:01:25 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrdaily.php 202
+ERROR - 2025-06-19 15:01:25 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrdaily.php 203
+ERROR - 2025-06-19 15:02:42 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrdaily.php 206
+ERROR - 2025-06-19 15:02:42 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrdaily.php 207
+ERROR - 2025-06-19 15:03:26 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrdaily.php 210
+ERROR - 2025-06-19 15:03:26 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrdaily.php 211
+ERROR - 2025-06-19 15:04:15 --> Severity: Notice --> Undefined variable: logdjp C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrdaily.php 107
+ERROR - 2025-06-19 15:04:15 --> Severity: Warning --> Invalid argument supplied for foreach() C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrdaily.php 107
+ERROR - 2025-06-19 15:04:15 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrdaily.php 234
+ERROR - 2025-06-19 15:04:15 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrdaily.php 235
+ERROR - 2025-06-19 15:05:04 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrdaily.php 209
+ERROR - 2025-06-19 15:05:04 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrdaily.php 210
+ERROR - 2025-06-19 15:05:24 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrdaily.php 209
+ERROR - 2025-06-19 15:05:24 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrdaily.php 210
+ERROR - 2025-06-19 15:13:34 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrdaily.php 211
+ERROR - 2025-06-19 15:13:34 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrdaily.php 212
+ERROR - 2025-06-19 15:14:11 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrdaily.php 210
+ERROR - 2025-06-19 15:14:11 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrdaily.php 211
+ERROR - 2025-06-19 15:15:52 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrdaily.php 210
+ERROR - 2025-06-19 15:15:52 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrdaily.php 211
+ERROR - 2025-06-19 15:16:35 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrdaily.php 210
+ERROR - 2025-06-19 15:16:35 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrdaily.php 211
+ERROR - 2025-06-19 15:16:49 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrdaily.php 210
+ERROR - 2025-06-19 15:16:49 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrdaily.php 211
+ERROR - 2025-06-19 15:16:59 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrdaily.php 210
+ERROR - 2025-06-19 15:16:59 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrdaily.php 211
+ERROR - 2025-06-19 15:17:55 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrdaily.php 217
+ERROR - 2025-06-19 15:17:55 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrdaily.php 218
+ERROR - 2025-06-19 15:19:01 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrdaily.php 217
+ERROR - 2025-06-19 15:19:01 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrdaily.php 218
+ERROR - 2025-06-19 15:19:06 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrdaily.php 224
+ERROR - 2025-06-19 15:19:06 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrdaily.php 225
+ERROR - 2025-06-19 15:19:23 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrdaily.php 224
+ERROR - 2025-06-19 15:19:23 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrdaily.php 225
+ERROR - 2025-06-19 15:19:26 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrdaily.php 224
+ERROR - 2025-06-19 15:19:26 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrdaily.php 225
+ERROR - 2025-06-19 15:19:28 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrdaily.php 224
+ERROR - 2025-06-19 15:19:29 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrdaily.php 225
+ERROR - 2025-06-19 15:19:49 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrdaily.php 224
+ERROR - 2025-06-19 15:19:49 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrdaily.php 225
+ERROR - 2025-06-19 15:25:20 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrdaily.php 252
+ERROR - 2025-06-19 15:25:20 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrdaily.php 253
+ERROR - 2025-06-19 15:25:33 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrdaily.php 252
+ERROR - 2025-06-19 15:25:33 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrdaily.php 253
+ERROR - 2025-06-19 15:29:15 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrdaily.php 247
+ERROR - 2025-06-19 15:29:15 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrdaily.php 248
+ERROR - 2025-06-19 15:30:43 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrdaily.php 248
+ERROR - 2025-06-19 15:30:43 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrdaily.php 249
+ERROR - 2025-06-19 15:31:18 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrdaily.php 248
+ERROR - 2025-06-19 15:31:18 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrdaily.php 249
+ERROR - 2025-06-19 15:31:23 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrdaily.php 248
+ERROR - 2025-06-19 15:31:23 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrdaily.php 249
+ERROR - 2025-06-19 15:31:44 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrdaily.php 253
+ERROR - 2025-06-19 15:31:44 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrdaily.php 254
+ERROR - 2025-06-19 15:32:08 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrdaily.php 248
+ERROR - 2025-06-19 15:32:08 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrdaily.php 249
+ERROR - 2025-06-19 15:35:05 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrdaily.php 253
+ERROR - 2025-06-19 15:35:05 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrdaily.php 254

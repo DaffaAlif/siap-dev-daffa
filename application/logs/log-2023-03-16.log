@@ -1,0 +1,452 @@
+ERROR - 2023-03-16 08:27:50 --> 404 Page Not Found: Error/index
+ERROR - 2023-03-16 08:50:58 --> 404 Page Not Found: Error/index
+ERROR - 2023-03-16 10:39:13 --> Severity: Warning --> oci_execute(): ORA-00933: SQL command not properly ended /var/www/html/iam/system/database/drivers/oci8/oci8_driver.php 287
+ERROR - 2023-03-16 10:39:13 --> Query error: ORA-00933: SQL command not properly ended - Invalid query: SELECT SUM(OS) AS OS FROM EDW.OP_LOAN_01_SUM WHERE AS_OF_DT = TO_DATE('2023-03-15','YYYY-MM-DD')  aAND FLAG = '2' and CO_CD = ''  
+ERROR - 2023-03-16 10:39:17 --> Severity: Warning --> oci_execute(): ORA-00933: SQL command not properly ended /var/www/html/iam/system/database/drivers/oci8/oci8_driver.php 287
+ERROR - 2023-03-16 10:39:17 --> Query error: ORA-00933: SQL command not properly ended - Invalid query: SELECT SUM(OS) AS OS FROM EDW.OP_LOAN_01_SUM WHERE AS_OF_DT = TO_DATE('2023-03-15','YYYY-MM-DD')  aAND FLAG = '2' and CO_CD = ''  
+ERROR - 2023-03-16 10:43:20 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-16 10:43:20 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-16 10:43:20 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-16 10:43:20 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-16 10:43:20 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-16 10:43:20 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-16 10:43:20 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-16 10:43:20 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-16 10:43:20 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-16 10:43:20 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-16 10:43:20 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-16 10:43:20 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-16 10:43:20 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-16 10:43:20 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-16 10:43:20 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-16 10:43:20 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-16 10:43:20 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-16 10:43:20 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-16 10:43:20 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-16 10:43:20 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-16 10:43:20 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-16 10:43:20 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-16 10:43:20 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-16 10:43:20 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-16 10:51:54 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-16 10:51:54 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-16 10:51:54 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-16 10:51:54 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-16 10:51:54 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-16 10:51:54 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-16 10:51:54 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-16 10:51:54 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-16 10:51:54 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-16 10:51:54 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-16 10:51:54 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-16 10:51:54 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-16 10:51:54 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-16 10:51:54 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-16 10:51:54 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-16 10:51:54 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-16 10:51:54 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-16 10:51:54 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-16 10:51:54 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-16 10:51:54 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-16 10:51:54 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-16 10:51:54 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-16 10:51:54 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-16 10:51:54 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-16 11:10:22 --> Severity: Warning --> oci_execute(): ORA-00933: SQL command not properly ended /var/www/html/iam/system/database/drivers/oci8/oci8_driver.php 287
+ERROR - 2023-03-16 11:10:22 --> Query error: ORA-00933: SQL command not properly ended - Invalid query: SELECT SUM(OS) AS OS FROM EDW.OP_LOAN_01_SUM WHERE AS_OF_DT = TO_DATE('2023-03-15','YYYY-MM-DD')  aAND FLAG = '2' and CO_CD = ''  
+ERROR - 2023-03-16 11:10:31 --> Severity: Warning --> oci_execute(): ORA-00933: SQL command not properly ended /var/www/html/iam/system/database/drivers/oci8/oci8_driver.php 287
+ERROR - 2023-03-16 11:10:31 --> Query error: ORA-00933: SQL command not properly ended - Invalid query: SELECT SUM(OS) AS OS FROM EDW.OP_LOAN_01_SUM WHERE AS_OF_DT = TO_DATE('2023-03-15','YYYY-MM-DD')  aAND FLAG = '2' and CO_CD = ''  
+ERROR - 2023-03-16 11:37:01 --> 404 Page Not Found: Error/index
+ERROR - 2023-03-16 11:42:47 --> Severity: Warning --> oci_execute(): ORA-00933: SQL command not properly ended /var/www/html/iam/system/database/drivers/oci8/oci8_driver.php 287
+ERROR - 2023-03-16 11:42:47 --> Query error: ORA-00933: SQL command not properly ended - Invalid query: SELECT SUM(OS) AS OS FROM EDW.OP_LOAN_01_SUM WHERE AS_OF_DT = TO_DATE('2023-03-15','YYYY-MM-DD')  aAND FLAG = '2' and CO_CD = ''  
+ERROR - 2023-03-16 11:42:54 --> 404 Page Not Found: Assets/login
+ERROR - 2023-03-16 11:42:58 --> Severity: Warning --> oci_execute(): ORA-00933: SQL command not properly ended /var/www/html/iam/system/database/drivers/oci8/oci8_driver.php 287
+ERROR - 2023-03-16 11:42:58 --> Query error: ORA-00933: SQL command not properly ended - Invalid query: SELECT SUM(OS) AS OS FROM EDW.OP_LOAN_01_SUM WHERE AS_OF_DT = TO_DATE('2023-03-15','YYYY-MM-DD')  aAND FLAG = '2' and CO_CD = ''  
+ERROR - 2023-03-16 11:44:16 --> 404 Page Not Found: Assets/login
+ERROR - 2023-03-16 11:46:29 --> 404 Page Not Found: Assets/login
+ERROR - 2023-03-16 11:46:34 --> Severity: Warning --> oci_execute(): ORA-00933: SQL command not properly ended /var/www/html/iam/system/database/drivers/oci8/oci8_driver.php 287
+ERROR - 2023-03-16 11:46:34 --> Query error: ORA-00933: SQL command not properly ended - Invalid query: SELECT SUM(OS) AS OS FROM EDW.OP_LOAN_01_SUM WHERE AS_OF_DT = TO_DATE('2023-03-15','YYYY-MM-DD')  aAND FLAG = '2' and CO_CD = ''  
+ERROR - 2023-03-16 12:48:25 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-16 12:48:25 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-16 12:48:25 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-16 12:48:25 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-16 12:48:25 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-16 12:48:25 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-16 12:48:25 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-16 12:48:25 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-16 12:48:25 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-16 12:48:25 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-16 12:48:25 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-16 12:48:25 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-16 12:48:25 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-16 12:48:25 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-16 12:48:25 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-16 12:48:25 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-16 12:48:25 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-16 12:48:25 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-16 12:48:25 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-16 12:48:25 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-16 12:48:25 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-16 12:48:25 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-16 12:48:25 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-16 12:48:25 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-16 14:09:17 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-16 14:09:17 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-16 14:09:17 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-16 14:09:17 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-16 14:09:17 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-16 14:09:17 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-16 14:09:17 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-16 14:09:17 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-16 14:09:17 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-16 14:09:17 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-16 14:09:17 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-16 14:09:17 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-16 14:09:17 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-16 14:09:17 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-16 14:09:17 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-16 14:09:17 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-16 14:09:17 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-16 14:09:17 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-16 14:09:17 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-16 14:09:17 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-16 14:09:17 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-16 14:09:17 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-16 14:09:17 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-16 14:09:17 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-16 14:11:52 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-16 14:11:52 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-16 14:11:52 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-16 14:11:52 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-16 14:11:52 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-16 14:11:52 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-16 14:11:52 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-16 14:11:52 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-16 14:11:52 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-16 14:11:52 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-16 14:11:52 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-16 14:11:52 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-16 14:11:52 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-16 14:11:52 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-16 14:11:52 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-16 14:11:52 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-16 14:11:52 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-16 14:11:52 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-16 14:11:52 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-16 14:11:52 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-16 14:11:52 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-16 14:11:52 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-16 14:11:52 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-16 14:11:52 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-16 15:08:58 --> Severity: error --> Exception: syntax error, unexpected '13' (T_LNUMBER) /var/www/html/iam/application/controllers/DashboardLoan.php 307
+ERROR - 2023-03-16 15:12:03 --> Severity: Notice --> Undefined variable: name /var/www/html/iam/application/controllers/DashboardLoan.php 298
+ERROR - 2023-03-16 15:12:44 --> Severity: Notice --> Undefined variable: name /var/www/html/iam/application/controllers/DashboardLoan.php 298
+ERROR - 2023-03-16 15:13:27 --> Severity: Notice --> Undefined variable: name /var/www/html/iam/application/controllers/DashboardLoan.php 298
+ERROR - 2023-03-16 15:13:27 --> Severity: Notice --> Undefined variable: name /var/www/html/iam/application/controllers/DashboardLoan.php 298
+ERROR - 2023-03-16 15:14:42 --> Severity: Notice --> Array to string conversion /var/www/html/iam/application/controllers/DashboardLoan.php 310
+ERROR - 2023-03-16 15:14:42 --> Severity: Notice --> Array to string conversion /var/www/html/iam/application/controllers/DashboardLoan.php 310
+ERROR - 2023-03-16 15:14:42 --> Severity: Notice --> Array to string conversion /var/www/html/iam/application/controllers/DashboardLoan.php 310
+ERROR - 2023-03-16 15:14:42 --> Severity: Notice --> Array to string conversion /var/www/html/iam/application/controllers/DashboardLoan.php 310
+ERROR - 2023-03-16 15:14:42 --> Severity: Notice --> Array to string conversion /var/www/html/iam/application/controllers/DashboardLoan.php 310
+ERROR - 2023-03-16 15:14:42 --> Severity: Notice --> Array to string conversion /var/www/html/iam/application/controllers/DashboardLoan.php 310
+ERROR - 2023-03-16 15:14:42 --> Severity: Notice --> Array to string conversion /var/www/html/iam/application/controllers/DashboardLoan.php 310
+ERROR - 2023-03-16 15:14:42 --> Severity: Notice --> Array to string conversion /var/www/html/iam/application/controllers/DashboardLoan.php 310
+ERROR - 2023-03-16 15:14:42 --> Severity: Notice --> Array to string conversion /var/www/html/iam/application/controllers/DashboardLoan.php 310
+ERROR - 2023-03-16 15:14:42 --> Severity: Notice --> Array to string conversion /var/www/html/iam/application/controllers/DashboardLoan.php 310
+ERROR - 2023-03-16 15:14:42 --> Severity: Notice --> Array to string conversion /var/www/html/iam/application/controllers/DashboardLoan.php 310
+ERROR - 2023-03-16 15:14:42 --> Severity: Notice --> Array to string conversion /var/www/html/iam/application/controllers/DashboardLoan.php 310
+ERROR - 2023-03-16 15:14:42 --> Severity: Notice --> Array to string conversion /var/www/html/iam/application/controllers/DashboardLoan.php 310
+ERROR - 2023-03-16 15:14:42 --> Severity: Notice --> Array to string conversion /var/www/html/iam/application/controllers/DashboardLoan.php 310
+ERROR - 2023-03-16 15:14:42 --> Severity: Notice --> Array to string conversion /var/www/html/iam/application/controllers/DashboardLoan.php 310
+ERROR - 2023-03-16 15:14:42 --> Severity: Notice --> Array to string conversion /var/www/html/iam/application/controllers/DashboardLoan.php 310
+ERROR - 2023-03-16 15:14:42 --> Severity: Notice --> Array to string conversion /var/www/html/iam/application/controllers/DashboardLoan.php 310
+ERROR - 2023-03-16 15:14:42 --> Severity: Notice --> Array to string conversion /var/www/html/iam/application/controllers/DashboardLoan.php 310
+ERROR - 2023-03-16 15:14:42 --> Severity: Notice --> Array to string conversion /var/www/html/iam/application/controllers/DashboardLoan.php 310
+ERROR - 2023-03-16 15:14:42 --> Severity: Notice --> Array to string conversion /var/www/html/iam/application/controllers/DashboardLoan.php 310
+ERROR - 2023-03-16 15:14:42 --> Severity: Notice --> Array to string conversion /var/www/html/iam/application/controllers/DashboardLoan.php 310
+ERROR - 2023-03-16 15:14:42 --> Severity: Notice --> Array to string conversion /var/www/html/iam/application/controllers/DashboardLoan.php 310
+ERROR - 2023-03-16 15:14:42 --> Severity: Notice --> Array to string conversion /var/www/html/iam/application/controllers/DashboardLoan.php 310
+ERROR - 2023-03-16 15:14:42 --> Severity: Notice --> Array to string conversion /var/www/html/iam/application/controllers/DashboardLoan.php 310
+ERROR - 2023-03-16 15:14:42 --> Severity: Notice --> Array to string conversion /var/www/html/iam/application/controllers/DashboardLoan.php 310
+ERROR - 2023-03-16 15:14:42 --> Severity: Notice --> Array to string conversion /var/www/html/iam/application/controllers/DashboardLoan.php 310
+ERROR - 2023-03-16 15:14:42 --> Severity: Notice --> Array to string conversion /var/www/html/iam/application/controllers/DashboardLoan.php 310
+ERROR - 2023-03-16 15:14:42 --> Severity: Notice --> Array to string conversion /var/www/html/iam/application/controllers/DashboardLoan.php 310
+ERROR - 2023-03-16 15:14:42 --> Severity: Notice --> Array to string conversion /var/www/html/iam/application/controllers/DashboardLoan.php 310
+ERROR - 2023-03-16 15:14:42 --> Severity: Notice --> Array to string conversion /var/www/html/iam/application/controllers/DashboardLoan.php 310
+ERROR - 2023-03-16 15:14:42 --> Severity: Notice --> Array to string conversion /var/www/html/iam/application/controllers/DashboardLoan.php 310
+ERROR - 2023-03-16 15:14:42 --> Severity: Notice --> Array to string conversion /var/www/html/iam/application/controllers/DashboardLoan.php 310
+ERROR - 2023-03-16 15:14:42 --> Severity: Notice --> Array to string conversion /var/www/html/iam/application/controllers/DashboardLoan.php 310
+ERROR - 2023-03-16 15:14:42 --> Severity: Notice --> Array to string conversion /var/www/html/iam/application/controllers/DashboardLoan.php 310
+ERROR - 2023-03-16 15:14:42 --> Severity: Notice --> Array to string conversion /var/www/html/iam/application/controllers/DashboardLoan.php 310
+ERROR - 2023-03-16 15:14:42 --> Severity: Notice --> Array to string conversion /var/www/html/iam/application/controllers/DashboardLoan.php 310
+ERROR - 2023-03-16 15:14:42 --> Severity: Notice --> Array to string conversion /var/www/html/iam/application/controllers/DashboardLoan.php 310
+ERROR - 2023-03-16 15:14:42 --> Severity: Notice --> Array to string conversion /var/www/html/iam/application/controllers/DashboardLoan.php 310
+ERROR - 2023-03-16 15:14:42 --> Severity: Notice --> Array to string conversion /var/www/html/iam/application/controllers/DashboardLoan.php 310
+ERROR - 2023-03-16 15:14:42 --> Severity: Notice --> Array to string conversion /var/www/html/iam/application/controllers/DashboardLoan.php 310
+ERROR - 2023-03-16 15:14:42 --> Severity: Notice --> Array to string conversion /var/www/html/iam/application/controllers/DashboardLoan.php 310
+ERROR - 2023-03-16 15:14:42 --> Severity: Notice --> Array to string conversion /var/www/html/iam/application/controllers/DashboardLoan.php 310
+ERROR - 2023-03-16 15:14:42 --> Severity: Notice --> Array to string conversion /var/www/html/iam/application/controllers/DashboardLoan.php 310
+ERROR - 2023-03-16 15:14:42 --> Severity: Notice --> Array to string conversion /var/www/html/iam/application/controllers/DashboardLoan.php 310
+ERROR - 2023-03-16 15:14:42 --> Severity: Notice --> Array to string conversion /var/www/html/iam/application/controllers/DashboardLoan.php 310
+ERROR - 2023-03-16 15:14:42 --> Severity: Notice --> Array to string conversion /var/www/html/iam/application/controllers/DashboardLoan.php 310
+ERROR - 2023-03-16 15:14:42 --> Severity: Notice --> Array to string conversion /var/www/html/iam/application/controllers/DashboardLoan.php 310
+ERROR - 2023-03-16 15:14:42 --> Severity: Notice --> Array to string conversion /var/www/html/iam/application/controllers/DashboardLoan.php 310
+ERROR - 2023-03-16 15:14:42 --> Severity: Notice --> Array to string conversion /var/www/html/iam/application/controllers/DashboardLoan.php 310
+ERROR - 2023-03-16 15:14:42 --> Severity: Notice --> Array to string conversion /var/www/html/iam/application/controllers/DashboardLoan.php 310
+ERROR - 2023-03-16 15:47:38 --> Severity: Notice --> Undefined offset: 1 /var/www/html/iam/application/controllers/DashboardLoan.php 306
+ERROR - 2023-03-16 15:49:06 --> Severity: error --> Exception: Object of class CI_DB_oci8_result could not be converted to string /var/www/html/iam/application/controllers/DashboardLoan.php 306
+ERROR - 2023-03-16 15:49:21 --> Severity: error --> Exception: Call to undefined function var_dumo() /var/www/html/iam/application/controllers/DashboardLoan.php 306
+ERROR - 2023-03-16 15:53:01 --> Severity: Notice --> Array to string conversion /var/www/html/iam/application/controllers/DashboardLoan.php 309
+ERROR - 2023-03-16 15:53:01 --> Severity: Notice --> Array to string conversion /var/www/html/iam/application/controllers/DashboardLoan.php 309
+ERROR - 2023-03-16 15:53:01 --> Severity: Notice --> Array to string conversion /var/www/html/iam/application/controllers/DashboardLoan.php 309
+ERROR - 2023-03-16 15:53:01 --> Severity: Notice --> Array to string conversion /var/www/html/iam/application/controllers/DashboardLoan.php 309
+ERROR - 2023-03-16 15:53:01 --> Severity: Notice --> Array to string conversion /var/www/html/iam/application/controllers/DashboardLoan.php 309
+ERROR - 2023-03-16 15:53:01 --> Severity: Notice --> Array to string conversion /var/www/html/iam/application/controllers/DashboardLoan.php 309
+ERROR - 2023-03-16 15:53:01 --> Severity: Notice --> Array to string conversion /var/www/html/iam/application/controllers/DashboardLoan.php 309
+ERROR - 2023-03-16 15:53:01 --> Severity: Notice --> Array to string conversion /var/www/html/iam/application/controllers/DashboardLoan.php 309
+ERROR - 2023-03-16 15:53:01 --> Severity: Notice --> Array to string conversion /var/www/html/iam/application/controllers/DashboardLoan.php 309
+ERROR - 2023-03-16 15:53:01 --> Severity: Notice --> Array to string conversion /var/www/html/iam/application/controllers/DashboardLoan.php 309
+ERROR - 2023-03-16 15:53:19 --> Severity: Notice --> Array to string conversion /var/www/html/iam/application/controllers/DashboardLoan.php 309
+ERROR - 2023-03-16 15:53:19 --> Severity: Notice --> Array to string conversion /var/www/html/iam/application/controllers/DashboardLoan.php 309
+ERROR - 2023-03-16 15:53:19 --> Severity: Notice --> Array to string conversion /var/www/html/iam/application/controllers/DashboardLoan.php 309
+ERROR - 2023-03-16 15:53:19 --> Severity: Notice --> Array to string conversion /var/www/html/iam/application/controllers/DashboardLoan.php 309
+ERROR - 2023-03-16 15:53:19 --> Severity: Notice --> Array to string conversion /var/www/html/iam/application/controllers/DashboardLoan.php 309
+ERROR - 2023-03-16 15:53:19 --> Severity: Notice --> Array to string conversion /var/www/html/iam/application/controllers/DashboardLoan.php 309
+ERROR - 2023-03-16 15:53:19 --> Severity: Notice --> Array to string conversion /var/www/html/iam/application/controllers/DashboardLoan.php 309
+ERROR - 2023-03-16 15:53:19 --> Severity: Notice --> Array to string conversion /var/www/html/iam/application/controllers/DashboardLoan.php 309
+ERROR - 2023-03-16 15:53:19 --> Severity: Notice --> Array to string conversion /var/www/html/iam/application/controllers/DashboardLoan.php 309
+ERROR - 2023-03-16 15:53:19 --> Severity: Notice --> Array to string conversion /var/www/html/iam/application/controllers/DashboardLoan.php 309
+ERROR - 2023-03-16 15:53:21 --> Severity: Notice --> Array to string conversion /var/www/html/iam/application/controllers/DashboardLoan.php 309
+ERROR - 2023-03-16 15:53:21 --> Severity: Notice --> Array to string conversion /var/www/html/iam/application/controllers/DashboardLoan.php 309
+ERROR - 2023-03-16 15:53:21 --> Severity: Notice --> Array to string conversion /var/www/html/iam/application/controllers/DashboardLoan.php 309
+ERROR - 2023-03-16 15:53:21 --> Severity: Notice --> Array to string conversion /var/www/html/iam/application/controllers/DashboardLoan.php 309
+ERROR - 2023-03-16 15:53:21 --> Severity: Notice --> Array to string conversion /var/www/html/iam/application/controllers/DashboardLoan.php 309
+ERROR - 2023-03-16 15:53:21 --> Severity: Notice --> Array to string conversion /var/www/html/iam/application/controllers/DashboardLoan.php 309
+ERROR - 2023-03-16 15:53:21 --> Severity: Notice --> Array to string conversion /var/www/html/iam/application/controllers/DashboardLoan.php 309
+ERROR - 2023-03-16 15:53:21 --> Severity: Notice --> Array to string conversion /var/www/html/iam/application/controllers/DashboardLoan.php 309
+ERROR - 2023-03-16 15:53:21 --> Severity: Notice --> Array to string conversion /var/www/html/iam/application/controllers/DashboardLoan.php 309
+ERROR - 2023-03-16 15:53:21 --> Severity: Notice --> Array to string conversion /var/www/html/iam/application/controllers/DashboardLoan.php 309
+ERROR - 2023-03-16 15:53:36 --> Severity: Notice --> Array to string conversion /var/www/html/iam/application/controllers/DashboardLoan.php 306
+ERROR - 2023-03-16 15:53:36 --> Severity: Notice --> Undefined variable: Array /var/www/html/iam/application/controllers/DashboardLoan.php 306
+ERROR - 2023-03-16 15:53:42 --> Severity: Notice --> Array to string conversion /var/www/html/iam/application/controllers/DashboardLoan.php 306
+ERROR - 2023-03-16 15:53:42 --> Severity: Notice --> Undefined variable: Array /var/www/html/iam/application/controllers/DashboardLoan.php 306
+ERROR - 2023-03-16 15:53:42 --> Severity: Notice --> Trying to access array offset on value of type null /var/www/html/iam/application/controllers/DashboardLoan.php 306
+ERROR - 2023-03-16 15:53:44 --> Severity: Notice --> Array to string conversion /var/www/html/iam/application/controllers/DashboardLoan.php 306
+ERROR - 2023-03-16 15:53:44 --> Severity: Notice --> Undefined variable: Array /var/www/html/iam/application/controllers/DashboardLoan.php 306
+ERROR - 2023-03-16 15:53:44 --> Severity: Notice --> Trying to access array offset on value of type null /var/www/html/iam/application/controllers/DashboardLoan.php 306
+ERROR - 2023-03-16 15:53:49 --> Severity: Notice --> Array to string conversion /var/www/html/iam/application/controllers/DashboardLoan.php 306
+ERROR - 2023-03-16 15:53:49 --> Severity: Notice --> Undefined variable: Array /var/www/html/iam/application/controllers/DashboardLoan.php 306
+ERROR - 2023-03-16 15:53:49 --> Severity: Notice --> Trying to access array offset on value of type null /var/www/html/iam/application/controllers/DashboardLoan.php 306
+ERROR - 2023-03-16 15:53:56 --> Severity: Notice --> Array to string conversion /var/www/html/iam/application/controllers/DashboardLoan.php 306
+ERROR - 2023-03-16 15:54:18 --> Severity: Notice --> Array to string conversion /var/www/html/iam/application/controllers/DashboardLoan.php 309
+ERROR - 2023-03-16 15:54:18 --> Severity: Notice --> Array to string conversion /var/www/html/iam/application/controllers/DashboardLoan.php 309
+ERROR - 2023-03-16 15:54:18 --> Severity: Notice --> Array to string conversion /var/www/html/iam/application/controllers/DashboardLoan.php 309
+ERROR - 2023-03-16 15:54:18 --> Severity: Notice --> Array to string conversion /var/www/html/iam/application/controllers/DashboardLoan.php 309
+ERROR - 2023-03-16 15:54:18 --> Severity: Notice --> Undefined offset: 5 /var/www/html/iam/application/controllers/DashboardLoan.php 306
+ERROR - 2023-03-16 15:54:18 --> Severity: Notice --> Array to string conversion /var/www/html/iam/application/controllers/DashboardLoan.php 309
+ERROR - 2023-03-16 15:54:18 --> Severity: Notice --> Undefined offset: 6 /var/www/html/iam/application/controllers/DashboardLoan.php 306
+ERROR - 2023-03-16 15:54:18 --> Severity: Notice --> Array to string conversion /var/www/html/iam/application/controllers/DashboardLoan.php 309
+ERROR - 2023-03-16 15:54:18 --> Severity: Notice --> Undefined offset: 7 /var/www/html/iam/application/controllers/DashboardLoan.php 306
+ERROR - 2023-03-16 15:54:18 --> Severity: Notice --> Array to string conversion /var/www/html/iam/application/controllers/DashboardLoan.php 309
+ERROR - 2023-03-16 15:54:18 --> Severity: Notice --> Undefined offset: 8 /var/www/html/iam/application/controllers/DashboardLoan.php 306
+ERROR - 2023-03-16 15:54:18 --> Severity: Notice --> Array to string conversion /var/www/html/iam/application/controllers/DashboardLoan.php 309
+ERROR - 2023-03-16 15:54:18 --> Severity: Notice --> Undefined offset: 9 /var/www/html/iam/application/controllers/DashboardLoan.php 306
+ERROR - 2023-03-16 15:54:18 --> Severity: Notice --> Array to string conversion /var/www/html/iam/application/controllers/DashboardLoan.php 309
+ERROR - 2023-03-16 15:54:30 --> Severity: Notice --> Undefined offset: 5 /var/www/html/iam/application/controllers/DashboardLoan.php 306
+ERROR - 2023-03-16 15:54:30 --> Severity: Notice --> Undefined offset: 6 /var/www/html/iam/application/controllers/DashboardLoan.php 306
+ERROR - 2023-03-16 15:54:30 --> Severity: Notice --> Undefined offset: 7 /var/www/html/iam/application/controllers/DashboardLoan.php 306
+ERROR - 2023-03-16 15:54:30 --> Severity: Notice --> Undefined offset: 8 /var/www/html/iam/application/controllers/DashboardLoan.php 306
+ERROR - 2023-03-16 15:54:30 --> Severity: Notice --> Undefined offset: 9 /var/www/html/iam/application/controllers/DashboardLoan.php 306
+ERROR - 2023-03-16 15:57:03 --> Severity: error --> Exception: syntax error, unexpected 'else' (T_ELSE) /var/www/html/iam/application/controllers/DashboardLoan.php 308
+ERROR - 2023-03-16 15:58:24 --> Severity: Warning --> Use of undefined constant filed_name - assumed 'filed_name' (this will throw an Error in a future version of PHP) /var/www/html/iam/application/controllers/DashboardLoan.php 315
+ERROR - 2023-03-16 15:58:24 --> Severity: Warning --> Use of undefined constant filed_name - assumed 'filed_name' (this will throw an Error in a future version of PHP) /var/www/html/iam/application/controllers/DashboardLoan.php 315
+ERROR - 2023-03-16 15:58:24 --> Severity: Warning --> Use of undefined constant filed_name - assumed 'filed_name' (this will throw an Error in a future version of PHP) /var/www/html/iam/application/controllers/DashboardLoan.php 315
+ERROR - 2023-03-16 15:58:24 --> Severity: Warning --> Use of undefined constant filed_name - assumed 'filed_name' (this will throw an Error in a future version of PHP) /var/www/html/iam/application/controllers/DashboardLoan.php 315
+ERROR - 2023-03-16 15:58:24 --> Severity: Warning --> Use of undefined constant filed_name - assumed 'filed_name' (this will throw an Error in a future version of PHP) /var/www/html/iam/application/controllers/DashboardLoan.php 315
+ERROR - 2023-03-16 15:58:24 --> Severity: Warning --> Use of undefined constant filed_name - assumed 'filed_name' (this will throw an Error in a future version of PHP) /var/www/html/iam/application/controllers/DashboardLoan.php 315
+ERROR - 2023-03-16 15:58:24 --> Severity: Warning --> Use of undefined constant filed_name - assumed 'filed_name' (this will throw an Error in a future version of PHP) /var/www/html/iam/application/controllers/DashboardLoan.php 315
+ERROR - 2023-03-16 15:58:24 --> Severity: Warning --> Use of undefined constant filed_name - assumed 'filed_name' (this will throw an Error in a future version of PHP) /var/www/html/iam/application/controllers/DashboardLoan.php 315
+ERROR - 2023-03-16 15:58:24 --> Severity: Warning --> Use of undefined constant filed_name - assumed 'filed_name' (this will throw an Error in a future version of PHP) /var/www/html/iam/application/controllers/DashboardLoan.php 315
+ERROR - 2023-03-16 15:58:24 --> Severity: Warning --> Use of undefined constant filed_name - assumed 'filed_name' (this will throw an Error in a future version of PHP) /var/www/html/iam/application/controllers/DashboardLoan.php 315
+ERROR - 2023-03-16 15:59:04 --> Severity: Notice --> Array to string conversion /var/www/html/iam/application/controllers/DashboardLoan.php 307
+ERROR - 2023-03-16 15:59:04 --> Severity: Notice --> Array to string conversion /var/www/html/iam/application/controllers/DashboardLoan.php 307
+ERROR - 2023-03-16 15:59:04 --> Severity: Notice --> Array to string conversion /var/www/html/iam/application/controllers/DashboardLoan.php 307
+ERROR - 2023-03-16 15:59:04 --> Severity: Notice --> Array to string conversion /var/www/html/iam/application/controllers/DashboardLoan.php 307
+ERROR - 2023-03-16 15:59:04 --> Severity: Notice --> Array to string conversion /var/www/html/iam/application/controllers/DashboardLoan.php 307
+ERROR - 2023-03-16 15:59:04 --> Severity: Notice --> Array to string conversion /var/www/html/iam/application/controllers/DashboardLoan.php 307
+ERROR - 2023-03-16 15:59:04 --> Severity: Notice --> Array to string conversion /var/www/html/iam/application/controllers/DashboardLoan.php 307
+ERROR - 2023-03-16 15:59:04 --> Severity: Notice --> Array to string conversion /var/www/html/iam/application/controllers/DashboardLoan.php 307
+ERROR - 2023-03-16 15:59:04 --> Severity: Notice --> Array to string conversion /var/www/html/iam/application/controllers/DashboardLoan.php 307
+ERROR - 2023-03-16 15:59:04 --> Severity: Notice --> Array to string conversion /var/www/html/iam/application/controllers/DashboardLoan.php 307
+ERROR - 2023-03-16 15:59:06 --> Severity: Notice --> Array to string conversion /var/www/html/iam/application/controllers/DashboardLoan.php 307
+ERROR - 2023-03-16 15:59:06 --> Severity: Notice --> Array to string conversion /var/www/html/iam/application/controllers/DashboardLoan.php 307
+ERROR - 2023-03-16 15:59:06 --> Severity: Notice --> Array to string conversion /var/www/html/iam/application/controllers/DashboardLoan.php 307
+ERROR - 2023-03-16 15:59:06 --> Severity: Notice --> Array to string conversion /var/www/html/iam/application/controllers/DashboardLoan.php 307
+ERROR - 2023-03-16 15:59:06 --> Severity: Notice --> Array to string conversion /var/www/html/iam/application/controllers/DashboardLoan.php 307
+ERROR - 2023-03-16 15:59:06 --> Severity: Notice --> Array to string conversion /var/www/html/iam/application/controllers/DashboardLoan.php 307
+ERROR - 2023-03-16 15:59:06 --> Severity: Notice --> Array to string conversion /var/www/html/iam/application/controllers/DashboardLoan.php 307
+ERROR - 2023-03-16 15:59:06 --> Severity: Notice --> Array to string conversion /var/www/html/iam/application/controllers/DashboardLoan.php 307
+ERROR - 2023-03-16 15:59:06 --> Severity: Notice --> Array to string conversion /var/www/html/iam/application/controllers/DashboardLoan.php 307
+ERROR - 2023-03-16 15:59:06 --> Severity: Notice --> Array to string conversion /var/www/html/iam/application/controllers/DashboardLoan.php 307
+ERROR - 2023-03-16 15:59:27 --> Severity: Notice --> Undefined offset: 0 /var/www/html/iam/application/controllers/DashboardLoan.php 306
+ERROR - 2023-03-16 17:00:19 --> Severity: Warning --> oci_connect(): ORA-00257: archiver error. Connect internal only, until freed. /var/www/html/iam/system/database/drivers/oci8/oci8_driver.php 239
+ERROR - 2023-03-16 17:00:19 --> Unable to connect to the database
+ERROR - 2023-03-16 17:54:15 --> Severity: Warning --> oci_connect(): ORA-00257: archiver error. Connect internal only, until freed. /var/www/html/iam/system/database/drivers/oci8/oci8_driver.php 239
+ERROR - 2023-03-16 17:54:15 --> Unable to connect to the database
+ERROR - 2023-03-16 18:45:58 --> Severity: Notice --> Undefined offset: 4 /var/www/html/iam/application/controllers/DashboardLoan.php 317
+ERROR - 2023-03-16 18:45:58 --> Severity: Notice --> Undefined offset: 4 /var/www/html/iam/application/controllers/DashboardLoan.php 317
+ERROR - 2023-03-16 18:45:58 --> Severity: Notice --> Undefined offset: 4 /var/www/html/iam/application/controllers/DashboardLoan.php 317
+ERROR - 2023-03-16 18:45:58 --> Severity: Notice --> Undefined offset: 4 /var/www/html/iam/application/controllers/DashboardLoan.php 317
+ERROR - 2023-03-16 18:45:58 --> Severity: Notice --> Undefined offset: 4 /var/www/html/iam/application/controllers/DashboardLoan.php 317
+ERROR - 2023-03-16 18:45:58 --> Severity: Notice --> Undefined offset: 4 /var/www/html/iam/application/controllers/DashboardLoan.php 317
+ERROR - 2023-03-16 18:45:58 --> Severity: Notice --> Undefined offset: 4 /var/www/html/iam/application/controllers/DashboardLoan.php 317
+ERROR - 2023-03-16 18:45:58 --> Severity: Notice --> Undefined offset: 4 /var/www/html/iam/application/controllers/DashboardLoan.php 317
+ERROR - 2023-03-16 18:45:58 --> Severity: Notice --> Undefined offset: 4 /var/www/html/iam/application/controllers/DashboardLoan.php 317
+ERROR - 2023-03-16 18:45:58 --> Severity: Notice --> Undefined offset: 4 /var/www/html/iam/application/controllers/DashboardLoan.php 317
+ERROR - 2023-03-16 18:46:44 --> Severity: Notice --> Undefined offset: 4 /var/www/html/iam/application/controllers/DashboardLoan.php 317
+ERROR - 2023-03-16 18:46:44 --> Severity: Notice --> Undefined offset: 4 /var/www/html/iam/application/controllers/DashboardLoan.php 317
+ERROR - 2023-03-16 18:46:44 --> Severity: Notice --> Undefined offset: 4 /var/www/html/iam/application/controllers/DashboardLoan.php 317
+ERROR - 2023-03-16 18:46:44 --> Severity: Notice --> Undefined offset: 4 /var/www/html/iam/application/controllers/DashboardLoan.php 317
+ERROR - 2023-03-16 18:46:44 --> Severity: Notice --> Undefined offset: 4 /var/www/html/iam/application/controllers/DashboardLoan.php 317
+ERROR - 2023-03-16 18:46:44 --> Severity: Notice --> Undefined offset: 4 /var/www/html/iam/application/controllers/DashboardLoan.php 317
+ERROR - 2023-03-16 18:46:44 --> Severity: Notice --> Undefined offset: 4 /var/www/html/iam/application/controllers/DashboardLoan.php 317
+ERROR - 2023-03-16 18:46:44 --> Severity: Notice --> Undefined offset: 4 /var/www/html/iam/application/controllers/DashboardLoan.php 317
+ERROR - 2023-03-16 18:46:44 --> Severity: Notice --> Undefined offset: 4 /var/www/html/iam/application/controllers/DashboardLoan.php 317
+ERROR - 2023-03-16 18:46:44 --> Severity: Notice --> Undefined offset: 4 /var/www/html/iam/application/controllers/DashboardLoan.php 317
+ERROR - 2023-03-16 18:47:02 --> Severity: Notice --> Undefined offset: 4 /var/www/html/iam/application/controllers/DashboardLoan.php 317
+ERROR - 2023-03-16 18:47:02 --> Severity: Notice --> Undefined offset: 4 /var/www/html/iam/application/controllers/DashboardLoan.php 317
+ERROR - 2023-03-16 18:47:02 --> Severity: Notice --> Undefined offset: 4 /var/www/html/iam/application/controllers/DashboardLoan.php 317
+ERROR - 2023-03-16 18:47:02 --> Severity: Notice --> Undefined offset: 4 /var/www/html/iam/application/controllers/DashboardLoan.php 317
+ERROR - 2023-03-16 18:47:02 --> Severity: Notice --> Undefined offset: 4 /var/www/html/iam/application/controllers/DashboardLoan.php 317
+ERROR - 2023-03-16 18:47:02 --> Severity: Notice --> Undefined offset: 4 /var/www/html/iam/application/controllers/DashboardLoan.php 317
+ERROR - 2023-03-16 18:47:02 --> Severity: Notice --> Undefined offset: 4 /var/www/html/iam/application/controllers/DashboardLoan.php 317
+ERROR - 2023-03-16 18:47:02 --> Severity: Notice --> Undefined offset: 4 /var/www/html/iam/application/controllers/DashboardLoan.php 317
+ERROR - 2023-03-16 18:47:02 --> Severity: Notice --> Undefined offset: 4 /var/www/html/iam/application/controllers/DashboardLoan.php 317
+ERROR - 2023-03-16 18:47:02 --> Severity: Notice --> Undefined offset: 4 /var/www/html/iam/application/controllers/DashboardLoan.php 317
+ERROR - 2023-03-16 19:19:28 --> Severity: error --> Exception: syntax error, unexpected 'public' (T_PUBLIC) /var/www/html/iam/application/controllers/DashboardLoan.php 210
+ERROR - 2023-03-16 19:19:42 --> Severity: error --> Exception: syntax error, unexpected 'public' (T_PUBLIC) /var/www/html/iam/application/controllers/DashboardLoan.php 210
+ERROR - 2023-03-16 19:19:44 --> Severity: error --> Exception: syntax error, unexpected 'public' (T_PUBLIC) /var/www/html/iam/application/controllers/DashboardLoan.php 210
+ERROR - 2023-03-16 19:20:07 --> Severity: error --> Exception: syntax error, unexpected 'public' (T_PUBLIC) /var/www/html/iam/application/controllers/DashboardLoan.php 210
+ERROR - 2023-03-16 19:34:08 --> Severity: error --> Exception: Too few arguments to function DashboardLoan::naikturun(), 4 passed in /var/www/html/iam/application/controllers/DashboardLoan.php on line 94 and exactly 5 expected /var/www/html/iam/application/controllers/DashboardLoan.php 113
+ERROR - 2023-03-16 19:34:43 --> Severity: error --> Exception: Too few arguments to function DashboardLoan::naikturun(), 4 passed in /var/www/html/iam/application/controllers/DashboardLoan.php on line 375 and exactly 5 expected /var/www/html/iam/application/controllers/DashboardLoan.php 113
+ERROR - 2023-03-16 19:34:58 --> Severity: error --> Exception: Too few arguments to function DashboardLoan::naikturun(), 4 passed in /var/www/html/iam/application/controllers/DashboardLoan.php on line 375 and exactly 5 expected /var/www/html/iam/application/controllers/DashboardLoan.php 113
+ERROR - 2023-03-16 19:55:48 --> Severity: Notice --> Undefined index: NPF /var/www/html/iam/application/controllers/DashboardLoan.php 482
+ERROR - 2023-03-16 19:55:48 --> Severity: Warning --> Division by zero /var/www/html/iam/application/controllers/DashboardLoan.php 140
+ERROR - 2023-03-16 19:55:48 --> Severity: Notice --> Undefined index: NPF /var/www/html/iam/application/controllers/DashboardLoan.php 484
+ERROR - 2023-03-16 19:55:48 --> Severity: Warning --> Division by zero /var/www/html/iam/application/controllers/DashboardLoan.php 123
+ERROR - 2023-03-16 19:55:48 --> Severity: Notice --> Undefined index: NPF /var/www/html/iam/application/controllers/DashboardLoan.php 487
+ERROR - 2023-03-16 19:55:48 --> Severity: Warning --> Division by zero /var/www/html/iam/application/controllers/DashboardLoan.php 157
+ERROR - 2023-03-16 19:55:48 --> Severity: Notice --> Undefined index: NPF /var/www/html/iam/application/controllers/DashboardLoan.php 482
+ERROR - 2023-03-16 19:55:48 --> Severity: Warning --> Division by zero /var/www/html/iam/application/controllers/DashboardLoan.php 140
+ERROR - 2023-03-16 19:55:48 --> Severity: Notice --> Undefined index: NPF /var/www/html/iam/application/controllers/DashboardLoan.php 484
+ERROR - 2023-03-16 19:55:48 --> Severity: Warning --> Division by zero /var/www/html/iam/application/controllers/DashboardLoan.php 123
+ERROR - 2023-03-16 19:55:48 --> Severity: Notice --> Undefined index: NPF /var/www/html/iam/application/controllers/DashboardLoan.php 487
+ERROR - 2023-03-16 19:55:48 --> Severity: Warning --> Division by zero /var/www/html/iam/application/controllers/DashboardLoan.php 157
+ERROR - 2023-03-16 19:55:48 --> Severity: Notice --> Undefined index: NPF /var/www/html/iam/application/controllers/DashboardLoan.php 482
+ERROR - 2023-03-16 19:55:48 --> Severity: Warning --> Division by zero /var/www/html/iam/application/controllers/DashboardLoan.php 140
+ERROR - 2023-03-16 19:55:48 --> Severity: Notice --> Undefined index: NPF /var/www/html/iam/application/controllers/DashboardLoan.php 484
+ERROR - 2023-03-16 19:55:48 --> Severity: Warning --> Division by zero /var/www/html/iam/application/controllers/DashboardLoan.php 123
+ERROR - 2023-03-16 19:55:48 --> Severity: Notice --> Undefined index: NPF /var/www/html/iam/application/controllers/DashboardLoan.php 487
+ERROR - 2023-03-16 19:55:48 --> Severity: Warning --> Division by zero /var/www/html/iam/application/controllers/DashboardLoan.php 157
+ERROR - 2023-03-16 19:55:48 --> Severity: Notice --> Undefined index: NPF /var/www/html/iam/application/controllers/DashboardLoan.php 482
+ERROR - 2023-03-16 19:55:48 --> Severity: Warning --> Division by zero /var/www/html/iam/application/controllers/DashboardLoan.php 140
+ERROR - 2023-03-16 19:55:48 --> Severity: Notice --> Undefined index: NPF /var/www/html/iam/application/controllers/DashboardLoan.php 484
+ERROR - 2023-03-16 19:55:48 --> Severity: Warning --> Division by zero /var/www/html/iam/application/controllers/DashboardLoan.php 123
+ERROR - 2023-03-16 19:55:48 --> Severity: Notice --> Undefined index: NPF /var/www/html/iam/application/controllers/DashboardLoan.php 487
+ERROR - 2023-03-16 19:55:48 --> Severity: Warning --> Division by zero /var/www/html/iam/application/controllers/DashboardLoan.php 157
+ERROR - 2023-03-16 19:55:48 --> Severity: Notice --> Undefined index: NPF /var/www/html/iam/application/controllers/DashboardLoan.php 482
+ERROR - 2023-03-16 19:55:48 --> Severity: Warning --> Division by zero /var/www/html/iam/application/controllers/DashboardLoan.php 140
+ERROR - 2023-03-16 19:55:48 --> Severity: Notice --> Undefined index: NPF /var/www/html/iam/application/controllers/DashboardLoan.php 484
+ERROR - 2023-03-16 19:55:48 --> Severity: Warning --> Division by zero /var/www/html/iam/application/controllers/DashboardLoan.php 123
+ERROR - 2023-03-16 19:55:48 --> Severity: Notice --> Undefined index: NPF /var/www/html/iam/application/controllers/DashboardLoan.php 487
+ERROR - 2023-03-16 19:55:48 --> Severity: Warning --> Division by zero /var/www/html/iam/application/controllers/DashboardLoan.php 157
+ERROR - 2023-03-16 19:55:48 --> Severity: Notice --> Undefined index: NPF /var/www/html/iam/application/controllers/DashboardLoan.php 482
+ERROR - 2023-03-16 19:55:48 --> Severity: Warning --> Division by zero /var/www/html/iam/application/controllers/DashboardLoan.php 140
+ERROR - 2023-03-16 19:55:48 --> Severity: Notice --> Undefined index: NPF /var/www/html/iam/application/controllers/DashboardLoan.php 484
+ERROR - 2023-03-16 19:55:48 --> Severity: Warning --> Division by zero /var/www/html/iam/application/controllers/DashboardLoan.php 123
+ERROR - 2023-03-16 19:55:48 --> Severity: Notice --> Undefined index: NPF /var/www/html/iam/application/controllers/DashboardLoan.php 487
+ERROR - 2023-03-16 19:55:48 --> Severity: Warning --> Division by zero /var/www/html/iam/application/controllers/DashboardLoan.php 157
+ERROR - 2023-03-16 19:55:48 --> Severity: Notice --> Undefined index: NPF /var/www/html/iam/application/controllers/DashboardLoan.php 482
+ERROR - 2023-03-16 19:55:48 --> Severity: Warning --> Division by zero /var/www/html/iam/application/controllers/DashboardLoan.php 140
+ERROR - 2023-03-16 19:55:48 --> Severity: Notice --> Undefined index: NPF /var/www/html/iam/application/controllers/DashboardLoan.php 484
+ERROR - 2023-03-16 19:55:48 --> Severity: Warning --> Division by zero /var/www/html/iam/application/controllers/DashboardLoan.php 123
+ERROR - 2023-03-16 19:55:48 --> Severity: Notice --> Undefined index: NPF /var/www/html/iam/application/controllers/DashboardLoan.php 487
+ERROR - 2023-03-16 19:55:48 --> Severity: Warning --> Division by zero /var/www/html/iam/application/controllers/DashboardLoan.php 157
+ERROR - 2023-03-16 19:55:48 --> Severity: Notice --> Undefined index: NPF /var/www/html/iam/application/controllers/DashboardLoan.php 482
+ERROR - 2023-03-16 19:55:48 --> Severity: Warning --> Division by zero /var/www/html/iam/application/controllers/DashboardLoan.php 140
+ERROR - 2023-03-16 19:55:48 --> Severity: Notice --> Undefined index: NPF /var/www/html/iam/application/controllers/DashboardLoan.php 484
+ERROR - 2023-03-16 19:55:48 --> Severity: Warning --> Division by zero /var/www/html/iam/application/controllers/DashboardLoan.php 123
+ERROR - 2023-03-16 19:55:48 --> Severity: Notice --> Undefined index: NPF /var/www/html/iam/application/controllers/DashboardLoan.php 487
+ERROR - 2023-03-16 19:55:48 --> Severity: Warning --> Division by zero /var/www/html/iam/application/controllers/DashboardLoan.php 157
+ERROR - 2023-03-16 19:55:48 --> Severity: Notice --> Undefined index: NPF /var/www/html/iam/application/controllers/DashboardLoan.php 482
+ERROR - 2023-03-16 19:55:48 --> Severity: Warning --> Division by zero /var/www/html/iam/application/controllers/DashboardLoan.php 140
+ERROR - 2023-03-16 19:55:48 --> Severity: Notice --> Undefined index: NPF /var/www/html/iam/application/controllers/DashboardLoan.php 484
+ERROR - 2023-03-16 19:55:48 --> Severity: Warning --> Division by zero /var/www/html/iam/application/controllers/DashboardLoan.php 123
+ERROR - 2023-03-16 19:55:48 --> Severity: Notice --> Undefined index: NPF /var/www/html/iam/application/controllers/DashboardLoan.php 487
+ERROR - 2023-03-16 19:55:48 --> Severity: Warning --> Division by zero /var/www/html/iam/application/controllers/DashboardLoan.php 157
+ERROR - 2023-03-16 19:55:48 --> Severity: Notice --> Undefined index: NPF /var/www/html/iam/application/controllers/DashboardLoan.php 482
+ERROR - 2023-03-16 19:55:48 --> Severity: Warning --> Division by zero /var/www/html/iam/application/controllers/DashboardLoan.php 140
+ERROR - 2023-03-16 19:55:48 --> Severity: Notice --> Undefined index: NPF /var/www/html/iam/application/controllers/DashboardLoan.php 484
+ERROR - 2023-03-16 19:55:48 --> Severity: Warning --> Division by zero /var/www/html/iam/application/controllers/DashboardLoan.php 123
+ERROR - 2023-03-16 19:55:48 --> Severity: Notice --> Undefined index: NPF /var/www/html/iam/application/controllers/DashboardLoan.php 487
+ERROR - 2023-03-16 19:55:48 --> Severity: Warning --> Division by zero /var/www/html/iam/application/controllers/DashboardLoan.php 157
+ERROR - 2023-03-16 19:56:36 --> Severity: Notice --> Undefined index: NPF /var/www/html/iam/application/controllers/DashboardLoan.php 482
+ERROR - 2023-03-16 19:56:36 --> Severity: Warning --> Division by zero /var/www/html/iam/application/controllers/DashboardLoan.php 140
+ERROR - 2023-03-16 19:56:36 --> Severity: Notice --> Undefined index: NPF /var/www/html/iam/application/controllers/DashboardLoan.php 484
+ERROR - 2023-03-16 19:56:36 --> Severity: Warning --> Division by zero /var/www/html/iam/application/controllers/DashboardLoan.php 123
+ERROR - 2023-03-16 19:56:36 --> Severity: Notice --> Undefined index: NPF /var/www/html/iam/application/controllers/DashboardLoan.php 487
+ERROR - 2023-03-16 19:56:36 --> Severity: Warning --> Division by zero /var/www/html/iam/application/controllers/DashboardLoan.php 157
+ERROR - 2023-03-16 19:56:36 --> Severity: Notice --> Undefined index: NPF /var/www/html/iam/application/controllers/DashboardLoan.php 482
+ERROR - 2023-03-16 19:56:36 --> Severity: Warning --> Division by zero /var/www/html/iam/application/controllers/DashboardLoan.php 140
+ERROR - 2023-03-16 19:56:36 --> Severity: Notice --> Undefined index: NPF /var/www/html/iam/application/controllers/DashboardLoan.php 484
+ERROR - 2023-03-16 19:56:36 --> Severity: Warning --> Division by zero /var/www/html/iam/application/controllers/DashboardLoan.php 123
+ERROR - 2023-03-16 19:56:36 --> Severity: Notice --> Undefined index: NPF /var/www/html/iam/application/controllers/DashboardLoan.php 487
+ERROR - 2023-03-16 19:56:36 --> Severity: Warning --> Division by zero /var/www/html/iam/application/controllers/DashboardLoan.php 157
+ERROR - 2023-03-16 19:56:36 --> Severity: Notice --> Undefined index: NPF /var/www/html/iam/application/controllers/DashboardLoan.php 482
+ERROR - 2023-03-16 19:56:36 --> Severity: Warning --> Division by zero /var/www/html/iam/application/controllers/DashboardLoan.php 140
+ERROR - 2023-03-16 19:56:36 --> Severity: Notice --> Undefined index: NPF /var/www/html/iam/application/controllers/DashboardLoan.php 484
+ERROR - 2023-03-16 19:56:36 --> Severity: Warning --> Division by zero /var/www/html/iam/application/controllers/DashboardLoan.php 123
+ERROR - 2023-03-16 19:56:36 --> Severity: Notice --> Undefined index: NPF /var/www/html/iam/application/controllers/DashboardLoan.php 487
+ERROR - 2023-03-16 19:56:36 --> Severity: Warning --> Division by zero /var/www/html/iam/application/controllers/DashboardLoan.php 157
+ERROR - 2023-03-16 19:56:36 --> Severity: Notice --> Undefined index: NPF /var/www/html/iam/application/controllers/DashboardLoan.php 482
+ERROR - 2023-03-16 19:56:36 --> Severity: Warning --> Division by zero /var/www/html/iam/application/controllers/DashboardLoan.php 140
+ERROR - 2023-03-16 19:56:36 --> Severity: Notice --> Undefined index: NPF /var/www/html/iam/application/controllers/DashboardLoan.php 484
+ERROR - 2023-03-16 19:56:36 --> Severity: Warning --> Division by zero /var/www/html/iam/application/controllers/DashboardLoan.php 123
+ERROR - 2023-03-16 19:56:36 --> Severity: Notice --> Undefined index: NPF /var/www/html/iam/application/controllers/DashboardLoan.php 487
+ERROR - 2023-03-16 19:56:36 --> Severity: Warning --> Division by zero /var/www/html/iam/application/controllers/DashboardLoan.php 157
+ERROR - 2023-03-16 19:56:36 --> Severity: Notice --> Undefined index: NPF /var/www/html/iam/application/controllers/DashboardLoan.php 482
+ERROR - 2023-03-16 19:56:36 --> Severity: Warning --> Division by zero /var/www/html/iam/application/controllers/DashboardLoan.php 140
+ERROR - 2023-03-16 19:56:36 --> Severity: Notice --> Undefined index: NPF /var/www/html/iam/application/controllers/DashboardLoan.php 484
+ERROR - 2023-03-16 19:56:36 --> Severity: Warning --> Division by zero /var/www/html/iam/application/controllers/DashboardLoan.php 123
+ERROR - 2023-03-16 19:56:36 --> Severity: Notice --> Undefined index: NPF /var/www/html/iam/application/controllers/DashboardLoan.php 487
+ERROR - 2023-03-16 19:56:36 --> Severity: Warning --> Division by zero /var/www/html/iam/application/controllers/DashboardLoan.php 157
+ERROR - 2023-03-16 19:56:36 --> Severity: Notice --> Undefined index: NPF /var/www/html/iam/application/controllers/DashboardLoan.php 482
+ERROR - 2023-03-16 19:56:36 --> Severity: Warning --> Division by zero /var/www/html/iam/application/controllers/DashboardLoan.php 140
+ERROR - 2023-03-16 19:56:36 --> Severity: Notice --> Undefined index: NPF /var/www/html/iam/application/controllers/DashboardLoan.php 484
+ERROR - 2023-03-16 19:56:36 --> Severity: Warning --> Division by zero /var/www/html/iam/application/controllers/DashboardLoan.php 123
+ERROR - 2023-03-16 19:56:36 --> Severity: Notice --> Undefined index: NPF /var/www/html/iam/application/controllers/DashboardLoan.php 487
+ERROR - 2023-03-16 19:56:36 --> Severity: Warning --> Division by zero /var/www/html/iam/application/controllers/DashboardLoan.php 157
+ERROR - 2023-03-16 19:56:36 --> Severity: Notice --> Undefined index: NPF /var/www/html/iam/application/controllers/DashboardLoan.php 482
+ERROR - 2023-03-16 19:56:36 --> Severity: Warning --> Division by zero /var/www/html/iam/application/controllers/DashboardLoan.php 140
+ERROR - 2023-03-16 19:56:36 --> Severity: Notice --> Undefined index: NPF /var/www/html/iam/application/controllers/DashboardLoan.php 484
+ERROR - 2023-03-16 19:56:36 --> Severity: Warning --> Division by zero /var/www/html/iam/application/controllers/DashboardLoan.php 123
+ERROR - 2023-03-16 19:56:36 --> Severity: Notice --> Undefined index: NPF /var/www/html/iam/application/controllers/DashboardLoan.php 487
+ERROR - 2023-03-16 19:56:36 --> Severity: Warning --> Division by zero /var/www/html/iam/application/controllers/DashboardLoan.php 157
+ERROR - 2023-03-16 19:56:36 --> Severity: Notice --> Undefined index: NPF /var/www/html/iam/application/controllers/DashboardLoan.php 482
+ERROR - 2023-03-16 19:56:36 --> Severity: Warning --> Division by zero /var/www/html/iam/application/controllers/DashboardLoan.php 140
+ERROR - 2023-03-16 19:56:36 --> Severity: Notice --> Undefined index: NPF /var/www/html/iam/application/controllers/DashboardLoan.php 484
+ERROR - 2023-03-16 19:56:36 --> Severity: Warning --> Division by zero /var/www/html/iam/application/controllers/DashboardLoan.php 123
+ERROR - 2023-03-16 19:56:36 --> Severity: Notice --> Undefined index: NPF /var/www/html/iam/application/controllers/DashboardLoan.php 487
+ERROR - 2023-03-16 19:56:36 --> Severity: Warning --> Division by zero /var/www/html/iam/application/controllers/DashboardLoan.php 157
+ERROR - 2023-03-16 19:56:36 --> Severity: Notice --> Undefined index: NPF /var/www/html/iam/application/controllers/DashboardLoan.php 482
+ERROR - 2023-03-16 19:56:36 --> Severity: Warning --> Division by zero /var/www/html/iam/application/controllers/DashboardLoan.php 140
+ERROR - 2023-03-16 19:56:36 --> Severity: Notice --> Undefined index: NPF /var/www/html/iam/application/controllers/DashboardLoan.php 484
+ERROR - 2023-03-16 19:56:36 --> Severity: Warning --> Division by zero /var/www/html/iam/application/controllers/DashboardLoan.php 123
+ERROR - 2023-03-16 19:56:36 --> Severity: Notice --> Undefined index: NPF /var/www/html/iam/application/controllers/DashboardLoan.php 487
+ERROR - 2023-03-16 19:56:36 --> Severity: Warning --> Division by zero /var/www/html/iam/application/controllers/DashboardLoan.php 157
+ERROR - 2023-03-16 19:56:36 --> Severity: Notice --> Undefined index: NPF /var/www/html/iam/application/controllers/DashboardLoan.php 482
+ERROR - 2023-03-16 19:56:36 --> Severity: Warning --> Division by zero /var/www/html/iam/application/controllers/DashboardLoan.php 140
+ERROR - 2023-03-16 19:56:36 --> Severity: Notice --> Undefined index: NPF /var/www/html/iam/application/controllers/DashboardLoan.php 484
+ERROR - 2023-03-16 19:56:36 --> Severity: Warning --> Division by zero /var/www/html/iam/application/controllers/DashboardLoan.php 123
+ERROR - 2023-03-16 19:56:36 --> Severity: Notice --> Undefined index: NPF /var/www/html/iam/application/controllers/DashboardLoan.php 487
+ERROR - 2023-03-16 19:56:36 --> Severity: Warning --> Division by zero /var/www/html/iam/application/controllers/DashboardLoan.php 157

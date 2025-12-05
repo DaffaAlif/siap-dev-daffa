@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" style="margin:auto;background:#fff;display:block;" width="200px" height="200px" viewBox="0 0 100 100" preserveAspectRatio="xMidYMid">
+<clipPath id="cp">
+  <path d="M0 -29 A29 29 0 0 1 0 29 A29 29 0 0 1 0 -29 M9 -1L9 1L17 1L17 -1Z"></path>
+</clipPath>
+<g transform="translate(50,50)">
+<circle clip-path="url(#cp)" cx="0" cy="0" fill="none" r="12" stroke="#026571" stroke-width="6" stroke-dasharray="18.84955592153876 0 0 0 0 75.39822368615503">
+<animate attributeName="stroke-dasharray" dur="1s" repeatCount="indefinite" begin="-0.1s" keyTimes="0;0.2;0.4;0.6;0.8;1" values="
+0 0 0 0 0 75.39822368615503;
+0 0 0 0 0 75.39822368615503;
+0 0 37.69911184307752 0 0 75.39822368615503;
+0 0 75.39822368615503 0 0 75.39822368615503;
+0 0 37.69911184307752 0 0 75.39822368615503;
+0 0 0 0 0 75.39822368615503
+"></animate>
+<animateTransform attributeName="transform" type="rotate" dur="1s" repeatCount="indefinite" begin="-0.1s" values="0;0;0;0;180;360"></animateTransform>
+</circle>
+
+<circle cx="0" cy="0" fill="none" r="19" stroke="#f9ad3c" stroke-width="6" stroke-dasharray="59.690260418206066 0 0 119.38052083641213">
+<animate attributeName="stroke-dasharray" dur="1s" repeatCount="indefinite" begin="0s" values="
+0 0 0 0 0 119.38052083641213;
+0 0 59.690260418206066 0 0 119.38052083641213;
+0 0 59.690260418206066 0 0 119.38052083641213;
+0 0 59.690260418206066 0 0 119.38052083641213;
+0 0 59.690260418206066 0 0 119.38052083641213;
+0 0 0 0 0 119.38052083641213
+"></animate>
+<animateTransform attributeName="transform" type="rotate" dur="1s" repeatCount="indefinite" begin="0s" values="0;0;0;180;180;360"></animateTransform>
+</circle>
+
+<circle cx="0" cy="0" fill="none" r="26" stroke="#13aba4" stroke-width="6" stroke-dasharray="81.68140899333463 0 0 163.36281798666926" transform="rotate(45)">
+<animate attributeName="stroke-dasharray" dur="1s" repeatCount="indefinite" begin="0s" keyTimes="0;0.06;0.1;0.3;0.45;0.5;0.7;0.90;1" values="
+0 0 61.26105674500097 0 0 163.36281798666926;
+0 0 61.26105674500097 0 0 163.36281798666926;
+0 0 81.68140899333463 0 0 163.36281798666926;
+0 0 81.68140899333463 0 0 163.36281798666926;
+0 0 20.420352248333657 0 0 163.36281798666926;
+0 0 20.420352248333657 0 0 163.36281798666926;
+0 0 81.68140899333463 0 0 163.36281798666926;
+0 0 81.68140899333463 0 0 163.36281798666926;
+0 0 61.26105674500097 0 0 163.36281798666926
+"></animate>
+<animateTransform attributeName="transform" type="rotate" dur="1s" repeatCount="indefinite" begin="0s" keyTimes="0;0.06;0.1;0.3;0.5;0.6;0.8;0.90;1" values="-60;0;0;0;180;180;180;180;300"></animateTransform>
+</circle>
+</g>
+</svg>

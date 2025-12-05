@@ -1,0 +1,38 @@
+ERROR - 2023-02-23 10:04:46 --> 404 Page Not Found: Error/index
+ERROR - 2023-02-23 15:49:34 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-23 15:49:34 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-23 15:49:34 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-23 15:49:34 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-23 15:49:34 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-23 15:49:34 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-23 15:49:34 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-23 15:49:34 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-23 15:49:34 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-23 15:49:34 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-23 15:49:34 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-23 15:49:34 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-23 15:49:34 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-23 15:49:34 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-23 15:49:34 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-23 15:49:34 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-23 15:49:34 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-23 15:49:34 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-23 15:49:34 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-23 15:49:34 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-23 15:49:34 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-23 15:49:34 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-23 15:49:34 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-23 15:49:34 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-23 17:58:30 --> Severity: Warning --> oci_execute(): ORA-01722: invalid number /var/www/html/iam/system/database/drivers/oci8/oci8_driver.php 287
+ERROR - 2023-02-23 17:58:30 --> Query error: ORA-01722: invalid number - Invalid query: SELECT *
+FROM "EDW"."V_LOGIN"
+WHERE "EMAIL" = 'hamzah@bankbsi.co.id'
+ERROR - 2023-02-23 17:58:33 --> Severity: Warning --> oci_execute(): ORA-01722: invalid number /var/www/html/iam/system/database/drivers/oci8/oci8_driver.php 287
+ERROR - 2023-02-23 17:58:33 --> Query error: ORA-01722: invalid number - Invalid query: SELECT *
+FROM "EDW"."V_LOGIN"
+WHERE "EMAIL" = 'hamzah@bankbsi.co.id'
+ERROR - 2023-02-23 17:58:39 --> 404 Page Not Found: Assets/login
+ERROR - 2023-02-23 17:58:42 --> Severity: Warning --> oci_execute(): ORA-01722: invalid number /var/www/html/iam/system/database/drivers/oci8/oci8_driver.php 287
+ERROR - 2023-02-23 17:58:42 --> Query error: ORA-01722: invalid number - Invalid query: SELECT *
+FROM "EDW"."V_LOGIN"
+WHERE "EMAIL" = 'hamzah@bankbsi.co.id'

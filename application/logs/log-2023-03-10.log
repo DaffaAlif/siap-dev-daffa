@@ -1,0 +1,308 @@
+ERROR - 2023-03-10 06:31:26 --> 404 Page Not Found: Error/index
+ERROR - 2023-03-10 06:34:49 --> 404 Page Not Found: Error/index
+ERROR - 2023-03-10 08:19:50 --> 404 Page Not Found: Error/index
+ERROR - 2023-03-10 08:26:03 --> 404 Page Not Found: Error/index
+ERROR - 2023-03-10 08:35:49 --> 404 Page Not Found: Error/index
+ERROR - 2023-03-10 08:40:10 --> 404 Page Not Found: Error/index
+ERROR - 2023-03-10 09:02:42 --> 404 Page Not Found: Error/index
+ERROR - 2023-03-10 09:02:55 --> 404 Page Not Found: Error/index
+ERROR - 2023-03-10 09:04:34 --> 404 Page Not Found: Assets/login
+ERROR - 2023-03-10 09:47:03 --> 404 Page Not Found: Error/index
+ERROR - 2023-03-10 09:55:11 --> Severity: Warning --> Division by zero /var/www/html/iam/application/controllers/DashboardLoan.php 121
+ERROR - 2023-03-10 09:55:11 --> Severity: Warning --> Division by zero /var/www/html/iam/application/controllers/DashboardLoan.php 132
+ERROR - 2023-03-10 09:57:08 --> 404 Page Not Found: Error/index
+ERROR - 2023-03-10 09:57:25 --> Severity: Warning --> Division by zero /var/www/html/iam/application/controllers/DashboardLoan.php 121
+ERROR - 2023-03-10 09:57:25 --> Severity: Warning --> Division by zero /var/www/html/iam/application/controllers/DashboardLoan.php 132
+ERROR - 2023-03-10 10:07:45 --> Severity: Warning --> Division by zero /var/www/html/iam/application/controllers/DashboardLoan.php 121
+ERROR - 2023-03-10 10:07:45 --> Severity: Warning --> Division by zero /var/www/html/iam/application/controllers/DashboardLoan.php 132
+ERROR - 2023-03-10 10:08:15 --> Severity: Warning --> Division by zero /var/www/html/iam/application/controllers/DashboardLoan.php 121
+ERROR - 2023-03-10 10:08:15 --> Severity: Warning --> Division by zero /var/www/html/iam/application/controllers/DashboardLoan.php 132
+ERROR - 2023-03-10 10:16:29 --> Severity: Warning --> Division by zero /var/www/html/iam/application/controllers/DashboardLoan.php 121
+ERROR - 2023-03-10 10:16:29 --> Severity: Warning --> Division by zero /var/www/html/iam/application/controllers/DashboardLoan.php 132
+ERROR - 2023-03-10 10:16:32 --> Severity: Warning --> Division by zero /var/www/html/iam/application/controllers/DashboardLoan.php 121
+ERROR - 2023-03-10 10:16:32 --> Severity: Warning --> Division by zero /var/www/html/iam/application/controllers/DashboardLoan.php 132
+ERROR - 2023-03-10 10:18:03 --> Severity: Warning --> Division by zero /var/www/html/iam/application/controllers/DashboardLoan.php 121
+ERROR - 2023-03-10 10:18:03 --> Severity: Warning --> Division by zero /var/www/html/iam/application/controllers/DashboardLoan.php 132
+ERROR - 2023-03-10 10:18:59 --> Severity: Warning --> Division by zero /var/www/html/iam/application/controllers/DashboardLoan.php 121
+ERROR - 2023-03-10 10:18:59 --> Severity: Warning --> Division by zero /var/www/html/iam/application/controllers/DashboardLoan.php 132
+ERROR - 2023-03-10 10:29:08 --> Severity: Warning --> Division by zero /var/www/html/iam/application/controllers/DashboardLoan.php 121
+ERROR - 2023-03-10 10:29:08 --> Severity: Warning --> Division by zero /var/www/html/iam/application/controllers/DashboardLoan.php 132
+ERROR - 2023-03-10 10:30:26 --> Severity: Warning --> Division by zero /var/www/html/iam/application/controllers/DashboardLoan.php 121
+ERROR - 2023-03-10 10:30:26 --> Severity: Warning --> Division by zero /var/www/html/iam/application/controllers/DashboardLoan.php 132
+ERROR - 2023-03-10 10:31:59 --> Severity: Warning --> Division by zero /var/www/html/iam/application/controllers/DashboardLoan.php 121
+ERROR - 2023-03-10 10:31:59 --> Severity: Warning --> Division by zero /var/www/html/iam/application/controllers/DashboardLoan.php 132
+ERROR - 2023-03-10 10:54:23 --> Severity: error --> Exception: syntax error, unexpected 'if' (T_IF) /var/www/html/iam/application/controllers/DashboardLoan.php 38
+ERROR - 2023-03-10 10:54:30 --> Severity: error --> Exception: syntax error, unexpected 'if' (T_IF) /var/www/html/iam/application/controllers/DashboardLoan.php 38
+ERROR - 2023-03-10 11:12:58 --> 404 Page Not Found: Error/index
+ERROR - 2023-03-10 13:29:57 --> 404 Page Not Found: Error/index
+ERROR - 2023-03-10 14:05:26 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 14:05:26 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 14:05:26 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 14:20:57 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-10 14:20:57 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-10 14:20:57 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-10 14:20:57 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-10 14:20:57 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-10 14:20:57 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-10 14:20:57 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-10 14:20:57 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-10 14:20:57 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-10 14:20:57 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-10 14:20:57 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-10 14:20:57 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-10 14:20:57 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-10 14:20:57 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-10 14:20:57 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-10 14:20:57 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-10 14:20:57 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-10 14:20:57 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-10 14:20:57 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-10 14:20:57 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-10 14:20:57 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-10 14:20:57 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-10 14:20:57 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-10 14:20:57 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-10 14:21:36 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-10 14:21:36 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-10 14:21:36 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-10 14:21:36 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-10 14:21:36 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-10 14:21:36 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-10 14:21:36 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-10 14:21:36 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-10 14:21:36 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-10 14:21:36 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-10 14:21:36 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-10 14:21:36 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-10 14:21:36 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-10 14:21:36 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-10 14:21:36 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-10 14:21:36 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-10 14:21:36 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-10 14:21:36 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-10 14:21:36 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-10 14:21:36 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-10 14:21:36 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-10 14:21:36 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-10 14:21:36 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-10 14:21:36 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-10 14:22:04 --> 404 Page Not Found: Assets/login
+ERROR - 2023-03-10 14:22:50 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 14:22:51 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 14:22:51 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 14:23:18 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 14:23:18 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 14:23:19 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 14:25:58 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 14:25:58 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 14:25:58 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 14:26:13 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 14:26:13 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 14:26:13 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 14:26:29 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 14:26:29 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 14:26:29 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 14:26:51 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 14:26:52 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 14:26:52 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 14:27:10 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 14:27:10 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 14:27:10 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 14:27:26 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 14:27:26 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 14:27:27 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 14:27:42 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 14:27:42 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 14:27:43 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 14:27:59 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 14:27:59 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 14:27:59 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 14:28:31 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 14:28:32 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 14:28:32 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 14:28:52 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 14:28:53 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 14:28:53 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 14:29:25 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 14:29:26 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 14:29:26 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 14:29:51 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 14:29:51 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 14:29:51 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 14:30:19 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 14:30:19 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 14:30:19 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 14:30:31 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 14:30:31 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 14:30:31 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 14:30:40 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 14:30:40 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 14:30:41 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 14:30:58 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 14:30:58 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 14:30:58 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 14:31:11 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 14:31:11 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 14:31:11 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 14:32:09 --> 404 Page Not Found: Error/index
+ERROR - 2023-03-10 14:32:12 --> 404 Page Not Found: Error/index
+ERROR - 2023-03-10 14:32:15 --> 404 Page Not Found: Error/index
+ERROR - 2023-03-10 14:32:29 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 14:32:29 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 14:32:29 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 14:33:15 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 14:33:16 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 14:33:16 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 14:33:49 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 14:33:50 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 14:33:50 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 14:34:06 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 14:34:06 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 14:34:06 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 14:37:29 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 14:37:31 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 14:37:32 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 14:40:03 --> 404 Page Not Found: Error/index
+ERROR - 2023-03-10 14:41:33 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 14:41:33 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 14:41:34 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 14:42:44 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 14:42:45 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 14:42:45 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 14:43:14 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 14:43:15 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 14:43:15 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 14:43:46 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 14:43:47 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 14:43:49 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 14:46:05 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 14:46:05 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 14:46:07 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 14:46:24 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 14:46:24 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 14:46:24 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 14:55:43 --> Severity: error --> Exception: syntax error, unexpected '$npf' (T_VARIABLE), expecting ';' or ',' /var/www/html/iam/application/views/chart/dash_loan.php 135
+ERROR - 2023-03-10 15:14:26 --> Severity: Notice --> Undefined variable: npf /var/www/html/iam/application/views/chart/dash_loan.php 77
+ERROR - 2023-03-10 15:14:26 --> Severity: Notice --> Undefined variable: akad /var/www/html/iam/application/views/chart/dash_loan.php 83
+ERROR - 2023-03-10 15:14:26 --> Severity: Notice --> Undefined variable: npf /var/www/html/iam/application/views/chart/dash_loan.php 86
+ERROR - 2023-03-10 15:14:44 --> Severity: Notice --> Undefined variable: npf /var/www/html/iam/application/views/chart/dash_loan.php 190
+ERROR - 2023-03-10 15:14:44 --> Severity: Notice --> Undefined variable: akad /var/www/html/iam/application/views/chart/dash_loan.php 196
+ERROR - 2023-03-10 15:14:44 --> Severity: Notice --> Undefined variable: npf /var/www/html/iam/application/views/chart/dash_loan.php 199
+ERROR - 2023-03-10 15:15:15 --> Severity: Notice --> Undefined variable: npf /var/www/html/iam/application/views/chart/dash_loan.php 165
+ERROR - 2023-03-10 15:15:15 --> Severity: Notice --> Undefined variable: akad /var/www/html/iam/application/views/chart/dash_loan.php 171
+ERROR - 2023-03-10 15:15:15 --> Severity: Notice --> Undefined variable: npf /var/www/html/iam/application/views/chart/dash_loan.php 174
+ERROR - 2023-03-10 15:15:38 --> Severity: Notice --> Undefined variable: npf /var/www/html/iam/application/views/chart/dash_loan.php 165
+ERROR - 2023-03-10 15:15:38 --> Severity: Notice --> Undefined variable: akad /var/www/html/iam/application/views/chart/dash_loan.php 171
+ERROR - 2023-03-10 15:15:38 --> Severity: Notice --> Undefined variable: npf /var/www/html/iam/application/views/chart/dash_loan.php 174
+ERROR - 2023-03-10 15:16:53 --> Severity: Notice --> Undefined variable: npf /var/www/html/iam/application/views/chart/dash_loan.php 166
+ERROR - 2023-03-10 15:16:53 --> Severity: Notice --> Undefined variable: akad /var/www/html/iam/application/views/chart/dash_loan.php 172
+ERROR - 2023-03-10 15:16:53 --> Severity: Notice --> Undefined variable: npf /var/www/html/iam/application/views/chart/dash_loan.php 175
+ERROR - 2023-03-10 15:17:11 --> Severity: Notice --> Undefined variable: npf /var/www/html/iam/application/views/chart/dash_loan.php 168
+ERROR - 2023-03-10 15:17:11 --> Severity: Notice --> Undefined variable: akad /var/www/html/iam/application/views/chart/dash_loan.php 174
+ERROR - 2023-03-10 15:17:11 --> Severity: Notice --> Undefined variable: npf /var/www/html/iam/application/views/chart/dash_loan.php 177
+ERROR - 2023-03-10 15:17:26 --> Severity: Notice --> Undefined variable: npf /var/www/html/iam/application/views/chart/dash_loan.php 168
+ERROR - 2023-03-10 15:17:26 --> Severity: Notice --> Undefined variable: akad /var/www/html/iam/application/views/chart/dash_loan.php 174
+ERROR - 2023-03-10 15:17:26 --> Severity: Notice --> Undefined variable: npf /var/www/html/iam/application/views/chart/dash_loan.php 177
+ERROR - 2023-03-10 15:17:40 --> Severity: Notice --> Undefined variable: npf /var/www/html/iam/application/views/chart/dash_loan.php 163
+ERROR - 2023-03-10 15:17:40 --> Severity: Notice --> Undefined variable: akad /var/www/html/iam/application/views/chart/dash_loan.php 169
+ERROR - 2023-03-10 15:17:40 --> Severity: Notice --> Undefined variable: npf /var/www/html/iam/application/views/chart/dash_loan.php 172
+ERROR - 2023-03-10 15:17:55 --> Severity: Notice --> Undefined variable: npf /var/www/html/iam/application/views/chart/dash_loan.php 163
+ERROR - 2023-03-10 15:17:55 --> Severity: Notice --> Undefined variable: akad /var/www/html/iam/application/views/chart/dash_loan.php 169
+ERROR - 2023-03-10 15:17:55 --> Severity: Notice --> Undefined variable: npf /var/www/html/iam/application/views/chart/dash_loan.php 172
+ERROR - 2023-03-10 15:19:03 --> Severity: Notice --> Undefined variable: npf /var/www/html/iam/application/views/chart/dash_loan.php 162
+ERROR - 2023-03-10 15:19:03 --> Severity: Notice --> Undefined variable: akad /var/www/html/iam/application/views/chart/dash_loan.php 168
+ERROR - 2023-03-10 15:19:03 --> Severity: Notice --> Undefined variable: npf /var/www/html/iam/application/views/chart/dash_loan.php 171
+ERROR - 2023-03-10 15:19:51 --> Severity: Notice --> Undefined variable: npf /var/www/html/iam/application/views/chart/dash_loan.php 164
+ERROR - 2023-03-10 15:19:51 --> Severity: Notice --> Undefined variable: akad /var/www/html/iam/application/views/chart/dash_loan.php 170
+ERROR - 2023-03-10 15:19:51 --> Severity: Notice --> Undefined variable: npf /var/www/html/iam/application/views/chart/dash_loan.php 173
+ERROR - 2023-03-10 15:20:28 --> Severity: Notice --> Undefined variable: npf /var/www/html/iam/application/views/chart/dash_loan.php 164
+ERROR - 2023-03-10 15:20:28 --> Severity: Notice --> Undefined variable: akad /var/www/html/iam/application/views/chart/dash_loan.php 170
+ERROR - 2023-03-10 15:20:28 --> Severity: Notice --> Undefined variable: npf /var/www/html/iam/application/views/chart/dash_loan.php 173
+ERROR - 2023-03-10 15:20:39 --> Severity: Notice --> Undefined variable: npf /var/www/html/iam/application/views/chart/dash_loan.php 164
+ERROR - 2023-03-10 15:20:39 --> Severity: Notice --> Undefined variable: akad /var/www/html/iam/application/views/chart/dash_loan.php 170
+ERROR - 2023-03-10 15:20:39 --> Severity: Notice --> Undefined variable: npf /var/www/html/iam/application/views/chart/dash_loan.php 173
+ERROR - 2023-03-10 15:21:06 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 15:21:06 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 15:21:06 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 15:21:51 --> Severity: Notice --> Undefined variable: npf /var/www/html/iam/application/views/chart/dash_loan.php 164
+ERROR - 2023-03-10 15:21:57 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 15:21:57 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 15:21:58 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 15:22:32 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 15:22:32 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 15:22:32 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 15:57:58 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 15:57:58 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 15:57:58 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 16:02:05 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 16:02:05 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 16:02:05 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 16:02:11 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 16:02:11 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 16:02:11 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 16:02:39 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 16:02:39 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 16:02:39 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 16:02:48 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 16:02:48 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 16:02:48 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 16:03:05 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 16:03:05 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 16:03:05 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 16:25:44 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 16:25:44 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 16:25:44 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 16:26:47 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 16:26:47 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 16:26:47 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 16:27:18 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 16:27:18 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 16:27:18 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 16:27:34 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 16:27:34 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 16:27:34 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 16:29:09 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 16:29:09 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 16:29:09 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 16:29:29 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 16:29:29 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 16:29:29 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 16:30:45 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 16:30:45 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 16:30:45 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 16:31:01 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 16:31:01 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 16:31:01 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 16:31:14 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 16:31:14 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 16:31:14 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 16:31:52 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 16:31:52 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 16:31:52 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 16:32:46 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 16:32:46 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 16:32:46 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 16:32:58 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 16:32:58 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 16:32:58 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 16:33:20 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 16:33:20 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 16:33:20 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 16:33:42 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 16:33:42 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 16:33:42 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 16:35:40 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 16:35:40 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 16:35:40 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 16:36:30 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 16:36:30 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 16:36:30 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 16:37:31 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 16:37:31 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 16:37:31 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 16:43:11 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 16:43:11 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 16:43:11 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 16:46:03 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 16:46:03 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-10 16:46:03 --> 404 Page Not Found: Assets/libs

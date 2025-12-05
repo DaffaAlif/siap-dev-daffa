@@ -1,0 +1,183 @@
+ERROR - 2025-06-24 09:58:39 --> Severity: Warning --> oci_execute(): ORA-00942: table or view does not exist C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2025-06-24 09:58:39 --> Query error: ORA-00942: table or view does not exist - Invalid query: SELECT 
+           A.JENIS ,
+           A.SALDO AS H1,
+           B.SALDO AS H2, 
+           NVL(C.SALDO,0) AS LAST_MONTH
+           FROM EDW.OP_DPK_01_SUM A 
+           LEFT JOIN (SELECT 
+           JENIS ,
+           SALDO
+           FROM EDW.OP_DPK_01_SUM A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+             AND FLAG = 1
+           ) B ON A.JENIS  = B.JENIS
+           LEFT JOIN (SELECT 
+           JENIS , SALDO
+           FROM EDW.OP_DPK_01_SUM  A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1 
+           ) C ON A.JENIS = C.JENIS
+           WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1
+           ORDER BY A.JENIS ASC
+ERROR - 2025-06-24 09:58:40 --> Severity: Warning --> oci_execute(): ORA-00904: &quot;PROCESSING_DT&quot;: invalid identifier C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2025-06-24 09:58:40 --> Query error: ORA-00904: "PROCESSING_DT": invalid identifier - Invalid query: SELECT TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'YYYY-MM-DD') H_1 , TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD')-1,'YYYY-MM-DD') H_2 , TO_CHAR(ADD_MONTHS(TRUNC(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'), 'MM'),0)-1,'YYYY-MM-DD') ABL , TO_CHAR(add_months(trunc(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'mm'),-1),'YYYYMMDD') LM FROM EDW.LOG_IAM li WHERE JOB_NM = 'OP_LOAN_01' AND JOB_STATUS = 'DONE' 
+ERROR - 2025-06-24 10:09:53 --> Severity: Warning --> oci_execute(): ORA-00942: table or view does not exist C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2025-06-24 10:09:53 --> Query error: ORA-00942: table or view does not exist - Invalid query: SELECT 
+           A.JENIS ,
+           A.SALDO AS H1,
+           B.SALDO AS H2, 
+           NVL(C.SALDO,0) AS LAST_MONTH
+           FROM EDW.OP_DPK_01_SUM A 
+           LEFT JOIN (SELECT 
+           JENIS ,
+           SALDO
+           FROM EDW.OP_DPK_01_SUM A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+             AND FLAG = 1
+           ) B ON A.JENIS  = B.JENIS
+           LEFT JOIN (SELECT 
+           JENIS , SALDO
+           FROM EDW.OP_DPK_01_SUM  A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1 
+           ) C ON A.JENIS = C.JENIS
+           WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1
+           ORDER BY A.JENIS ASC
+ERROR - 2025-06-24 10:09:53 --> Severity: Warning --> oci_execute(): ORA-00904: &quot;PROCESSING_DT&quot;: invalid identifier C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2025-06-24 10:09:53 --> Query error: ORA-00904: "PROCESSING_DT": invalid identifier - Invalid query: SELECT TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'YYYY-MM-DD') H_1 , TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD')-1,'YYYY-MM-DD') H_2 , TO_CHAR(ADD_MONTHS(TRUNC(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'), 'MM'),0)-1,'YYYY-MM-DD') ABL , TO_CHAR(add_months(trunc(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'mm'),-1),'YYYYMMDD') LM FROM EDW.LOG_IAM li WHERE JOB_NM = 'OP_LOAN_01' AND JOB_STATUS = 'DONE' 
+ERROR - 2025-06-24 10:10:26 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrmonthend.php 374
+ERROR - 2025-06-24 10:10:26 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrmonthend.php 375
+ERROR - 2025-06-24 10:44:54 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrtimebucket.php 374
+ERROR - 2025-06-24 10:44:54 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrtimebucket.php 375
+ERROR - 2025-06-24 10:48:03 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrtimebucket.php 377
+ERROR - 2025-06-24 10:48:03 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrtimebucket.php 378
+ERROR - 2025-06-24 10:49:03 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrtimebucket.php 377
+ERROR - 2025-06-24 10:49:03 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrtimebucket.php 378
+ERROR - 2025-06-24 10:49:34 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrtimebucket.php 379
+ERROR - 2025-06-24 10:49:34 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrtimebucket.php 380
+ERROR - 2025-06-24 11:00:12 --> Severity: Warning --> oci_execute(): ORA-00942: table or view does not exist C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2025-06-24 11:00:12 --> Query error: ORA-00942: table or view does not exist - Invalid query: SELECT 
+           A.JENIS ,
+           A.SALDO AS H1,
+           B.SALDO AS H2, 
+           NVL(C.SALDO,0) AS LAST_MONTH
+           FROM EDW.OP_DPK_01_SUM A 
+           LEFT JOIN (SELECT 
+           JENIS ,
+           SALDO
+           FROM EDW.OP_DPK_01_SUM A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+             AND FLAG = 1
+           ) B ON A.JENIS  = B.JENIS
+           LEFT JOIN (SELECT 
+           JENIS , SALDO
+           FROM EDW.OP_DPK_01_SUM  A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1 
+           ) C ON A.JENIS = C.JENIS
+           WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1
+           ORDER BY A.JENIS ASC
+ERROR - 2025-06-24 11:00:12 --> Severity: Warning --> oci_execute(): ORA-00904: &quot;PROCESSING_DT&quot;: invalid identifier C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2025-06-24 11:00:12 --> Query error: ORA-00904: "PROCESSING_DT": invalid identifier - Invalid query: SELECT TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'YYYY-MM-DD') H_1 , TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD')-1,'YYYY-MM-DD') H_2 , TO_CHAR(ADD_MONTHS(TRUNC(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'), 'MM'),0)-1,'YYYY-MM-DD') ABL , TO_CHAR(add_months(trunc(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'mm'),-1),'YYYYMMDD') LM FROM EDW.LOG_IAM li WHERE JOB_NM = 'OP_LOAN_01' AND JOB_STATUS = 'DONE' 
+ERROR - 2025-06-24 11:05:03 --> Severity: Warning --> oci_execute(): ORA-00942: table or view does not exist C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2025-06-24 11:05:03 --> Query error: ORA-00942: table or view does not exist - Invalid query: SELECT 
+           A.JENIS ,
+           A.SALDO AS H1,
+           B.SALDO AS H2, 
+           NVL(C.SALDO,0) AS LAST_MONTH
+           FROM EDW.OP_DPK_01_SUM A 
+           LEFT JOIN (SELECT 
+           JENIS ,
+           SALDO
+           FROM EDW.OP_DPK_01_SUM A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+             AND FLAG = 1
+           ) B ON A.JENIS  = B.JENIS
+           LEFT JOIN (SELECT 
+           JENIS , SALDO
+           FROM EDW.OP_DPK_01_SUM  A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1 
+           ) C ON A.JENIS = C.JENIS
+           WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1
+           ORDER BY A.JENIS ASC
+ERROR - 2025-06-24 11:05:03 --> Severity: Warning --> oci_execute(): ORA-00904: &quot;PROCESSING_DT&quot;: invalid identifier C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2025-06-24 11:05:03 --> Query error: ORA-00904: "PROCESSING_DT": invalid identifier - Invalid query: SELECT TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'YYYY-MM-DD') H_1 , TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD')-1,'YYYY-MM-DD') H_2 , TO_CHAR(ADD_MONTHS(TRUNC(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'), 'MM'),0)-1,'YYYY-MM-DD') ABL , TO_CHAR(add_months(trunc(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'mm'),-1),'YYYYMMDD') LM FROM EDW.LOG_IAM li WHERE JOB_NM = 'OP_LOAN_01' AND JOB_STATUS = 'DONE' 
+ERROR - 2025-06-24 11:05:11 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrtimebucket.php 392
+ERROR - 2025-06-24 11:05:11 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrtimebucket.php 393
+ERROR - 2025-06-24 11:05:34 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrtimebucket.php 392
+ERROR - 2025-06-24 11:05:34 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrtimebucket.php 393
+ERROR - 2025-06-24 11:05:42 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrtimebucket.php 392
+ERROR - 2025-06-24 11:05:42 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrtimebucket.php 393
+ERROR - 2025-06-24 11:12:52 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrtimebucket.php 400
+ERROR - 2025-06-24 11:12:52 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrtimebucket.php 401
+ERROR - 2025-06-24 11:13:44 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrtimebucket.php 400
+ERROR - 2025-06-24 11:13:44 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrtimebucket.php 401
+ERROR - 2025-06-24 11:18:22 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrtimebucket.php 478
+ERROR - 2025-06-24 11:18:22 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrtimebucket.php 479
+ERROR - 2025-06-24 11:20:04 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrtimebucket.php 484
+ERROR - 2025-06-24 11:20:04 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrtimebucket.php 485
+ERROR - 2025-06-24 11:20:38 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrtimebucket.php 480
+ERROR - 2025-06-24 11:20:38 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrtimebucket.php 481
+ERROR - 2025-06-24 11:20:49 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrtimebucket.php 481
+ERROR - 2025-06-24 11:20:49 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrtimebucket.php 482
+ERROR - 2025-06-24 11:21:02 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrtimebucket.php 482
+ERROR - 2025-06-24 11:21:02 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrtimebucket.php 483
+ERROR - 2025-06-24 11:21:08 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrtimebucket.php 483
+ERROR - 2025-06-24 11:21:08 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrtimebucket.php 484
+ERROR - 2025-06-24 11:21:15 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrtimebucket.php 484
+ERROR - 2025-06-24 11:21:15 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrtimebucket.php 485
+ERROR - 2025-06-24 11:21:35 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrtimebucket.php 483
+ERROR - 2025-06-24 11:21:35 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrtimebucket.php 484
+ERROR - 2025-06-24 11:22:09 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrtimebucket.php 483
+ERROR - 2025-06-24 11:22:09 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrtimebucket.php 484
+ERROR - 2025-06-24 11:23:22 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrtimebucket.php 483
+ERROR - 2025-06-24 11:23:22 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrtimebucket.php 484
+ERROR - 2025-06-24 11:23:54 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrtimebucket.php 483
+ERROR - 2025-06-24 11:23:54 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrtimebucket.php 484
+ERROR - 2025-06-24 11:36:51 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrtimebucket.php 484
+ERROR - 2025-06-24 11:36:51 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrtimebucket.php 485
+ERROR - 2025-06-24 11:37:03 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrtimebucket.php 484
+ERROR - 2025-06-24 11:37:03 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrtimebucket.php 485
+ERROR - 2025-06-24 11:37:33 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrtimebucket.php 483
+ERROR - 2025-06-24 11:37:33 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrtimebucket.php 484
+ERROR - 2025-06-24 11:38:23 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrtimebucket.php 484
+ERROR - 2025-06-24 11:38:23 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrtimebucket.php 485
+ERROR - 2025-06-24 11:42:01 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrtimebucket.php 484
+ERROR - 2025-06-24 11:42:01 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrtimebucket.php 485
+ERROR - 2025-06-24 11:42:15 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrtimebucket.php 483
+ERROR - 2025-06-24 11:42:15 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrtimebucket.php 484
+ERROR - 2025-06-24 11:42:42 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrtimebucket.php 484
+ERROR - 2025-06-24 11:42:42 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrtimebucket.php 485
+ERROR - 2025-06-24 11:42:48 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrtimebucket.php 483
+ERROR - 2025-06-24 11:42:48 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrtimebucket.php 484
+ERROR - 2025-06-24 11:43:34 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrtimebucket.php 483
+ERROR - 2025-06-24 11:43:34 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrtimebucket.php 484
+ERROR - 2025-06-24 11:43:40 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrtimebucket.php 483
+ERROR - 2025-06-24 11:43:40 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrtimebucket.php 484
+ERROR - 2025-06-24 11:43:50 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrtimebucket.php 483
+ERROR - 2025-06-24 11:43:50 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrtimebucket.php 484
+ERROR - 2025-06-24 15:32:18 --> Severity: Warning --> oci_execute(): ORA-00942: table or view does not exist C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2025-06-24 15:32:19 --> Query error: ORA-00942: table or view does not exist - Invalid query: SELECT 
+           A.JENIS ,
+           A.SALDO AS H1,
+           B.SALDO AS H2, 
+           NVL(C.SALDO,0) AS LAST_MONTH
+           FROM EDW.OP_DPK_01_SUM A 
+           LEFT JOIN (SELECT 
+           JENIS ,
+           SALDO
+           FROM EDW.OP_DPK_01_SUM A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+             AND FLAG = 1
+           ) B ON A.JENIS  = B.JENIS
+           LEFT JOIN (SELECT 
+           JENIS , SALDO
+           FROM EDW.OP_DPK_01_SUM  A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1 
+           ) C ON A.JENIS = C.JENIS
+           WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1
+           ORDER BY A.JENIS ASC
+ERROR - 2025-06-24 15:32:19 --> Severity: Warning --> oci_execute(): ORA-00904: &quot;PROCESSING_DT&quot;: invalid identifier C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2025-06-24 15:32:19 --> Query error: ORA-00904: "PROCESSING_DT": invalid identifier - Invalid query: SELECT TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'YYYY-MM-DD') H_1 , TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD')-1,'YYYY-MM-DD') H_2 , TO_CHAR(ADD_MONTHS(TRUNC(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'), 'MM'),0)-1,'YYYY-MM-DD') ABL , TO_CHAR(add_months(trunc(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'mm'),-1),'YYYYMMDD') LM FROM EDW.LOG_IAM li WHERE JOB_NM = 'OP_LOAN_01' AND JOB_STATUS = 'DONE' 
+ERROR - 2025-06-24 15:36:15 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrtimebucket.php 483
+ERROR - 2025-06-24 15:36:15 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrtimebucket.php 484
+ERROR - 2025-06-24 15:59:14 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrtimebucket.php 483
+ERROR - 2025-06-24 15:59:14 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrtimebucket.php 484

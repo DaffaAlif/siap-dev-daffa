@@ -1,0 +1,206 @@
+ERROR - 2024-07-09 17:00:04 --> Severity: Warning --> oci_execute(): ORA-00904: &quot;PROCESSING_DT&quot;: invalid identifier C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-07-09 17:00:04 --> Query error: ORA-00904: "PROCESSING_DT": invalid identifier - Invalid query: SELECT TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'YYYY-MM-DD') H_1 , TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD')-1,'YYYY-MM-DD') H_2 , TO_CHAR(ADD_MONTHS(TRUNC(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'), 'MM'),0)-1,'YYYY-MM-DD') ABL , TO_CHAR(add_months(trunc(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'mm'),-1),'YYYYMMDD') LM FROM EDW.LOG_IAM li WHERE JOB_NM = 'OP_LOAN_01' AND JOB_STATUS = 'DONE' 
+ERROR - 2024-07-09 17:00:04 --> Severity: Warning --> oci_execute(): ORA-00942: table or view does not exist C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-07-09 17:00:04 --> Query error: ORA-00942: table or view does not exist - Invalid query: SELECT 
+           A.JENIS ,
+           A.SALDO AS H1,
+           B.SALDO AS H2, 
+           NVL(C.SALDO,0) AS LAST_MONTH
+           FROM EDW.OP_DPK_01_SUM A 
+           LEFT JOIN (SELECT 
+           JENIS ,
+           SALDO
+           FROM EDW.OP_DPK_01_SUM A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+             AND FLAG = 1
+           ) B ON A.JENIS  = B.JENIS
+           LEFT JOIN (SELECT 
+           JENIS , SALDO
+           FROM EDW.OP_DPK_01_SUM  A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1 
+           ) C ON A.JENIS = C.JENIS
+           WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1
+           ORDER BY A.JENIS ASC
+ERROR - 2024-07-09 17:11:50 --> Severity: Warning --> oci_execute(): ORA-00942: table or view does not exist C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-07-09 17:11:50 --> Query error: ORA-00942: table or view does not exist - Invalid query: SELECT 
+           A.JENIS ,
+           A.SALDO AS H1,
+           B.SALDO AS H2, 
+           NVL(C.SALDO,0) AS LAST_MONTH
+           FROM EDW.OP_DPK_01_SUM A 
+           LEFT JOIN (SELECT 
+           JENIS ,
+           SALDO
+           FROM EDW.OP_DPK_01_SUM A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+             AND FLAG = 1
+           ) B ON A.JENIS  = B.JENIS
+           LEFT JOIN (SELECT 
+           JENIS , SALDO
+           FROM EDW.OP_DPK_01_SUM  A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1 
+           ) C ON A.JENIS = C.JENIS
+           WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1
+           ORDER BY A.JENIS ASC
+ERROR - 2024-07-09 17:11:50 --> Severity: Warning --> oci_execute(): ORA-00904: &quot;PROCESSING_DT&quot;: invalid identifier C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-07-09 17:11:50 --> Query error: ORA-00904: "PROCESSING_DT": invalid identifier - Invalid query: SELECT TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'YYYY-MM-DD') H_1 , TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD')-1,'YYYY-MM-DD') H_2 , TO_CHAR(ADD_MONTHS(TRUNC(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'), 'MM'),0)-1,'YYYY-MM-DD') ABL , TO_CHAR(add_months(trunc(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'mm'),-1),'YYYYMMDD') LM FROM EDW.LOG_IAM li WHERE JOB_NM = 'OP_LOAN_01' AND JOB_STATUS = 'DONE' 
+ERROR - 2024-07-09 17:26:39 --> Query error: [IBM][CLI Driver][DB2/AIX64] SQL0104N  An unexpected token "'Perusahaan Lainnya'" was found following "EN c.CUST_TYPE = 'C'".  Expected tokens may include:  "THEN".  SQLSTATE=42601
+ (SQLNumResultCols[-104] at ext\PDO_IBM-1.3.6\ibm_driver.c:153) - Invalid query: SELECT
+			'x-'||c.CIF_NO AS no_cif_nasabah,
+			lbt.BADANUSAHADESC AS bentuk_badan_usaha,
+			c.FULL_NAME AS nama_perusahaan,
+			CASE
+			WHEN c.NATIONALITY = 'ID' THEN 'Y'
+			ELSE 'N'
+			END AS PENDUDUK,
+			dcm.TAXABLE AS flag_pajak,
+			'x-'||c.TAX_ID AS no_npwp,
+			'' AS laporan_keuangan,
+			'' AS deskripsi_kegiatan_usaha,
+			dse.DESCRIPTION AS bidang_usaha,
+			CASE
+			WHEN c.CUST_TYPE = 'C'  'Perusahaan Lainnya'
+			ELSE lbt.BADANUSAHADESC
+			END AS kelompok_nasabah,
+			ln2.NMNEGARA AS warga_negara,
+			c.CUST_TYPE AS tipe_nasabah,
+			c.PRIORITY_FLAG AS flag_nasabah_priority,
+			ln2.NMNEGARA AS bahasa_digunakan,
+			to_char(c.CUSTOMER_SINCE, 'YYYY-MM-DD') AS tanggal_buka_cif,
+			'' AS tanggal_perubahan_data,
+			c.ALT_CUST_ID AS no_alternate,
+			c.EMAIL_1 AS email,
+			c.ADDRESS AS alamat,
+			c.RT_RW,
+			c.KELURAHAN,
+			c.KECAMATAN,
+			ld.DATI2_NM AS kota_kabupaten,
+			'x-'||c.KODEPOS as KODEPOS,
+			ld.PROPINSI,
+			ln2.NMNEGARA AS negara,
+			c.ADDR_PHONE_NO AS no_telepon,
+			'' AS fax,
+			'x-'||c.HP AS no_handphone,
+			ln2.NMNEGARA AS negara,
+			RSD.SUMBERDANADESC AS sumber_dana,
+			lfsa.FUND_SOURCE_NM AS jumlah_sumber_dana,
+			dcm.FIRST_REG_NO AS no_akta_pendirian,
+			to_char(to_date(dcm.FIRST_REG_DATE, 'YYYY-MM-DD'), 'YYYY-MM-DD') AS tanggal_akta_pendirian
+			FROM  edw.CUSTOMER_LATEST c
+			LEFT JOIN edw.DS_CUSTOMER_MASTER dcm ON dcm.CUSTOMER_CODE = c.CIF_NO
+			LEFT JOIN edw.D_SECTOR_ECONOMI dse ON dse.ECOSECTOR_CD =c.SID_ECO_SECTOR 
+			LEFT JOIN edw.LOOKUP_DATI2 ld ON ld.DATI2_CD = c.KABUPATEN  
+			LEFT JOIN edw.LOOKUP_BUSINESS_TYPE lbt ON LBT.BADANUSAHACODE = dcm.BUSINESS_TYPE
+			LEFT JOIN edw.LOOKUP_NEGARA ln2 ON ln2.KDNEGARA = c.NATIONALITY
+			LEFT JOIN edw.REF_SUMBER_DANA rsd ON rsd.IDSUMBERDANA = dcm.FUND_SOURCE
+			LEFT JOIN edw.LOOKUP_FUND_SOURCE_AMT lfsa ON lfsa.FUND_SOURCE_CD = dcm.FUND_SOURCE_AMT
+			WHERE c.CIF_NO =  '75287719' 
+ERROR - 2024-07-09 17:26:44 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-07-09 17:26:44 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-07-09 17:26:44 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-07-09 17:27:48 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-07-09 17:27:48 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-07-09 17:27:48 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-07-09 17:27:48 --> Severity: Warning --> oci_execute(): ORA-00942: table or view does not exist C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-07-09 17:27:48 --> Query error: ORA-00942: table or view does not exist - Invalid query: SELECT 
+           A.JENIS ,
+           A.SALDO AS H1,
+           B.SALDO AS H2, 
+           NVL(C.SALDO,0) AS LAST_MONTH
+           FROM EDW.OP_DPK_01_SUM A 
+           LEFT JOIN (SELECT 
+           JENIS ,
+           SALDO
+           FROM EDW.OP_DPK_01_SUM A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+             AND FLAG = 1
+           ) B ON A.JENIS  = B.JENIS
+           LEFT JOIN (SELECT 
+           JENIS , SALDO
+           FROM EDW.OP_DPK_01_SUM  A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1 
+           ) C ON A.JENIS = C.JENIS
+           WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1
+           ORDER BY A.JENIS ASC
+ERROR - 2024-07-09 17:27:48 --> Severity: Warning --> oci_execute(): ORA-00904: &quot;PROCESSING_DT&quot;: invalid identifier C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-07-09 17:27:48 --> Query error: ORA-00904: "PROCESSING_DT": invalid identifier - Invalid query: SELECT TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'YYYY-MM-DD') H_1 , TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD')-1,'YYYY-MM-DD') H_2 , TO_CHAR(ADD_MONTHS(TRUNC(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'), 'MM'),0)-1,'YYYY-MM-DD') ABL , TO_CHAR(add_months(trunc(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'mm'),-1),'YYYYMMDD') LM FROM EDW.LOG_IAM li WHERE JOB_NM = 'OP_LOAN_01' AND JOB_STATUS = 'DONE' 
+ERROR - 2024-07-09 17:28:28 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-07-09 17:28:28 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-07-09 17:28:28 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-07-09 17:28:28 --> Severity: Warning --> oci_execute(): ORA-00904: &quot;PROCESSING_DT&quot;: invalid identifier C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-07-09 17:28:28 --> Query error: ORA-00904: "PROCESSING_DT": invalid identifier - Invalid query: SELECT TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'YYYY-MM-DD') H_1 , TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD')-1,'YYYY-MM-DD') H_2 , TO_CHAR(ADD_MONTHS(TRUNC(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'), 'MM'),0)-1,'YYYY-MM-DD') ABL , TO_CHAR(add_months(trunc(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'mm'),-1),'YYYYMMDD') LM FROM EDW.LOG_IAM li WHERE JOB_NM = 'OP_LOAN_01' AND JOB_STATUS = 'DONE' 
+ERROR - 2024-07-09 17:28:28 --> Severity: Warning --> oci_execute(): ORA-00942: table or view does not exist C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-07-09 17:28:28 --> Query error: ORA-00942: table or view does not exist - Invalid query: SELECT 
+           A.JENIS ,
+           A.SALDO AS H1,
+           B.SALDO AS H2, 
+           NVL(C.SALDO,0) AS LAST_MONTH
+           FROM EDW.OP_DPK_01_SUM A 
+           LEFT JOIN (SELECT 
+           JENIS ,
+           SALDO
+           FROM EDW.OP_DPK_01_SUM A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+             AND FLAG = 1
+           ) B ON A.JENIS  = B.JENIS
+           LEFT JOIN (SELECT 
+           JENIS , SALDO
+           FROM EDW.OP_DPK_01_SUM  A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1 
+           ) C ON A.JENIS = C.JENIS
+           WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1
+           ORDER BY A.JENIS ASC
+ERROR - 2024-07-09 17:28:32 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-07-09 17:28:32 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-07-09 17:28:32 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-07-09 17:28:37 --> Query error: [IBM][CLI Driver][DB2/AIX64] SQL0104N  An unexpected token "'Perusahaan Lainnya'" was found following "EN c.CUST_TYPE = 'C'".  Expected tokens may include:  "THEN".  SQLSTATE=42601
+ (SQLNumResultCols[-104] at ext\PDO_IBM-1.3.6\ibm_driver.c:153) - Invalid query: SELECT
+			'x-'||c.CIF_NO AS no_cif_nasabah,
+			lbt.BADANUSAHADESC AS bentuk_badan_usaha,
+			c.FULL_NAME AS nama_perusahaan,
+			CASE
+			WHEN c.NATIONALITY = 'ID' THEN 'Y'
+			ELSE 'N'
+			END AS PENDUDUK,
+			dcm.TAXABLE AS flag_pajak,
+			'x-'||c.TAX_ID AS no_npwp,
+			'' AS laporan_keuangan,
+			'' AS deskripsi_kegiatan_usaha,
+			dse.DESCRIPTION AS bidang_usaha,
+			CASE
+			WHEN c.CUST_TYPE = 'C'  'Perusahaan Lainnya'
+			ELSE lbt.BADANUSAHADESC
+			END AS kelompok_nasabah,
+			ln2.NMNEGARA AS warga_negara,
+			c.CUST_TYPE AS tipe_nasabah,
+			c.PRIORITY_FLAG AS flag_nasabah_priority,
+			ln2.NMNEGARA AS bahasa_digunakan,
+			to_char(c.CUSTOMER_SINCE, 'YYYY-MM-DD') AS tanggal_buka_cif,
+			'' AS tanggal_perubahan_data,
+			c.ALT_CUST_ID AS no_alternate,
+			c.EMAIL_1 AS email,
+			c.ADDRESS AS alamat,
+			c.RT_RW,
+			c.KELURAHAN,
+			c.KECAMATAN,
+			ld.DATI2_NM AS kota_kabupaten,
+			'x-'||c.KODEPOS as KODEPOS,
+			ld.PROPINSI,
+			ln2.NMNEGARA AS negara,
+			c.ADDR_PHONE_NO AS no_telepon,
+			'' AS fax,
+			'x-'||c.HP AS no_handphone,
+			ln2.NMNEGARA AS negara,
+			RSD.SUMBERDANADESC AS sumber_dana,
+			lfsa.FUND_SOURCE_NM AS jumlah_sumber_dana,
+			dcm.FIRST_REG_NO AS no_akta_pendirian,
+			to_char(to_date(dcm.FIRST_REG_DATE, 'YYYY-MM-DD'), 'YYYY-MM-DD') AS tanggal_akta_pendirian
+			FROM  edw.CUSTOMER_LATEST c
+			LEFT JOIN edw.DS_CUSTOMER_MASTER dcm ON dcm.CUSTOMER_CODE = c.CIF_NO
+			LEFT JOIN edw.D_SECTOR_ECONOMI dse ON dse.ECOSECTOR_CD =c.SID_ECO_SECTOR 
+			LEFT JOIN edw.LOOKUP_DATI2 ld ON ld.DATI2_CD = c.KABUPATEN  
+			LEFT JOIN edw.LOOKUP_BUSINESS_TYPE lbt ON LBT.BADANUSAHACODE = dcm.BUSINESS_TYPE
+			LEFT JOIN edw.LOOKUP_NEGARA ln2 ON ln2.KDNEGARA = c.NATIONALITY
+			LEFT JOIN edw.REF_SUMBER_DANA rsd ON rsd.IDSUMBERDANA = dcm.FUND_SOURCE
+			LEFT JOIN edw.LOOKUP_FUND_SOURCE_AMT lfsa ON lfsa.FUND_SOURCE_CD = dcm.FUND_SOURCE_AMT
+			WHERE c.CIF_NO =  '75287719' 

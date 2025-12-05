@@ -1,0 +1,518 @@
+ERROR - 2023-02-17 11:00:00 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 11:00:00 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 11:01:04 --> Severity: Warning --> A non-numeric value encountered /var/www/html/iam/application/controllers/Utama.php 38
+ERROR - 2023-02-17 11:01:04 --> Severity: Warning --> A non-numeric value encountered /var/www/html/iam/application/controllers/Utama.php 42
+ERROR - 2023-02-17 11:01:04 --> Severity: Warning --> A non-numeric value encountered /var/www/html/iam/application/controllers/Utama.php 46
+ERROR - 2023-02-17 11:01:04 --> Severity: Warning --> A non-numeric value encountered /var/www/html/iam/application/controllers/Utama.php 50
+ERROR - 2023-02-17 11:01:04 --> Severity: Notice --> Undefined variable: result /var/www/html/iam/application/controllers/Utama.php 205
+ERROR - 2023-02-17 11:01:04 --> Severity: Notice --> Undefined variable: result /var/www/html/iam/application/controllers/Utama.php 223
+ERROR - 2023-02-17 11:01:04 --> Severity: Notice --> Trying to access array offset on value of type null /var/www/html/iam/application/controllers/Utama.php 73
+ERROR - 2023-02-17 11:01:04 --> Severity: Notice --> Trying to access array offset on value of type null /var/www/html/iam/application/controllers/Utama.php 74
+ERROR - 2023-02-17 11:01:05 --> Severity: Notice --> Trying to access array offset on value of type null /var/www/html/iam/application/controllers/Utama.php 106
+ERROR - 2023-02-17 11:01:05 --> Severity: Notice --> Trying to access array offset on value of type null /var/www/html/iam/application/controllers/Utama.php 107
+ERROR - 2023-02-17 11:01:08 --> Severity: Warning --> A non-numeric value encountered /var/www/html/iam/application/controllers/Utama.php 38
+ERROR - 2023-02-17 11:01:08 --> Severity: Warning --> A non-numeric value encountered /var/www/html/iam/application/controllers/Utama.php 42
+ERROR - 2023-02-17 11:01:08 --> Severity: Warning --> A non-numeric value encountered /var/www/html/iam/application/controllers/Utama.php 46
+ERROR - 2023-02-17 11:01:08 --> Severity: Warning --> A non-numeric value encountered /var/www/html/iam/application/controllers/Utama.php 50
+ERROR - 2023-02-17 11:01:08 --> Severity: Notice --> Undefined variable: result /var/www/html/iam/application/controllers/Utama.php 205
+ERROR - 2023-02-17 11:01:08 --> Severity: Notice --> Undefined variable: result /var/www/html/iam/application/controllers/Utama.php 223
+ERROR - 2023-02-17 11:01:09 --> Severity: Notice --> Trying to access array offset on value of type null /var/www/html/iam/application/controllers/Utama.php 73
+ERROR - 2023-02-17 11:01:09 --> Severity: Notice --> Trying to access array offset on value of type null /var/www/html/iam/application/controllers/Utama.php 74
+ERROR - 2023-02-17 11:01:09 --> Severity: Notice --> Trying to access array offset on value of type null /var/www/html/iam/application/controllers/Utama.php 106
+ERROR - 2023-02-17 11:01:09 --> Severity: Notice --> Trying to access array offset on value of type null /var/www/html/iam/application/controllers/Utama.php 107
+ERROR - 2023-02-17 11:01:11 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 11:01:11 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 11:01:12 --> Severity: Warning --> A non-numeric value encountered /var/www/html/iam/application/controllers/Utama.php 38
+ERROR - 2023-02-17 11:01:12 --> Severity: Warning --> A non-numeric value encountered /var/www/html/iam/application/controllers/Utama.php 42
+ERROR - 2023-02-17 11:01:12 --> Severity: Warning --> A non-numeric value encountered /var/www/html/iam/application/controllers/Utama.php 46
+ERROR - 2023-02-17 11:01:12 --> Severity: Warning --> A non-numeric value encountered /var/www/html/iam/application/controllers/Utama.php 50
+ERROR - 2023-02-17 11:01:12 --> Severity: Notice --> Undefined variable: result /var/www/html/iam/application/controllers/Utama.php 205
+ERROR - 2023-02-17 11:01:12 --> Severity: Notice --> Undefined variable: result /var/www/html/iam/application/controllers/Utama.php 223
+ERROR - 2023-02-17 11:01:12 --> Severity: Notice --> Trying to access array offset on value of type null /var/www/html/iam/application/controllers/Utama.php 73
+ERROR - 2023-02-17 11:01:12 --> Severity: Notice --> Trying to access array offset on value of type null /var/www/html/iam/application/controllers/Utama.php 74
+ERROR - 2023-02-17 11:01:12 --> Severity: Notice --> Trying to access array offset on value of type null /var/www/html/iam/application/controllers/Utama.php 106
+ERROR - 2023-02-17 11:01:12 --> Severity: Notice --> Trying to access array offset on value of type null /var/www/html/iam/application/controllers/Utama.php 107
+ERROR - 2023-02-17 11:03:20 --> Severity: Warning --> A non-numeric value encountered /var/www/html/iam/application/controllers/Utama.php 38
+ERROR - 2023-02-17 11:03:20 --> Severity: Warning --> A non-numeric value encountered /var/www/html/iam/application/controllers/Utama.php 42
+ERROR - 2023-02-17 11:03:20 --> Severity: Warning --> A non-numeric value encountered /var/www/html/iam/application/controllers/Utama.php 46
+ERROR - 2023-02-17 11:03:20 --> Severity: Warning --> A non-numeric value encountered /var/www/html/iam/application/controllers/Utama.php 50
+ERROR - 2023-02-17 11:03:21 --> Severity: Notice --> Undefined variable: result /var/www/html/iam/application/controllers/Utama.php 205
+ERROR - 2023-02-17 11:03:50 --> Severity: Warning --> A non-numeric value encountered /var/www/html/iam/application/controllers/Utama.php 38
+ERROR - 2023-02-17 11:03:50 --> Severity: Warning --> A non-numeric value encountered /var/www/html/iam/application/controllers/Utama.php 42
+ERROR - 2023-02-17 11:03:50 --> Severity: Warning --> A non-numeric value encountered /var/www/html/iam/application/controllers/Utama.php 46
+ERROR - 2023-02-17 11:03:50 --> Severity: Warning --> A non-numeric value encountered /var/www/html/iam/application/controllers/Utama.php 50
+ERROR - 2023-02-17 11:03:51 --> Severity: Notice --> Undefined variable: result /var/www/html/iam/application/controllers/Utama.php 205
+ERROR - 2023-02-17 11:03:51 --> Severity: Notice --> Undefined variable: result /var/www/html/iam/application/controllers/Utama.php 223
+ERROR - 2023-02-17 11:03:51 --> Severity: Notice --> Trying to access array offset on value of type null /var/www/html/iam/application/controllers/Utama.php 73
+ERROR - 2023-02-17 11:03:51 --> Severity: Notice --> Trying to access array offset on value of type null /var/www/html/iam/application/controllers/Utama.php 74
+ERROR - 2023-02-17 11:03:51 --> Severity: Notice --> Trying to access array offset on value of type null /var/www/html/iam/application/controllers/Utama.php 106
+ERROR - 2023-02-17 11:03:51 --> Severity: Notice --> Trying to access array offset on value of type null /var/www/html/iam/application/controllers/Utama.php 107
+ERROR - 2023-02-17 11:04:11 --> Severity: Notice --> Undefined variable: result /var/www/html/iam/application/controllers/Utama.php 205
+ERROR - 2023-02-17 11:04:39 --> 404 Page Not Found: Assets/login
+ERROR - 2023-02-17 11:11:11 --> 404 Page Not Found: Assets/login
+ERROR - 2023-02-17 11:11:24 --> Severity: Notice --> Undefined variable: result /var/www/html/iam/application/controllers/Utama.php 205
+ERROR - 2023-02-17 11:11:24 --> Severity: Notice --> Undefined variable: result /var/www/html/iam/application/controllers/Utama.php 223
+ERROR - 2023-02-17 11:11:25 --> Severity: Notice --> Trying to access array offset on value of type null /var/www/html/iam/application/controllers/Utama.php 73
+ERROR - 2023-02-17 11:11:25 --> Severity: Notice --> Trying to access array offset on value of type null /var/www/html/iam/application/controllers/Utama.php 74
+ERROR - 2023-02-17 11:11:25 --> Severity: Notice --> Trying to access array offset on value of type null /var/www/html/iam/application/controllers/Utama.php 106
+ERROR - 2023-02-17 11:11:25 --> Severity: Notice --> Trying to access array offset on value of type null /var/www/html/iam/application/controllers/Utama.php 107
+ERROR - 2023-02-17 11:13:36 --> Severity: Notice --> Trying to access array offset on value of type null /var/www/html/iam/application/controllers/Login.php 88
+ERROR - 2023-02-17 11:13:41 --> 404 Page Not Found: Assets/login
+ERROR - 2023-02-17 11:14:01 --> Severity: Notice --> Undefined variable: result /var/www/html/iam/application/controllers/Utama.php 185
+ERROR - 2023-02-17 11:15:33 --> Severity: Notice --> Undefined variable: result /var/www/html/iam/application/controllers/Utama.php 185
+ERROR - 2023-02-17 11:15:39 --> Severity: Notice --> Undefined variable: result /var/www/html/iam/application/controllers/Utama.php 185
+ERROR - 2023-02-17 11:36:01 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 11:36:01 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 11:36:01 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 11:36:01 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 11:36:01 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 11:36:01 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 11:36:01 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 11:36:01 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 11:36:01 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 11:36:01 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 11:36:01 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 11:36:01 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 11:36:01 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 11:36:01 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 11:36:01 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 11:36:01 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 11:36:01 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 11:36:01 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 11:36:01 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 11:36:01 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 11:36:01 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 11:36:01 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 11:36:01 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 11:36:01 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 11:36:05 --> 404 Page Not Found: Error/index
+ERROR - 2023-02-17 11:36:11 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 11:36:11 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 11:36:11 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 11:36:11 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 11:36:11 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 11:36:11 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 11:36:11 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 11:36:11 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 11:36:11 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 11:36:11 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 11:36:11 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 11:36:11 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 11:36:11 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 11:36:11 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 11:36:11 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 11:36:11 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 11:36:11 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 11:36:11 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 11:36:11 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 11:36:11 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 11:36:11 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 11:36:11 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 11:36:11 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 11:36:11 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 11:36:19 --> 404 Page Not Found: Error/index
+ERROR - 2023-02-17 11:37:01 --> Severity: Notice --> Trying to access array offset on value of type null /var/www/html/iam/application/controllers/Login.php 88
+ERROR - 2023-02-17 11:39:53 --> Severity: Notice --> Undefined variable: result /var/www/html/iam/application/controllers/Utama.php 185
+ERROR - 2023-02-17 11:40:14 --> Severity: Notice --> Trying to access array offset on value of type null /var/www/html/iam/application/controllers/Login.php 88
+ERROR - 2023-02-17 11:40:22 --> Severity: Notice --> Undefined variable: result /var/www/html/iam/application/controllers/Utama.php 185
+ERROR - 2023-02-17 11:41:01 --> 404 Page Not Found: Assets/login
+ERROR - 2023-02-17 11:41:09 --> 404 Page Not Found: Assets/login
+ERROR - 2023-02-17 11:45:39 --> Severity: Warning --> oci_execute(): ORA-00942: table or view does not exist /var/www/html/iam/system/database/drivers/oci8/oci8_driver.php 287
+ERROR - 2023-02-17 11:45:39 --> Query error: ORA-00942: table or view does not exist - Invalid query: SELECT round ((a.os_npf / b.os) * 100,2) npf from
+        (SELECT sum(sisa_pokok) os_npf from EDW.OP_LOAN_0 ol 
+        where TO_CHAR(as_of_dt,'YYYY-MM-DD') = '2023-02-16' and pf_npf = 'NPF'   ) a
+        ,
+        (SELECT sum(sisa_pokok) os from EDW.OP_LOAN_01 ol 
+        where TO_CHAR(as_of_dt,'YYYY-MM-DD') = '2023-02-16' AND PF_NPF <> '-1'  ) b
+ERROR - 2023-02-17 11:46:13 --> Severity: Warning --> oci_execute(): ORA-00942: table or view does not exist /var/www/html/iam/system/database/drivers/oci8/oci8_driver.php 287
+ERROR - 2023-02-17 11:46:13 --> Query error: ORA-00942: table or view does not exist - Invalid query: SELECT round ((a.os_npf / b.os) * 100,2) npf from
+        (SELECT sum(sisa_pokok) os_npf from EDW.OP_LOAN_0 ol 
+        where TO_CHAR(as_of_dt,'YYYY-MM-DD') = '2023-02-16' and pf_npf = 'NPF'   ) a
+        ,
+        (SELECT sum(sisa_pokok) os from EDW.OP_LOAN_01 ol 
+        where TO_CHAR(as_of_dt,'YYYY-MM-DD') = '2023-02-16' AND PF_NPF <> '-1'  ) b
+ERROR - 2023-02-17 11:46:33 --> Severity: Warning --> oci_execute(): ORA-00942: table or view does not exist /var/www/html/iam/system/database/drivers/oci8/oci8_driver.php 287
+ERROR - 2023-02-17 11:46:33 --> Query error: ORA-00942: table or view does not exist - Invalid query: SELECT round ((a.os_npf / b.os) * 100,2) npf from
+        (SELECT sum(sisa_pokok) os_npf from EDW.OP_LOAN_0 ol 
+        where TO_CHAR(as_of_dt,'YYYY-MM-DD') = '2023-02-16' and pf_npf = 'NPF'   ) a
+        ,
+        (SELECT sum(sisa_pokok) os from EDW.OP_LOAN_01 ol 
+        where TO_CHAR(as_of_dt,'YYYY-MM-DD') = '2023-02-16' AND PF_NPF <> '-1'  ) b
+ERROR - 2023-02-17 11:46:54 --> Severity: Warning --> oci_execute(): ORA-00942: table or view does not exist /var/www/html/iam/system/database/drivers/oci8/oci8_driver.php 287
+ERROR - 2023-02-17 11:46:54 --> Query error: ORA-00942: table or view does not exist - Invalid query: SELECT round ((a.os_npf / b.os) * 100,2) npf from
+        (SELECT sum(sisa_pokok) os_npf from EDW.OP_LOAN_0 ol 
+        where TO_CHAR(as_of_dt,'YYYY-MM-DD') = '2023-02-16' and pf_npf = 'NPF'   ) a
+        ,
+        (SELECT sum(sisa_pokok) os from EDW.OP_LOAN_01 ol 
+        where TO_CHAR(as_of_dt,'YYYY-MM-DD') = '2023-02-16' AND PF_NPF <> '-1'  ) b
+ERROR - 2023-02-17 11:47:06 --> Severity: Warning --> oci_execute(): ORA-00942: table or view does not exist /var/www/html/iam/system/database/drivers/oci8/oci8_driver.php 287
+ERROR - 2023-02-17 11:47:06 --> Query error: ORA-00942: table or view does not exist - Invalid query: SELECT round ((a.os_npf / b.os) * 100,2) npf from
+        (SELECT sum(sisa_pokok) os_npf from EDW.OP_LOAN_0 ol 
+        where TO_CHAR(as_of_dt,'YYYY-MM-DD') = '2023-02-16' and pf_npf = 'NPF'   ) a
+        ,
+        (SELECT sum(sisa_pokok) os from EDW.OP_LOAN_01 ol 
+        where TO_CHAR(as_of_dt,'YYYY-MM-DD') = '2023-02-16' AND PF_NPF <> '-1'  ) b
+ERROR - 2023-02-17 11:47:24 --> Severity: Warning --> oci_execute(): ORA-00942: table or view does not exist /var/www/html/iam/system/database/drivers/oci8/oci8_driver.php 287
+ERROR - 2023-02-17 11:47:24 --> Query error: ORA-00942: table or view does not exist - Invalid query: SELECT round ((a.os_npf / b.os) * 100,2) npf from
+        (SELECT sum(sisa_pokok) os_npf from EDW.OP_LOAN_0 ol 
+        where TO_CHAR(as_of_dt,'YYYY-MM-DD') = '2023-02-16' and pf_npf = 'NPF'   ) a
+        ,
+        (SELECT sum(sisa_pokok) os from EDW.OP_LOAN_01 ol 
+        where TO_CHAR(as_of_dt,'YYYY-MM-DD') = '2023-02-16' AND PF_NPF <> '-1'  ) b
+ERROR - 2023-02-17 11:47:47 --> Severity: Warning --> oci_execute(): ORA-00942: table or view does not exist /var/www/html/iam/system/database/drivers/oci8/oci8_driver.php 287
+ERROR - 2023-02-17 11:47:47 --> Query error: ORA-00942: table or view does not exist - Invalid query: SELECT round ((a.os_npf / b.os) * 100,2) npf from
+        (SELECT sum(sisa_pokok) os_npf from EDW.OP_LOAN_0 ol 
+        where TO_CHAR(as_of_dt,'YYYY-MM-DD') = '2023-02-16' and pf_npf = 'NPF'   ) a
+        ,
+        (SELECT sum(sisa_pokok) os from EDW.OP_LOAN_01 ol 
+        where TO_CHAR(as_of_dt,'YYYY-MM-DD') = '2023-02-16' AND PF_NPF <> '-1'  ) b
+ERROR - 2023-02-17 13:56:45 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:56:45 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:56:45 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:56:45 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:56:45 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:56:45 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:56:45 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:56:45 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:56:45 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:56:45 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:56:45 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:56:45 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:56:45 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:56:45 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:56:45 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:56:45 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:56:45 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:56:45 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:56:45 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:56:45 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:56:45 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:56:45 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:56:45 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:56:45 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:56:53 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:56:53 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:56:53 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:56:53 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:56:53 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:56:53 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:56:53 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:56:53 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:56:53 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:56:53 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:56:53 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:56:53 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:56:53 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:56:53 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:56:53 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:56:53 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:56:53 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:56:53 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:56:53 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:56:53 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:56:53 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:56:53 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:56:53 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:56:53 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:56:54 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:56:54 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:56:54 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:56:54 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:56:54 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:56:54 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:56:54 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:56:54 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:56:54 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:56:54 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:56:54 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:56:54 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:56:54 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:56:54 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:56:54 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:56:54 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:56:54 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:56:54 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:56:54 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:56:54 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:56:54 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:56:54 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:56:54 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:56:54 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:56:56 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:56:56 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:56:56 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:56:56 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:56:56 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:56:56 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:56:56 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:56:56 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:56:56 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:56:56 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:56:56 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:56:56 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:56:56 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:56:56 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:56:56 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:56:56 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:56:56 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:56:56 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:56:56 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:56:56 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:56:56 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:56:56 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:56:56 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:56:56 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:56:57 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:56:57 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:56:57 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:56:57 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:56:57 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:56:57 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:56:57 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:56:57 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:56:57 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:56:57 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:56:57 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:56:57 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:56:57 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:56:57 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:56:57 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:56:57 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:56:57 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:56:57 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:56:57 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:56:57 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:56:57 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:56:57 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:56:57 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:56:57 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:57:00 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:57:00 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:57:00 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:57:00 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:57:00 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:57:00 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:57:00 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:57:00 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:57:00 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:57:00 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:57:00 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:57:00 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:57:00 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:57:00 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:57:00 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:57:00 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:57:00 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:57:00 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:57:00 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:57:00 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:57:00 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:57:00 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:57:00 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:57:00 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:58:16 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:58:16 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:58:16 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:58:16 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:58:16 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:58:16 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:58:16 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:58:16 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:58:16 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:58:16 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:58:16 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:58:16 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:58:16 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:58:16 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:58:16 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:58:16 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:58:16 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:58:16 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:58:16 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:58:16 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:58:16 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:58:16 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:58:16 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 13:58:16 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 14:30:07 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 14:30:07 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 14:30:07 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 14:30:07 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 14:30:07 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 14:30:07 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 14:30:07 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 14:30:07 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 14:30:07 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 14:30:07 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 14:30:07 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 14:30:07 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 14:30:07 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 14:30:07 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 14:30:07 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 14:30:07 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 14:30:07 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 14:30:07 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 14:30:07 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 14:30:07 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 14:30:07 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 14:30:07 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 14:30:07 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 14:30:07 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 14:31:45 --> Severity: Notice --> Undefined property: Utama::$db_ /var/www/html/iam/system/core/Model.php 74
+ERROR - 2023-02-17 14:31:45 --> Severity: error --> Exception: Call to a member function query() on null /var/www/html/iam/application/models/Model_chart.php 117
+ERROR - 2023-02-17 14:31:59 --> Severity: Notice --> Undefined property: Utama::$db_ /var/www/html/iam/system/core/Model.php 74
+ERROR - 2023-02-17 14:31:59 --> Severity: error --> Exception: Call to a member function query() on null /var/www/html/iam/application/models/Model_chart.php 117
+ERROR - 2023-02-17 14:32:12 --> Severity: Notice --> Undefined property: Utama::$db_ /var/www/html/iam/system/core/Model.php 74
+ERROR - 2023-02-17 14:32:12 --> Severity: error --> Exception: Call to a member function query() on null /var/www/html/iam/application/models/Model_chart.php 117
+ERROR - 2023-02-17 14:32:49 --> Severity: Notice --> Undefined property: Utama::$db_ /var/www/html/iam/system/core/Model.php 74
+ERROR - 2023-02-17 14:32:49 --> Severity: error --> Exception: Call to a member function query() on null /var/www/html/iam/application/models/Model_chart.php 117
+ERROR - 2023-02-17 14:33:49 --> Severity: Notice --> Undefined property: Utama::$db_ /var/www/html/iam/system/core/Model.php 74
+ERROR - 2023-02-17 14:33:49 --> Severity: error --> Exception: Call to a member function query() on null /var/www/html/iam/application/models/Model_chart.php 117
+ERROR - 2023-02-17 14:34:02 --> Severity: Notice --> Undefined property: Utama::$db_ /var/www/html/iam/system/core/Model.php 74
+ERROR - 2023-02-17 14:34:02 --> Severity: error --> Exception: Call to a member function query() on null /var/www/html/iam/application/models/Model_chart.php 117
+ERROR - 2023-02-17 14:34:57 --> Severity: Warning --> oci_execute(): ORA-00904: &quot;SUB_BRANCH_CD&quot;: invalid identifier /var/www/html/iam/system/database/drivers/oci8/oci8_driver.php 287
+ERROR - 2023-02-17 14:34:57 --> Query error: ORA-00904: "SUB_BRANCH_CD": invalid identifier - Invalid query: SELECT 
+        TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') AS AS_OF_DT ,
+        A.SALDO
+        FROM EDW.OP_DPK_01_TAB A
+        WHERE A.AS_OF_DT BETWEEN TO_DATE('2023-01-16','YYYY-MM-DD')
+        AND TO_DATE('2023-02-16','YYYY-MM-DD')  and sub_branch_cd = 'ID0010010' 
+        ORDER BY A.AS_OF_DT ASC
+ERROR - 2023-02-17 14:35:05 --> Severity: Warning --> oci_execute(): ORA-00904: &quot;SUB_BRANCH_CD&quot;: invalid identifier /var/www/html/iam/system/database/drivers/oci8/oci8_driver.php 287
+ERROR - 2023-02-17 14:35:05 --> Query error: ORA-00904: "SUB_BRANCH_CD": invalid identifier - Invalid query: SELECT 
+        TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') AS AS_OF_DT ,
+        A.SALDO
+        FROM EDW.OP_DPK_01_TAB A
+        WHERE A.AS_OF_DT BETWEEN TO_DATE('2023-01-16','YYYY-MM-DD')
+        AND TO_DATE('2023-02-16','YYYY-MM-DD')  and sub_branch_cd = 'ID0010010' 
+        ORDER BY A.AS_OF_DT ASC
+ERROR - 2023-02-17 14:35:48 --> Severity: Warning --> oci_execute(): ORA-00904: &quot;CO_CD&quot;: invalid identifier /var/www/html/iam/system/database/drivers/oci8/oci8_driver.php 287
+ERROR - 2023-02-17 14:35:48 --> Query error: ORA-00904: "CO_CD": invalid identifier - Invalid query: SELECT 
+        TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') AS AS_OF_DT ,
+        A.JENIS,
+        SUM(SALDO) AS SALDO
+        FROM EDW.OP_DPK_01 A
+        WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') BETWEEN '2023-01-16' 
+        AND '2023-02-16' AND A.JENIS  <> '-1' AND JENIS = 'Deposito'  and CO_CD = 'ID0010010' 
+        GROUP BY A.AS_OF_DT ,A.JENIS ORDER BY TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') ASC
+ERROR - 2023-02-17 14:36:13 --> Severity: Warning --> oci_execute(): ORA-00904: &quot;CO_CD&quot;: invalid identifier /var/www/html/iam/system/database/drivers/oci8/oci8_driver.php 287
+ERROR - 2023-02-17 14:36:13 --> Query error: ORA-00904: "CO_CD": invalid identifier - Invalid query: SELECT 
+        TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') AS AS_OF_DT ,
+        A.JENIS,
+        SUM(SALDO) AS SALDO
+        FROM EDW.OP_DPK_01 A
+        WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') BETWEEN '2023-01-16' 
+        AND '2023-02-16' AND A.JENIS  <> '-1' AND JENIS = 'Deposito'  and CO_CD = 'ID0010010' 
+        GROUP BY A.AS_OF_DT ,A.JENIS ORDER BY TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') ASC
+ERROR - 2023-02-17 14:37:42 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 14:37:42 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 14:37:42 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 14:37:42 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 14:37:42 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 14:37:42 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 14:37:42 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 14:37:42 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 14:37:42 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 14:37:42 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 14:37:42 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 14:37:42 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 14:37:42 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 14:37:42 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 14:37:42 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 14:37:42 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 14:37:42 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 14:37:42 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 14:37:42 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 14:37:42 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 14:37:42 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 14:37:42 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 14:37:42 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 14:37:42 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 14:38:00 --> 404 Page Not Found: Error/index
+ERROR - 2023-02-17 14:45:22 --> 404 Page Not Found: Error/index
+ERROR - 2023-02-17 15:04:41 --> Severity: Warning --> oci_execute(): ORA-00942: table or view does not exist /var/www/html/iam/system/database/drivers/oci8/oci8_driver.php 287
+ERROR - 2023-02-17 15:04:41 --> Query error: ORA-00942: table or view does not exist - Invalid query: SELECT 
+        TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') AS AS_OF_DT ,
+        A.SALDO
+        FROM EDW.OP_DPK_01_DEP A
+        WHERE A.AS_OF_DT BETWEEN TO_DATE('2023-01-16','YYYY-MM-DD')
+        AND TO_DATE('2023-02-16','YYYY-MM-DD')  and CO_CD = 'ID0010010' 
+        ORDER BY A.AS_OF_DT ASC
+ERROR - 2023-02-17 15:04:53 --> Severity: Warning --> oci_execute(): ORA-00942: table or view does not exist /var/www/html/iam/system/database/drivers/oci8/oci8_driver.php 287
+ERROR - 2023-02-17 15:04:53 --> Query error: ORA-00942: table or view does not exist - Invalid query: SELECT 
+        TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') AS AS_OF_DT ,
+        A.SALDO
+        FROM EDW.OP_DPK_01_DEP A
+        WHERE A.AS_OF_DT BETWEEN TO_DATE('2023-01-16','YYYY-MM-DD')
+        AND TO_DATE('2023-02-16','YYYY-MM-DD')  and CO_CD = 'ID0010010' 
+        ORDER BY A.AS_OF_DT ASC
+ERROR - 2023-02-17 15:21:31 --> Severity: Warning --> oci_execute(): ORA-00904: &quot;SUB_BRANCH_CD&quot;: invalid identifier /var/www/html/iam/system/database/drivers/oci8/oci8_driver.php 287
+ERROR - 2023-02-17 15:21:31 --> Query error: ORA-00904: "SUB_BRANCH_CD": invalid identifier - Invalid query: SELECT 
+        TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') AS AS_OF_DT ,
+        A.SALDO
+        FROM EDW.OP_DPK_01_DEP A
+        WHERE A.AS_OF_DT BETWEEN TO_DATE('2023-01-16','YYYY-MM-DD')
+        AND TO_DATE('2023-02-16','YYYY-MM-DD')  and sub_branch_cd = 'ID0010010' 
+        ORDER BY A.AS_OF_DT ASC
+ERROR - 2023-02-17 15:21:42 --> Severity: Warning --> oci_execute(): ORA-00904: &quot;SUB_BRANCH_CD&quot;: invalid identifier /var/www/html/iam/system/database/drivers/oci8/oci8_driver.php 287
+ERROR - 2023-02-17 15:21:42 --> Query error: ORA-00904: "SUB_BRANCH_CD": invalid identifier - Invalid query: SELECT 
+        TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') AS AS_OF_DT ,
+        A.SALDO
+        FROM EDW.OP_DPK_01_DEP A
+        WHERE A.AS_OF_DT BETWEEN TO_DATE('2023-01-16','YYYY-MM-DD')
+        AND TO_DATE('2023-02-16','YYYY-MM-DD')  and sub_branch_cd = 'ID0010010' 
+        ORDER BY A.AS_OF_DT ASC
+ERROR - 2023-02-17 15:21:49 --> Severity: Warning --> oci_execute(): ORA-00904: &quot;SUB_BRANCH_CD&quot;: invalid identifier /var/www/html/iam/system/database/drivers/oci8/oci8_driver.php 287
+ERROR - 2023-02-17 15:21:49 --> Query error: ORA-00904: "SUB_BRANCH_CD": invalid identifier - Invalid query: SELECT 
+        TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') AS AS_OF_DT ,
+        A.SALDO
+        FROM EDW.OP_DPK_01_DEP A
+        WHERE A.AS_OF_DT BETWEEN TO_DATE('2023-01-16','YYYY-MM-DD')
+        AND TO_DATE('2023-02-16','YYYY-MM-DD')  and sub_branch_cd = 'ID0010010' 
+        ORDER BY A.AS_OF_DT ASC
+ERROR - 2023-02-17 15:34:30 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 15:34:30 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 15:34:30 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 15:34:30 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 15:34:30 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 15:34:30 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 15:34:30 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 15:34:30 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 15:34:30 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 15:34:30 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 15:34:30 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 15:34:30 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 15:34:30 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 15:34:30 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 15:34:30 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 15:34:30 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 15:34:30 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 15:34:30 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 15:34:30 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 15:34:30 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 15:34:30 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 15:34:30 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 15:34:30 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 15:34:30 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-02-17 15:36:33 --> Severity: error --> Exception: Call to undefined method Login::actionLog() /var/www/html/iam/application/controllers/Login.php 140
+ERROR - 2023-02-17 17:38:56 --> Severity: Notice --> Trying to access array offset on value of type null /var/www/html/iam/application/controllers/Login.php 70
+ERROR - 2023-02-17 17:39:07 --> Severity: Notice --> Trying to access array offset on value of type null /var/www/html/iam/application/controllers/Login.php 70
+ERROR - 2023-02-17 17:39:12 --> 404 Page Not Found: Assets/login
+ERROR - 2023-02-17 17:39:21 --> Severity: Notice --> Trying to access array offset on value of type null /var/www/html/iam/application/controllers/Login.php 70
+ERROR - 2023-02-17 17:39:22 --> 404 Page Not Found: Assets/login
+ERROR - 2023-02-17 17:39:52 --> Severity: Notice --> Trying to access array offset on value of type null /var/www/html/iam/application/controllers/Login.php 70
+ERROR - 2023-02-17 17:39:54 --> 404 Page Not Found: Assets/login
+ERROR - 2023-02-17 17:41:18 --> 404 Page Not Found: Assets/login
+ERROR - 2023-02-17 17:41:24 --> Severity: Notice --> Trying to access array offset on value of type null /var/www/html/iam/application/controllers/Login.php 70
+ERROR - 2023-02-17 17:41:26 --> 404 Page Not Found: Assets/login
+ERROR - 2023-02-17 17:41:55 --> 404 Page Not Found: Assets/login
+ERROR - 2023-02-17 17:42:00 --> Severity: Notice --> Trying to access array offset on value of type null /var/www/html/iam/application/controllers/Login.php 70
+ERROR - 2023-02-17 17:45:01 --> 404 Page Not Found: Assets/login
+ERROR - 2023-02-17 17:47:14 --> Severity: Warning --> oci_execute(): ORA-00942: table or view does not exist /var/www/html/iam/system/database/drivers/oci8/oci8_driver.php 287
+ERROR - 2023-02-17 17:47:14 --> Query error: ORA-00942: table or view does not exist - Invalid query: SELECT FDR FROM EDW.OP_FDR WHERE AS_OF_DT = TO_DATE('2023-02-16','YYYY-MM-DD')  AND FLAG = '1' 
+ERROR - 2023-02-17 17:47:32 --> 404 Page Not Found: Assets/login
+ERROR - 2023-02-17 17:47:40 --> 404 Page Not Found: Assets/login
+ERROR - 2023-02-17 17:47:48 --> Severity: Warning --> oci_execute(): ORA-00942: table or view does not exist /var/www/html/iam/system/database/drivers/oci8/oci8_driver.php 287
+ERROR - 2023-02-17 17:47:48 --> Query error: ORA-00942: table or view does not exist - Invalid query: SELECT FDR FROM EDW.OP_FDR WHERE AS_OF_DT = TO_DATE('2023-02-16','YYYY-MM-DD')  AND FLAG = '1' 
+ERROR - 2023-02-17 17:48:40 --> 404 Page Not Found: Assets/login
+ERROR - 2023-02-17 19:15:56 --> Severity: Notice --> Undefined variable: level /var/www/html/iam/application/views/componen/v_menu.php 100

@@ -1,0 +1,170 @@
+ERROR - 2023-03-07 09:49:57 --> Severity: Notice --> Undefined variable: tglL /var/www/html/iam/application/controllers/DashboardLoan.php 68
+ERROR - 2023-03-07 09:49:57 --> Severity: Notice --> Trying to get property 'H_1' of non-object /var/www/html/iam/application/controllers/DashboardLoan.php 68
+ERROR - 2023-03-07 09:51:24 --> Severity: Notice --> Array to string conversion /var/www/html/iam/application/views/chart/dash_loan.php 103
+ERROR - 2023-03-07 09:51:33 --> Severity: Notice --> Undefined offset: 0 /var/www/html/iam/application/views/chart/dash_loan.php 103
+ERROR - 2023-03-07 09:51:45 --> Severity: Notice --> Trying to get property 'OS' of non-object /var/www/html/iam/application/views/chart/dash_loan.php 103
+ERROR - 2023-03-07 09:55:01 --> Severity: error --> Exception: Call to undefined function get_num() /var/www/html/iam/application/controllers/DashboardLoan.php 73
+ERROR - 2023-03-07 09:55:24 --> Severity: error --> Exception: syntax error, unexpected 'return' (T_RETURN) /var/www/html/iam/application/controllers/DashboardLoan.php 73
+ERROR - 2023-03-07 09:55:56 --> Severity: error --> Exception: syntax error, unexpected 'return' (T_RETURN) /var/www/html/iam/application/controllers/DashboardLoan.php 73
+ERROR - 2023-03-07 09:56:07 --> Severity: error --> Exception: syntax error, unexpected 'return' (T_RETURN) /var/www/html/iam/application/controllers/DashboardLoan.php 73
+ERROR - 2023-03-07 09:56:56 --> Severity: Warning --> Illegal string offset 'OS' /var/www/html/iam/application/views/chart/dash_loan.php 103
+ERROR - 2023-03-07 11:48:00 --> 404 Page Not Found: Error/index
+ERROR - 2023-03-07 11:50:39 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-07 11:50:39 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-07 11:50:39 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-07 11:50:39 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-07 11:50:39 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-07 11:50:39 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-07 11:50:39 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-07 11:50:39 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-07 11:50:39 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-07 11:50:39 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-07 11:50:39 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-07 11:50:39 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-07 11:50:39 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-07 11:50:39 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-07 11:50:39 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-07 11:50:39 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-07 11:50:39 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-07 11:50:39 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-07 11:50:39 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-07 11:50:39 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-07 11:50:39 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-07 11:50:39 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-07 11:50:39 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-07 11:50:39 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-07 11:50:40 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-07 11:50:40 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-07 11:50:40 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-07 11:50:40 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-07 11:50:40 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-07 11:50:40 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-07 11:50:40 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-07 11:50:40 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-07 11:50:40 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-07 11:50:40 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-07 11:50:40 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-07 11:50:40 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-07 11:50:40 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-07 11:50:40 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-07 11:50:40 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-07 11:50:40 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-07 11:50:40 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-07 11:50:40 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-07 11:50:40 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-07 11:50:40 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-07 11:50:40 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-07 11:50:40 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-07 11:50:40 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-07 11:50:40 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-07 13:25:33 --> Severity: error --> Exception: syntax error, unexpected 'table' (T_STRING) /var/www/html/iam/application/controllers/DashboardLoan.php 191
+ERROR - 2023-03-07 13:47:54 --> 404 Page Not Found: Error/index
+ERROR - 2023-03-07 13:52:06 --> 404 Page Not Found: Error/index
+ERROR - 2023-03-07 13:53:01 --> 404 Page Not Found: Error/index
+ERROR - 2023-03-07 13:53:19 --> 404 Page Not Found: Error/index
+ERROR - 2023-03-07 13:55:13 --> Severity: error --> Exception: syntax error, unexpected '?>' /var/www/html/iam/application/views/chart/dash_loan.php 94
+ERROR - 2023-03-07 13:55:45 --> 404 Page Not Found: Error/index
+ERROR - 2023-03-07 13:56:19 --> Severity: Notice --> Undefined variable: npf /var/www/html/iam/application/views/chart/dash_loan.php 165
+ERROR - 2023-03-07 13:57:54 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-07 13:57:54 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-07 13:57:54 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-07 13:58:24 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-07 13:58:24 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-07 13:58:24 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-07 13:59:42 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-07 13:59:42 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-07 13:59:42 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-07 14:00:14 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-07 14:00:14 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-07 14:00:14 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-07 14:00:23 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-07 14:00:23 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-07 14:00:23 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-07 14:00:32 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-07 14:00:32 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-07 14:00:32 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-07 14:01:00 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-07 14:01:00 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-07 14:01:00 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-07 14:01:07 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-07 14:01:07 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-07 14:01:07 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-07 14:02:02 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-07 14:02:02 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-07 14:02:02 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-07 14:02:46 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-07 14:02:46 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-07 14:02:46 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-07 14:04:02 --> 404 Page Not Found: Assets/js
+ERROR - 2023-03-07 14:04:03 --> 404 Page Not Found: Assets/js
+ERROR - 2023-03-07 14:04:03 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-07 14:04:03 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-07 14:04:03 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-07 14:05:07 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-07 14:05:07 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-07 14:05:07 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-07 14:06:18 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-07 14:06:18 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-07 14:06:18 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-07 14:07:06 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-07 14:07:06 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-07 14:07:07 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-07 14:10:12 --> Severity: error --> Exception: syntax error, unexpected 'else' (T_ELSE) /var/www/html/iam/application/controllers/Ifois.php 65
+ERROR - 2023-03-07 14:11:11 --> Severity: error --> Exception: syntax error, unexpected 'else' (T_ELSE) /var/www/html/iam/application/controllers/Ifois.php 65
+ERROR - 2023-03-07 14:11:20 --> Severity: error --> Exception: syntax error, unexpected 'else' (T_ELSE) /var/www/html/iam/application/controllers/Ifois.php 65
+ERROR - 2023-03-07 14:12:17 --> Severity: error --> Exception: syntax error, unexpected 'else' (T_ELSE) /var/www/html/iam/application/controllers/Ifois.php 65
+ERROR - 2023-03-07 14:12:29 --> 404 Page Not Found: Error/index
+ERROR - 2023-03-07 14:13:21 --> Severity: error --> Exception: syntax error, unexpected 'else' (T_ELSE) /var/www/html/iam/application/controllers/Ifois.php 65
+ERROR - 2023-03-07 14:13:22 --> Severity: error --> Exception: syntax error, unexpected 'else' (T_ELSE) /var/www/html/iam/application/controllers/Ifois.php 65
+ERROR - 2023-03-07 14:30:07 --> 404 Page Not Found: Error/index
+ERROR - 2023-03-07 14:39:14 --> 404 Page Not Found: Error/index
+ERROR - 2023-03-07 14:47:55 --> 404 Page Not Found: Error/index
+ERROR - 2023-03-07 15:06:41 --> 404 Page Not Found: Error/index
+ERROR - 2023-03-07 15:08:53 --> 404 Page Not Found: Error/index
+ERROR - 2023-03-07 15:11:49 --> 404 Page Not Found: Assets/login
+ERROR - 2023-03-07 15:13:37 --> 404 Page Not Found: Assets/login
+ERROR - 2023-03-07 15:28:42 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-07 15:28:42 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-07 15:28:42 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-07 15:28:57 --> 404 Page Not Found: Assets/login
+ERROR - 2023-03-07 15:29:02 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-07 15:29:02 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-07 15:29:02 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-07 15:37:01 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-07 15:37:01 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-07 15:37:01 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-07 15:37:34 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-07 15:37:34 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-07 15:37:34 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-07 15:38:05 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-07 15:38:05 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-07 15:38:05 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-07 16:00:26 --> 404 Page Not Found: Error/index
+ERROR - 2023-03-07 16:29:25 --> 404 Page Not Found: Error/index
+ERROR - 2023-03-07 18:22:38 --> 404 Page Not Found: Error/index
+ERROR - 2023-03-07 18:28:15 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-07 18:28:15 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-07 18:28:15 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-07 18:28:34 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-07 18:28:34 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-07 18:28:34 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-07 18:28:57 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-07 18:28:57 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-07 18:28:57 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-07 18:29:20 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-07 18:29:20 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-07 18:29:20 --> 404 Page Not Found: Assets/libs
+ERROR - 2023-03-07 18:51:03 --> Severity: error --> Exception: Call to undefined function get_num() /var/www/html/iam/application/controllers/DashboardLoan.php 75
+ERROR - 2023-03-07 18:51:15 --> Severity: error --> Exception: Call to undefined function get_num() /var/www/html/iam/application/controllers/DashboardLoan.php 75
+ERROR - 2023-03-07 19:40:14 --> Severity: error --> Exception: Too few arguments to function Model_chart::pembukaan(), 1 passed in /var/www/html/iam/application/controllers/DashboardLoan.php on line 69 and exactly 2 expected /var/www/html/iam/application/models/Model_chart.php 151
+ERROR - 2023-03-07 19:41:29 --> Severity: Notice --> Undefined index: OS /var/www/html/iam/application/controllers/DashboardLoan.php 74
+ERROR - 2023-03-07 20:08:45 --> Severity: Notice --> Undefined index: OS_DAILY /var/www/html/iam/application/controllers/DashboardLoan.php 77
+ERROR - 2023-03-07 20:08:45 --> Severity: Notice --> Undefined index: OS_MTD /var/www/html/iam/application/controllers/DashboardLoan.php 77
+ERROR - 2023-03-07 20:08:45 --> Severity: Notice --> Undefined index: OS_YTD /var/www/html/iam/application/controllers/DashboardLoan.php 77
+ERROR - 2023-03-07 20:08:45 --> Severity: error --> Exception: Too few arguments to function DashboardLoan::naikturun(), 1 passed in /var/www/html/iam/application/controllers/DashboardLoan.php on line 78 and exactly 4 expected /var/www/html/iam/application/controllers/DashboardLoan.php 85
+ERROR - 2023-03-07 20:09:01 --> Severity: error --> Exception: Too few arguments to function DashboardLoan::naikturun(), 1 passed in /var/www/html/iam/application/controllers/DashboardLoan.php on line 78 and exactly 4 expected /var/www/html/iam/application/controllers/DashboardLoan.php 85
+ERROR - 2023-03-07 20:09:14 --> Severity: error --> Exception: Too few arguments to function DashboardLoan::naikturun(), 1 passed in /var/www/html/iam/application/controllers/DashboardLoan.php on line 78 and exactly 4 expected /var/www/html/iam/application/controllers/DashboardLoan.php 85
+ERROR - 2023-03-07 20:09:42 --> Severity: error --> Exception: Too few arguments to function DashboardLoan::naikturun(), 1 passed in /var/www/html/iam/application/controllers/DashboardLoan.php on line 78 and exactly 4 expected /var/www/html/iam/application/controllers/DashboardLoan.php 85
+ERROR - 2023-03-07 20:12:14 --> Severity: Notice --> Undefined variable: ytd /var/www/html/iam/application/views/chart/dash_loan.php 115
+ERROR - 2023-03-07 20:12:14 --> Severity: Notice --> Undefined variable: mtd /var/www/html/iam/application/views/chart/dash_loan.php 115
+ERROR - 2023-03-07 21:09:04 --> 404 Page Not Found: Error/index

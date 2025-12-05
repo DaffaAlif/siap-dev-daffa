@@ -1,0 +1,440 @@
+ERROR - 2024-05-22 08:56:23 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-05-22 08:56:23 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-05-22 08:56:23 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-05-22 08:56:31 --> 404 Page Not Found: Error/index
+ERROR - 2024-05-22 08:56:44 --> 404 Page Not Found: Error/index
+ERROR - 2024-05-22 08:56:49 --> 404 Page Not Found: Assets/login
+ERROR - 2024-05-22 08:56:54 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-05-22 08:56:54 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-05-22 08:56:54 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-05-22 08:56:54 --> Severity: Warning --> oci_execute(): ORA-00942: table or view does not exist C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-05-22 08:56:54 --> Query error: ORA-00942: table or view does not exist - Invalid query: SELECT 
+           A.JENIS ,
+           A.SALDO AS H1,
+           B.SALDO AS H2, 
+           NVL(C.SALDO,0) AS LAST_MONTH
+           FROM EDW.OP_DPK_01_SUM A 
+           LEFT JOIN (SELECT 
+           JENIS ,
+           SALDO
+           FROM EDW.OP_DPK_01_SUM A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+             AND FLAG = 2 AND CO_CD = '4' 
+           ) B ON A.JENIS  = B.JENIS
+           LEFT JOIN (SELECT 
+           JENIS , SALDO
+           FROM EDW.OP_DPK_01_SUM  A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 2 AND CO_CD = '4'  
+           ) C ON A.JENIS = C.JENIS
+           WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 2 AND CO_CD = '4' 
+           ORDER BY A.JENIS ASC
+ERROR - 2024-05-22 08:56:54 --> Severity: Warning --> oci_execute(): ORA-00904: &quot;PROCESSING_DT&quot;: invalid identifier C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-05-22 08:56:54 --> Query error: ORA-00904: "PROCESSING_DT": invalid identifier - Invalid query: SELECT TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'YYYY-MM-DD') H_1 , TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD')-1,'YYYY-MM-DD') H_2 , TO_CHAR(ADD_MONTHS(TRUNC(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'), 'MM'),0)-1,'YYYY-MM-DD') ABL , TO_CHAR(add_months(trunc(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'mm'),-1),'YYYYMMDD') LM FROM EDW.LOG_IAM li WHERE JOB_NM = 'OP_LOAN_01' AND JOB_STATUS = 'DONE' 
+ERROR - 2024-05-22 08:56:59 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-05-22 08:56:59 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-05-22 08:56:59 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-05-22 09:10:16 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-05-22 09:10:16 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-05-22 09:10:16 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-05-22 09:10:46 --> Query error: [IBM][CLI Driver] SQL30081N  A communication error has been detected. Communication protocol being used: "TCP/IP".  Communication API being used: "SOCKETS".  Location where the error was detected: "10.0.118.60".  Communication function detecting the error: "send".  Protocol specific error code(s): "10054", "*", "0".  SQLSTATE=08001
+ (SQLNumResultCols[-30081] at ext\PDO_IBM-1.3.6\ibm_driver.c:153) - Invalid query: SELECT 
+            a.AS_OF_DT AS TANGGAL_DATA, 
+            a.branch_cd||':'||edw.f_Get_branch_nm(branch_cd) AS CABANG,
+            a.area||':'||edw.f_Get_branch_nm(area) AS AREA, 
+            a.region_cd||':'||edw.f_Get_region_nm(region_cd) AS REGIONAL,
+            max(b.LIMIT_PAGU) AS pagu_kas_maksimum,
+            round(sum(a.pagu_kas)) as PENETAPAN_PAGU_KAS,
+            round(sum(a.PAGU_KAS) / max(b.LIMIT_PAGU), 4)*100 AS persen_penggunaan_pagu_kas,
+            round(sum(a.saldo_kas_besar)) as SALDO_KAS_BESAR,  
+            round(sum(a.saldo_kas_besar)) - round(sum(pagu_kas)) as KURANG_LEBIH,
+            round(sum(a.saldo_kas_besar) / sum(a.pagu_kas),4)*100 RASIO,
+            CASE WHEN round(sum(a.saldo_kas_besar) / sum(a.pagu_kas),4)*100 >= 100 then 'Di atas Pagu' else 'Di bawah Pagu' end STATUS
+            FROM EDW.OP_PAGU_KAS a 
+            LEFT JOIN edw.UPLOAD_PAGUKAS_REGION b ON a.REGION_CD = b.ID_REGION 
+            WHERE a.AS_OF_DT = '2024-04-19'
+            AND a.CCY = 'IDR' AND a.region_cd = '4'
+            GROUP BY a.AS_OF_DT, 
+            a.branch_cd||':'||edw.f_Get_branch_nm(branch_cd),
+            a.area||':'||edw.f_Get_branch_nm(area), 
+            a.region_cd||':'||edw.f_Get_region_nm(region_cd)
+ERROR - 2024-05-22 09:41:44 --> Query error: [IBM][CLI Driver] SQL30081N  A communication error has been detected. Communication protocol being used: "TCP/IP".  Communication API being used: "SOCKETS".  Location where the error was detected: "10.0.118.60".  Communication function detecting the error: "send".  Protocol specific error code(s): "10054", "*", "0".  SQLSTATE=08001
+ (SQLNumResultCols[-30081] at ext\PDO_IBM-1.3.6\ibm_driver.c:153) - Invalid query: SELECT 
+            to_char(a.as_of_dt, 'YYYY-MM-DD') AS tanggal_data,
+            a.branch_cd||':'||edw.f_Get_branch_nm(branch_cd) AS CABANG,
+            a.area||':'||edw.f_Get_branch_nm(area) AS AREA, 
+            a.region_cd||':'||edw.f_Get_region_nm(region_cd) AS REGIONAL,
+            concat(' ', VARCHAR_FORMAT(TO_CHAR(max(b.LIMIT_PAGU)), '999,999,999,999')) AS pagu_kas_maksimum,
+            round(sum(a.pagu_kas)) as PENETAPAN_PAGU_KAS,
+            round(sum(a.PAGU_KAS) / max(b.LIMIT_PAGU), 4)*100 AS persen_penggunaan_pagu_kas,
+            round(sum(a.saldo_kas_besar)) as SALDO_KAS_BESAR,  
+            round(sum(a.saldo_kas_besar)) - round(sum(pagu_kas)) as KURANG_LEBIH,
+            round(sum(a.saldo_kas_besar) / sum(a.pagu_kas),4)*100 RASIO,
+            CASE WHEN round(sum(a.saldo_kas_besar) / sum(a.pagu_kas),4)*100 >= 100 then 'Di atas Pagu' else 'Di bawah Pagu' end STATUS
+            FROM EDW.OP_PAGU_KAS a 
+            LEFT JOIN edw.UPLOAD_PAGUKAS_REGION b ON a.REGION_CD = b.ID_REGION 
+            WHERE a.AS_OF_DT = '2024-04-19'
+            AND a.CCY = 'IDR' AND a.region_cd = '4'
+            GROUP BY a.AS_OF_DT, 
+            a.branch_cd||':'||edw.f_Get_branch_nm(branch_cd),
+            a.area||':'||edw.f_Get_branch_nm(area), 
+            a.region_cd||':'||edw.f_Get_region_nm(region_cd)
+ERROR - 2024-05-22 09:52:01 --> Query error: [IBM][CLI Driver][DB2/AIX64] SQL0206N  "A.SALDO_KAS_BESAR" is not valid in the context where it is used.  SQLSTATE=42703
+ (SQLNumResultCols[-206] at ext\PDO_IBM-1.3.6\ibm_driver.c:153) - Invalid query: SELECT 
+            as_of_dt AS tanggal_data,
+            branch_cd||':'||edw.f_Get_branch_nm(branch_cd) AS Cabang,
+            round(sum(pagu_kas)) AS penetapan_pagu_kas,
+            round(sum(saldo_kas_besar)) as SALDO_KAS_BESAR,  
+            round(sum(saldo_kas_besar)) - round(sum(pagu_kas)) as KURANG_LEBIH,
+            round(sum(a.saldo_kas_besar) / sum(a.pagu_kas),4)*100 rasio_posisi_kas,
+            CASE WHEN round(sum(saldo_kas_besar) / sum(pagu_kas),4)*100 >= 100 then 'Di atas Pagu' else 'Di bawah Pagu' end STATUS
+            FROM EDW.OP_PAGU_KAS opk 
+            WHERE as_of_dt = '2024-04-19' and CCY = 'IDR' and region_cd = '4' and area = 'ID0010018'
+            GROUP BY AS_OF_DT, branch_cd||':'||edw.f_Get_branch_nm(branch_cd)
+ERROR - 2024-05-22 09:52:05 --> Query error: [IBM][CLI Driver][DB2/AIX64] SQL0206N  "A.SALDO_KAS_BESAR" is not valid in the context where it is used.  SQLSTATE=42703
+ (SQLNumResultCols[-206] at ext\PDO_IBM-1.3.6\ibm_driver.c:153) - Invalid query: SELECT 
+            as_of_dt AS tanggal_data,
+            branch_cd||':'||edw.f_Get_branch_nm(branch_cd) AS Cabang,
+            round(sum(pagu_kas)) AS penetapan_pagu_kas,
+            round(sum(saldo_kas_besar)) as SALDO_KAS_BESAR,  
+            round(sum(saldo_kas_besar)) - round(sum(pagu_kas)) as KURANG_LEBIH,
+            round(sum(a.saldo_kas_besar) / sum(a.pagu_kas),4)*100 rasio_posisi_kas,
+            CASE WHEN round(sum(saldo_kas_besar) / sum(pagu_kas),4)*100 >= 100 then 'Di atas Pagu' else 'Di bawah Pagu' end STATUS
+            FROM EDW.OP_PAGU_KAS opk 
+            WHERE as_of_dt = '2024-04-19' and CCY = 'IDR' and region_cd = '4' and area = 'ID0010018'
+            GROUP BY AS_OF_DT, branch_cd||':'||edw.f_Get_branch_nm(branch_cd)
+ERROR - 2024-05-22 09:52:08 --> Query error: [IBM][CLI Driver][DB2/AIX64] SQL0206N  "A.SALDO_KAS_BESAR" is not valid in the context where it is used.  SQLSTATE=42703
+ (SQLNumResultCols[-206] at ext\PDO_IBM-1.3.6\ibm_driver.c:153) - Invalid query: SELECT 
+            as_of_dt AS tanggal_data,
+            branch_cd||':'||edw.f_Get_branch_nm(branch_cd) AS Cabang,
+            round(sum(pagu_kas)) AS penetapan_pagu_kas,
+            round(sum(saldo_kas_besar)) as SALDO_KAS_BESAR,  
+            round(sum(saldo_kas_besar)) - round(sum(pagu_kas)) as KURANG_LEBIH,
+            round(sum(a.saldo_kas_besar) / sum(a.pagu_kas),4)*100 rasio_posisi_kas,
+            CASE WHEN round(sum(saldo_kas_besar) / sum(pagu_kas),4)*100 >= 100 then 'Di atas Pagu' else 'Di bawah Pagu' end STATUS
+            FROM EDW.OP_PAGU_KAS opk 
+            WHERE as_of_dt = '2024-04-19' and CCY = 'IDR' and region_cd = '4' and area = 'ID0010018'
+            GROUP BY AS_OF_DT, branch_cd||':'||edw.f_Get_branch_nm(branch_cd)
+ERROR - 2024-05-22 09:52:13 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-05-22 09:52:13 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-05-22 09:52:13 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-05-22 09:52:18 --> Query error: [IBM][CLI Driver] SQL30081N  A communication error has been detected. Communication protocol being used: "TCP/IP".  Communication API being used: "SOCKETS".  Location where the error was detected: "10.0.118.60".  Communication function detecting the error: "send".  Protocol specific error code(s): "10054", "*", "0".  SQLSTATE=08001
+ (SQLNumResultCols[-30081] at ext\PDO_IBM-1.3.6\ibm_driver.c:153) - Invalid query: SELECT 
+            as_of_dt AS tanggal_data,
+            branch_cd||':'||edw.f_Get_branch_nm(branch_cd) AS Cabang,
+            round(sum(pagu_kas)) AS penetapan_pagu_kas,
+            round(sum(saldo_kas_besar)) as SALDO_KAS_BESAR,  
+            round(sum(saldo_kas_besar)) - round(sum(pagu_kas)) as KURANG_LEBIH,
+            round(sum(a.saldo_kas_besar) / sum(a.pagu_kas),4)*100 rasio_posisi_kas,
+            CASE WHEN round(sum(saldo_kas_besar) / sum(pagu_kas),4)*100 >= 100 then 'Di atas Pagu' else 'Di bawah Pagu' end STATUS
+            FROM EDW.OP_PAGU_KAS opk 
+            WHERE as_of_dt = '2024-04-19' and CCY = 'IDR' and region_cd = '4' and area = 'ID0010018'
+            GROUP BY AS_OF_DT, branch_cd||':'||edw.f_Get_branch_nm(branch_cd)
+ERROR - 2024-05-22 09:52:29 --> Query error: [IBM][CLI Driver][DB2/AIX64] SQL0206N  "A.SALDO_KAS_BESAR" is not valid in the context where it is used.  SQLSTATE=42703
+ (SQLNumResultCols[-206] at ext\PDO_IBM-1.3.6\ibm_driver.c:153) - Invalid query: SELECT 
+            as_of_dt AS tanggal_data,
+            branch_cd||':'||edw.f_Get_branch_nm(branch_cd) AS Cabang,
+            round(sum(pagu_kas)) AS penetapan_pagu_kas,
+            round(sum(saldo_kas_besar)) as SALDO_KAS_BESAR,  
+            round(sum(saldo_kas_besar)) - round(sum(pagu_kas)) as KURANG_LEBIH,
+            round(sum(a.saldo_kas_besar) / sum(a.pagu_kas),4)*100 rasio_posisi_kas,
+            CASE WHEN round(sum(saldo_kas_besar) / sum(pagu_kas),4)*100 >= 100 then 'Di atas Pagu' else 'Di bawah Pagu' end STATUS
+            FROM EDW.OP_PAGU_KAS opk 
+            WHERE as_of_dt = '2024-04-19' and CCY = 'IDR' and region_cd = '4' and area = 'ID0010018'
+            GROUP BY AS_OF_DT, branch_cd||':'||edw.f_Get_branch_nm(branch_cd)
+ERROR - 2024-05-22 09:58:48 --> Query error: [IBM][CLI Driver][DB2/AIX64] SQL0119N  An expression starting with "CABANG" specified in a SELECT clause, HAVING clause, or ORDER BY clause is not specified in the GROUP BY clause or it is in a SELECT clause, HAVING clause, or ORDER BY clause with a column function and no GROUP BY clause is specified.  SQLSTATE=42803
+ (SQLNumResultCols[-119] at ext\PDO_IBM-1.3.6\ibm_driver.c:153) - Invalid query: SELECT AS_OF_DT AS TANGGAL_DATA, 
+            branch_cd||':'||edw.f_Get_branch_nm(branch_cd) AS CABANG,
+            round(sum(pagu_kas)) as PAGU_KAS,  
+            round(sum(saldo_kas_besar)) as SALDO_KAS_BESAR,  
+            round(sum(saldo_kas_besar)) - round(sum(pagu_kas)) AS KURANG_LEBIH,
+            round(sum(saldo_kas_besar) / sum(pagu_kas),4)*100 AS rasio_posisi_kas,
+            CASE WHEN round(sum(saldo_kas_besar) / sum(pagu_kas),4)*100 >= 100 then 'Di atas Pagu' else 'Di bawah Pagu' end STATUS
+            FROM EDW.OP_PAGU_KAS opk 
+            WHERE AS_OF_DT ='2024-04-19' AND CCY = 'IDR' and region_cd = '4' and area = 'ID0010018' and branch_cd = 'ID0010018'
+ERROR - 2024-05-22 09:58:55 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-05-22 09:58:55 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-05-22 09:58:55 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-05-22 09:59:01 --> Query error: [IBM][CLI Driver] SQL30081N  A communication error has been detected. Communication protocol being used: "TCP/IP".  Communication API being used: "SOCKETS".  Location where the error was detected: "10.0.118.60".  Communication function detecting the error: "send".  Protocol specific error code(s): "10054", "*", "0".  SQLSTATE=08001
+ (SQLNumResultCols[-30081] at ext\PDO_IBM-1.3.6\ibm_driver.c:153) - Invalid query: SELECT AS_OF_DT AS TANGGAL_DATA, 
+            branch_cd||':'||edw.f_Get_branch_nm(branch_cd) AS CABANG,
+            round(sum(pagu_kas)) as PAGU_KAS,  
+            round(sum(saldo_kas_besar)) as SALDO_KAS_BESAR,  
+            round(sum(saldo_kas_besar)) - round(sum(pagu_kas)) AS KURANG_LEBIH,
+            round(sum(saldo_kas_besar) / sum(pagu_kas),4)*100 AS rasio_posisi_kas,
+            CASE WHEN round(sum(saldo_kas_besar) / sum(pagu_kas),4)*100 >= 100 then 'Di atas Pagu' else 'Di bawah Pagu' end STATUS
+            FROM EDW.OP_PAGU_KAS opk 
+            WHERE AS_OF_DT ='2024-04-19' AND CCY = 'IDR' and region_cd = '4' and area = 'ID0010018' and branch_cd = 'ID0010018'
+ERROR - 2024-05-22 09:59:08 --> Query error: [IBM][CLI Driver][DB2/AIX64] SQL0119N  An expression starting with "CABANG" specified in a SELECT clause, HAVING clause, or ORDER BY clause is not specified in the GROUP BY clause or it is in a SELECT clause, HAVING clause, or ORDER BY clause with a column function and no GROUP BY clause is specified.  SQLSTATE=42803
+ (SQLNumResultCols[-119] at ext\PDO_IBM-1.3.6\ibm_driver.c:153) - Invalid query: SELECT AS_OF_DT AS TANGGAL_DATA, 
+            branch_cd||':'||edw.f_Get_branch_nm(branch_cd) AS CABANG,
+            round(sum(pagu_kas)) as PAGU_KAS,  
+            round(sum(saldo_kas_besar)) as SALDO_KAS_BESAR,  
+            round(sum(saldo_kas_besar)) - round(sum(pagu_kas)) AS KURANG_LEBIH,
+            round(sum(saldo_kas_besar) / sum(pagu_kas),4)*100 AS rasio_posisi_kas,
+            CASE WHEN round(sum(saldo_kas_besar) / sum(pagu_kas),4)*100 >= 100 then 'Di atas Pagu' else 'Di bawah Pagu' end STATUS
+            FROM EDW.OP_PAGU_KAS opk 
+            WHERE AS_OF_DT ='2024-04-19' AND CCY = 'IDR' and region_cd = '4' and area = 'ID0010018' and branch_cd = 'ID0010018'
+ERROR - 2024-05-22 10:10:06 --> Severity: Warning --> oci_execute(): ORA-00942: table or view does not exist C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-05-22 10:10:06 --> Query error: ORA-00942: table or view does not exist - Invalid query: SELECT 
+           A.JENIS ,
+           A.SALDO AS H1,
+           B.SALDO AS H2, 
+           NVL(C.SALDO,0) AS LAST_MONTH
+           FROM EDW.OP_DPK_01_SUM A 
+           LEFT JOIN (SELECT 
+           JENIS ,
+           SALDO
+           FROM EDW.OP_DPK_01_SUM A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+             AND FLAG = 1
+           ) B ON A.JENIS  = B.JENIS
+           LEFT JOIN (SELECT 
+           JENIS , SALDO
+           FROM EDW.OP_DPK_01_SUM  A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1 
+           ) C ON A.JENIS = C.JENIS
+           WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1
+           ORDER BY A.JENIS ASC
+ERROR - 2024-05-22 10:10:06 --> Severity: Warning --> oci_execute(): ORA-00904: &quot;PROCESSING_DT&quot;: invalid identifier C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-05-22 10:10:06 --> Query error: ORA-00904: "PROCESSING_DT": invalid identifier - Invalid query: SELECT TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'YYYY-MM-DD') H_1 , TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD')-1,'YYYY-MM-DD') H_2 , TO_CHAR(ADD_MONTHS(TRUNC(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'), 'MM'),0)-1,'YYYY-MM-DD') ABL , TO_CHAR(add_months(trunc(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'mm'),-1),'YYYYMMDD') LM FROM EDW.LOG_IAM li WHERE JOB_NM = 'OP_LOAN_01' AND JOB_STATUS = 'DONE' 
+ERROR - 2024-05-22 10:28:52 --> Severity: Warning --> oci_execute(): ORA-00904: &quot;PROCESSING_DT&quot;: invalid identifier C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-05-22 10:28:52 --> Query error: ORA-00904: "PROCESSING_DT": invalid identifier - Invalid query: SELECT TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'YYYY-MM-DD') H_1 , TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD')-1,'YYYY-MM-DD') H_2 , TO_CHAR(ADD_MONTHS(TRUNC(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'), 'MM'),0)-1,'YYYY-MM-DD') ABL , TO_CHAR(add_months(trunc(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'mm'),-1),'YYYYMMDD') LM FROM EDW.LOG_IAM li WHERE JOB_NM = 'OP_LOAN_01' AND JOB_STATUS = 'DONE' 
+ERROR - 2024-05-22 10:28:52 --> Severity: Warning --> oci_execute(): ORA-00942: table or view does not exist C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-05-22 10:28:52 --> Query error: ORA-00942: table or view does not exist - Invalid query: SELECT 
+           A.JENIS ,
+           A.SALDO AS H1,
+           B.SALDO AS H2, 
+           NVL(C.SALDO,0) AS LAST_MONTH
+           FROM EDW.OP_DPK_01_SUM A 
+           LEFT JOIN (SELECT 
+           JENIS ,
+           SALDO
+           FROM EDW.OP_DPK_01_SUM A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+             AND FLAG = 1
+           ) B ON A.JENIS  = B.JENIS
+           LEFT JOIN (SELECT 
+           JENIS , SALDO
+           FROM EDW.OP_DPK_01_SUM  A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1 
+           ) C ON A.JENIS = C.JENIS
+           WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1
+           ORDER BY A.JENIS ASC
+ERROR - 2024-05-22 10:29:17 --> Severity: Notice --> Undefined offset: 0 C:\xampp\htdocs\siap-dev\application\controllers\UploadPaguReg.php 64
+ERROR - 2024-05-22 10:29:17 --> Severity: Notice --> Trying to get property 'COUNTER' of non-object C:\xampp\htdocs\siap-dev\application\controllers\UploadPaguReg.php 64
+ERROR - 2024-05-22 10:30:58 --> Severity: Notice --> Uninitialized string offset: 0 C:\xampp\htdocs\siap-dev\application\controllers\UploadPaguReg.php 64
+ERROR - 2024-05-22 10:30:58 --> Severity: Notice --> Trying to get property 'COUNTER' of non-object C:\xampp\htdocs\siap-dev\application\controllers\UploadPaguReg.php 64
+ERROR - 2024-05-22 10:32:29 --> Severity: Warning --> oci_execute(): ORA-00942: table or view does not exist C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-05-22 10:32:29 --> Query error: ORA-00942: table or view does not exist - Invalid query: SELECT 
+           A.JENIS ,
+           A.SALDO AS H1,
+           B.SALDO AS H2, 
+           NVL(C.SALDO,0) AS LAST_MONTH
+           FROM EDW.OP_DPK_01_SUM A 
+           LEFT JOIN (SELECT 
+           JENIS ,
+           SALDO
+           FROM EDW.OP_DPK_01_SUM A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+             AND FLAG = 1
+           ) B ON A.JENIS  = B.JENIS
+           LEFT JOIN (SELECT 
+           JENIS , SALDO
+           FROM EDW.OP_DPK_01_SUM  A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1 
+           ) C ON A.JENIS = C.JENIS
+           WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1
+           ORDER BY A.JENIS ASC
+ERROR - 2024-05-22 10:32:29 --> Severity: Warning --> oci_execute(): ORA-00904: &quot;PROCESSING_DT&quot;: invalid identifier C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-05-22 10:32:29 --> Query error: ORA-00904: "PROCESSING_DT": invalid identifier - Invalid query: SELECT TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'YYYY-MM-DD') H_1 , TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD')-1,'YYYY-MM-DD') H_2 , TO_CHAR(ADD_MONTHS(TRUNC(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'), 'MM'),0)-1,'YYYY-MM-DD') ABL , TO_CHAR(add_months(trunc(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'mm'),-1),'YYYYMMDD') LM FROM EDW.LOG_IAM li WHERE JOB_NM = 'OP_LOAN_01' AND JOB_STATUS = 'DONE' 
+ERROR - 2024-05-22 10:36:05 --> Severity: Warning --> oci_execute(): ORA-00942: table or view does not exist C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-05-22 10:36:05 --> Query error: ORA-00942: table or view does not exist - Invalid query: SELECT 
+           A.JENIS ,
+           A.SALDO AS H1,
+           B.SALDO AS H2, 
+           NVL(C.SALDO,0) AS LAST_MONTH
+           FROM EDW.OP_DPK_01_SUM A 
+           LEFT JOIN (SELECT 
+           JENIS ,
+           SALDO
+           FROM EDW.OP_DPK_01_SUM A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+             AND FLAG = 1
+           ) B ON A.JENIS  = B.JENIS
+           LEFT JOIN (SELECT 
+           JENIS , SALDO
+           FROM EDW.OP_DPK_01_SUM  A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1 
+           ) C ON A.JENIS = C.JENIS
+           WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1
+           ORDER BY A.JENIS ASC
+ERROR - 2024-05-22 10:36:05 --> Severity: Warning --> oci_execute(): ORA-00904: &quot;PROCESSING_DT&quot;: invalid identifier C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-05-22 10:36:05 --> Query error: ORA-00904: "PROCESSING_DT": invalid identifier - Invalid query: SELECT TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'YYYY-MM-DD') H_1 , TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD')-1,'YYYY-MM-DD') H_2 , TO_CHAR(ADD_MONTHS(TRUNC(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'), 'MM'),0)-1,'YYYY-MM-DD') ABL , TO_CHAR(add_months(trunc(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'mm'),-1),'YYYYMMDD') LM FROM EDW.LOG_IAM li WHERE JOB_NM = 'OP_LOAN_01' AND JOB_STATUS = 'DONE' 
+ERROR - 2024-05-22 10:36:35 --> Severity: Warning --> oci_execute(): ORA-00942: table or view does not exist C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-05-22 10:36:35 --> Query error: ORA-00942: table or view does not exist - Invalid query: SELECT 
+           A.JENIS ,
+           A.SALDO AS H1,
+           B.SALDO AS H2, 
+           NVL(C.SALDO,0) AS LAST_MONTH
+           FROM EDW.OP_DPK_01_SUM A 
+           LEFT JOIN (SELECT 
+           JENIS ,
+           SALDO
+           FROM EDW.OP_DPK_01_SUM A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+             AND FLAG = 1
+           ) B ON A.JENIS  = B.JENIS
+           LEFT JOIN (SELECT 
+           JENIS , SALDO
+           FROM EDW.OP_DPK_01_SUM  A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1 
+           ) C ON A.JENIS = C.JENIS
+           WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1
+           ORDER BY A.JENIS ASC
+ERROR - 2024-05-22 10:36:35 --> Severity: Warning --> oci_execute(): ORA-00904: &quot;PROCESSING_DT&quot;: invalid identifier C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-05-22 10:36:35 --> Query error: ORA-00904: "PROCESSING_DT": invalid identifier - Invalid query: SELECT TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'YYYY-MM-DD') H_1 , TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD')-1,'YYYY-MM-DD') H_2 , TO_CHAR(ADD_MONTHS(TRUNC(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'), 'MM'),0)-1,'YYYY-MM-DD') ABL , TO_CHAR(add_months(trunc(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'mm'),-1),'YYYYMMDD') LM FROM EDW.LOG_IAM li WHERE JOB_NM = 'OP_LOAN_01' AND JOB_STATUS = 'DONE' 
+ERROR - 2024-05-22 10:45:57 --> Severity: Notice --> Undefined property: stdClass::$TGL_SURAT C:\xampp\htdocs\siap-dev\application\models\Model_uploadpagu.php 32
+ERROR - 2024-05-22 10:53:44 --> Severity: Warning --> oci_execute(): ORA-00942: table or view does not exist C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-05-22 10:53:44 --> Query error: ORA-00942: table or view does not exist - Invalid query: SELECT 
+           A.JENIS ,
+           A.SALDO AS H1,
+           B.SALDO AS H2, 
+           NVL(C.SALDO,0) AS LAST_MONTH
+           FROM EDW.OP_DPK_01_SUM A 
+           LEFT JOIN (SELECT 
+           JENIS ,
+           SALDO
+           FROM EDW.OP_DPK_01_SUM A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+             AND FLAG = 1
+           ) B ON A.JENIS  = B.JENIS
+           LEFT JOIN (SELECT 
+           JENIS , SALDO
+           FROM EDW.OP_DPK_01_SUM  A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1 
+           ) C ON A.JENIS = C.JENIS
+           WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1
+           ORDER BY A.JENIS ASC
+ERROR - 2024-05-22 10:53:44 --> Severity: Warning --> oci_execute(): ORA-00904: &quot;PROCESSING_DT&quot;: invalid identifier C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-05-22 10:53:44 --> Query error: ORA-00904: "PROCESSING_DT": invalid identifier - Invalid query: SELECT TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'YYYY-MM-DD') H_1 , TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD')-1,'YYYY-MM-DD') H_2 , TO_CHAR(ADD_MONTHS(TRUNC(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'), 'MM'),0)-1,'YYYY-MM-DD') ABL , TO_CHAR(add_months(trunc(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'mm'),-1),'YYYYMMDD') LM FROM EDW.LOG_IAM li WHERE JOB_NM = 'OP_LOAN_01' AND JOB_STATUS = 'DONE' 
+ERROR - 2024-05-22 11:53:45 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-05-22 11:53:45 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-05-22 11:53:45 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-05-22 11:58:40 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-05-22 11:58:40 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-05-22 11:58:40 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-05-22 12:58:59 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-05-22 12:58:59 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-05-22 12:58:59 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-05-22 12:59:18 --> Query error: [IBM][CLI Driver] SQL30081N  A communication error has been detected. Communication protocol being used: "TCP/IP".  Communication API being used: "SOCKETS".  Location where the error was detected: "10.0.118.60".  Communication function detecting the error: "send".  Protocol specific error code(s): "10054", "*", "0".  SQLSTATE=08001
+ (SQLNumResultCols[-30081] at ext\PDO_IBM-1.3.6\ibm_driver.c:153) - Invalid query: SELECT 
+            to_char(a.as_of_dt, 'YYYY-MM-DD') AS tanggal_data,
+            a.region_cd||':'||edw.f_Get_region_nm(a.region_cd) AS REGIONAL,
+            concat(' ', VARCHAR_FORMAT(TO_CHAR(max(b.LIMIT_PAGU)), '999,999,999,999')) AS pagu_kas_maksimum,
+            sum(a.PAGU_KAS) AS penetapan_pagu_kas,
+            round(sum(a.PAGU_KAS) / max(b.LIMIT_PAGU), 4)*100 AS persentase_penggunaan_pagu_kas,
+            round(sum(a.saldo_kas_besar)) as SALDO_KAS_BESAR,  
+            round(sum(a.saldo_kas_besar)) - round(sum(a.pagu_kas)) AS KURANG_LEBIH,
+            round(sum(a.saldo_kas_besar) / sum(a.pagu_kas),4)*100 AS rasio_posisi_kas,
+            CASE 
+                WHEN round(sum(a.saldo_kas_besar) / sum(a.pagu_kas),4)*100 >= 100 then 'Di atas Pagu' else 'Di bawah Pagu' 
+            END STATUS
+            FROM edw.OP_PAGU_KAS a
+            LEFT JOIN edw.UPLOAD_PAGUKAS_REGION b ON a.REGION_CD = b.ID_REGION 
+            WHERE a.as_of_dt = '2024-04-19' and a.CCY = 'IDR' and b.CCY = 'IDR'
+            GROUP BY a.AS_OF_DT, a.region_cd||':'||edw.f_Get_region_nm(a.region_cd)
+ERROR - 2024-05-22 13:05:39 --> Severity: Notice --> A non well formed numeric value encountered C:\xampp\htdocs\siap-dev\application\controllers\MonitoringPagu.php 61
+ERROR - 2024-05-22 13:05:39 --> Severity: Notice --> A non well formed numeric value encountered C:\xampp\htdocs\siap-dev\application\controllers\MonitoringPagu.php 61
+ERROR - 2024-05-22 13:05:39 --> Severity: Notice --> A non well formed numeric value encountered C:\xampp\htdocs\siap-dev\application\controllers\MonitoringPagu.php 61
+ERROR - 2024-05-22 13:05:39 --> Severity: Notice --> A non well formed numeric value encountered C:\xampp\htdocs\siap-dev\application\controllers\MonitoringPagu.php 61
+ERROR - 2024-05-22 13:05:39 --> Severity: Notice --> A non well formed numeric value encountered C:\xampp\htdocs\siap-dev\application\controllers\MonitoringPagu.php 61
+ERROR - 2024-05-22 13:05:39 --> Severity: Notice --> A non well formed numeric value encountered C:\xampp\htdocs\siap-dev\application\controllers\MonitoringPagu.php 61
+ERROR - 2024-05-22 13:05:39 --> Severity: Notice --> A non well formed numeric value encountered C:\xampp\htdocs\siap-dev\application\controllers\MonitoringPagu.php 61
+ERROR - 2024-05-22 13:05:39 --> Severity: Notice --> A non well formed numeric value encountered C:\xampp\htdocs\siap-dev\application\controllers\MonitoringPagu.php 61
+ERROR - 2024-05-22 13:05:39 --> Severity: Notice --> A non well formed numeric value encountered C:\xampp\htdocs\siap-dev\application\controllers\MonitoringPagu.php 61
+ERROR - 2024-05-22 13:05:39 --> Severity: Notice --> A non well formed numeric value encountered C:\xampp\htdocs\siap-dev\application\controllers\MonitoringPagu.php 61
+ERROR - 2024-05-22 13:14:14 --> Severity: error --> Exception: syntax error, unexpected ')' C:\xampp\htdocs\siap-dev\application\controllers\MonitoringPagu.php 60
+ERROR - 2024-05-22 13:22:49 --> Severity: error --> Exception: Call to a member function num_rows() on array C:\xampp\htdocs\siap-dev\application\controllers\MonitoringPagu.php 52
+ERROR - 2024-05-22 13:25:36 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-05-22 13:25:36 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-05-22 13:25:36 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-05-22 13:25:44 --> Query error: [IBM][CLI Driver] SQL30081N  A communication error has been detected. Communication protocol being used: "TCP/IP".  Communication API being used: "SOCKETS".  Location where the error was detected: "10.0.118.60".  Communication function detecting the error: "send".  Protocol specific error code(s): "10054", "*", "0".  SQLSTATE=08001
+ (SQLNumResultCols[-30081] at ext\PDO_IBM-1.3.6\ibm_driver.c:153) - Invalid query: SELECT 
+            to_char(a.as_of_dt, 'YYYY-MM-DD') AS tanggal_data,
+            a.region_cd||':'||edw.f_Get_region_nm(a.region_cd) AS REGIONAL,
+            concat(' ', VARCHAR_FORMAT(TO_CHAR(max(b.LIMIT_PAGU)), '999,999,999,999')) AS pagu_kas_maksimum,
+            sum(a.PAGU_KAS) AS penetapan_pagu_kas,
+            round(sum(a.PAGU_KAS) / max(b.LIMIT_PAGU), 4)*100 AS persentase_penggunaan_pagu_kas,
+            round(sum(a.saldo_kas_besar)) as SALDO_KAS_BESAR,  
+            round(sum(a.saldo_kas_besar)) - round(sum(a.pagu_kas)) AS KURANG_LEBIH,
+            round(sum(a.saldo_kas_besar) / sum(a.pagu_kas),4)*100 AS rasio_posisi_kas,
+            CASE 
+                WHEN round(sum(a.saldo_kas_besar) / sum(a.pagu_kas),4)*100 >= 100 then 'Di atas Pagu' else 'Di bawah Pagu' 
+            END STATUS
+            FROM edw.OP_PAGU_KAS a
+            LEFT JOIN edw.UPLOAD_PAGUKAS_REGION b ON a.REGION_CD = b.ID_REGION 
+            WHERE a.as_of_dt = '2024-04-19' and a.CCY = 'IDR' and b.CCY = 'IDR'
+            GROUP BY a.AS_OF_DT, a.region_cd||':'||edw.f_Get_region_nm(a.region_cd)
+ERROR - 2024-05-22 13:38:11 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-05-22 13:38:11 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-05-22 13:38:11 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-05-22 14:44:38 --> Severity: Warning --> oci_execute(): ORA-00942: table or view does not exist C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-05-22 14:44:38 --> Query error: ORA-00942: table or view does not exist - Invalid query: SELECT 
+           A.JENIS ,
+           A.SALDO AS H1,
+           B.SALDO AS H2, 
+           NVL(C.SALDO,0) AS LAST_MONTH
+           FROM EDW.OP_DPK_01_SUM A 
+           LEFT JOIN (SELECT 
+           JENIS ,
+           SALDO
+           FROM EDW.OP_DPK_01_SUM A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+             AND FLAG = 1
+           ) B ON A.JENIS  = B.JENIS
+           LEFT JOIN (SELECT 
+           JENIS , SALDO
+           FROM EDW.OP_DPK_01_SUM  A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1 
+           ) C ON A.JENIS = C.JENIS
+           WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1
+           ORDER BY A.JENIS ASC
+ERROR - 2024-05-22 14:44:38 --> Severity: Warning --> oci_execute(): ORA-00904: &quot;PROCESSING_DT&quot;: invalid identifier C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-05-22 14:44:38 --> Query error: ORA-00904: "PROCESSING_DT": invalid identifier - Invalid query: SELECT TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'YYYY-MM-DD') H_1 , TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD')-1,'YYYY-MM-DD') H_2 , TO_CHAR(ADD_MONTHS(TRUNC(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'), 'MM'),0)-1,'YYYY-MM-DD') ABL , TO_CHAR(add_months(trunc(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'mm'),-1),'YYYYMMDD') LM FROM EDW.LOG_IAM li WHERE JOB_NM = 'OP_LOAN_01' AND JOB_STATUS = 'DONE' 
+ERROR - 2024-05-22 14:45:27 --> Query error: [IBM][CLI Driver] SQL30081N  A communication error has been detected. Communication protocol being used: "TCP/IP".  Communication API being used: "SOCKETS".  Location where the error was detected: "10.0.118.60".  Communication function detecting the error: "send".  Protocol specific error code(s): "10054", "*", "0".  SQLSTATE=08001
+ (SQLNumResultCols[-30081] at ext\PDO_IBM-1.3.6\ibm_driver.c:153) - Invalid query: SELECT 
+        TO_CHAR(a.TGL_SURAT, 'YYYY-MM-DD') AS TGL_SURAT,
+        b.REGION_NM as ID_REGION,
+        concat(' ', VARCHAR_FORMAT(TO_CHAR(a.limit_pagu), '999,999,999,999')) AS LIMIT_PAGU,
+        a.CCY,
+        a.UPLOADED_BY,
+        TO_CHAR(a.UPLOADED_AT, 'YYYY-MM-DD') AS UPLOADED_AT
+        FROM edw.UPLOAD_PAGUKAS_REGION a
+        LEFT JOIN edw.LOOKUP_REGION b ON a.ID_REGION = b.REGION_CD
+ERROR - 2024-05-22 14:45:29 --> Query error: [IBM][CLI Driver] SQL30081N  A communication error has been detected. Communication protocol being used: "TCP/IP".  Communication API being used: "SOCKETS".  Location where the error was detected: "10.0.118.60".  Communication function detecting the error: "send".  Protocol specific error code(s): "10054", "*", "0".  SQLSTATE=08001
+ (SQLNumResultCols[-30081] at ext\PDO_IBM-1.3.6\ibm_driver.c:153) - Invalid query: SELECT 
+        TO_CHAR(a.TGL_SURAT, 'YYYY-MM-DD') AS TGL_SURAT,
+        b.REGION_NM as ID_REGION,
+        concat(' ', VARCHAR_FORMAT(TO_CHAR(a.limit_pagu), '999,999,999,999')) AS LIMIT_PAGU,
+        a.CCY,
+        a.UPLOADED_BY,
+        TO_CHAR(a.UPLOADED_AT, 'YYYY-MM-DD') AS UPLOADED_AT
+        FROM edw.UPLOAD_PAGUKAS_REGION a
+        LEFT JOIN edw.LOOKUP_REGION b ON a.ID_REGION = b.REGION_CD
+ERROR - 2024-05-22 15:30:33 --> Query error: [IBM][CLI Driver] SQL30081N  A communication error has been detected. Communication protocol being used: "TCP/IP".  Communication API being used: "SOCKETS".  Location where the error was detected: "10.0.118.60".  Communication function detecting the error: "send".  Protocol specific error code(s): "10054", "*", "0".  SQLSTATE=08001
+ (SQLNumResultCols[-30081] at ext\PDO_IBM-1.3.6\ibm_driver.c:153) - Invalid query: SELECT 
+            to_char(a.as_of_dt, 'YYYY-MM-DD') AS tanggal_data,
+            a.region_cd||':'||edw.f_Get_region_nm(a.region_cd) AS REGIONAL,
+            concat(' ', VARCHAR_FORMAT(TO_CHAR(max(b.LIMIT_PAGU)), '999,999,999,999')) AS pagu_kas_maksimum,
+            sum(a.PAGU_KAS) AS penetapan_pagu_kas,
+            round(sum(a.PAGU_KAS) / max(b.LIMIT_PAGU), 4)*100 AS persentase_penggunaan_pagu_kas,
+            round(sum(a.saldo_kas_besar)) as SALDO_KAS_BESAR,  
+            round(sum(a.saldo_kas_besar)) - round(sum(a.pagu_kas)) AS KURANG_LEBIH,
+            round(sum(a.saldo_kas_besar) / sum(a.pagu_kas),4)*100 AS rasio_posisi_kas,
+            CASE 
+                WHEN round(sum(a.saldo_kas_besar) / sum(a.pagu_kas),4)*100 >= 100 then 'Di atas Pagu' else 'Di bawah Pagu' 
+            END STATUS
+            FROM edw.OP_PAGU_KAS a
+            LEFT JOIN edw.UPLOAD_PAGUKAS_REGION b ON a.REGION_CD = b.ID_REGION 
+            WHERE a.as_of_dt = '2024-04-19' and a.CCY = 'IDR' and b.CCY = 'IDR'
+            GROUP BY a.AS_OF_DT, a.region_cd||':'||edw.f_Get_region_nm(a.region_cd)

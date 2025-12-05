@@ -1,0 +1,572 @@
+ERROR - 2024-05-03 09:12:53 --> 404 Page Not Found: Error/index
+ERROR - 2024-05-03 09:13:01 --> 404 Page Not Found: Assets/login
+ERROR - 2024-05-03 09:13:04 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-05-03 09:13:04 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-05-03 09:13:04 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-05-03 09:13:04 --> Severity: Warning --> oci_execute(): ORA-00904: &quot;PROCESSING_DT&quot;: invalid identifier C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-05-03 09:13:04 --> Query error: ORA-00904: "PROCESSING_DT": invalid identifier - Invalid query: SELECT TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'YYYY-MM-DD') H_1 , TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD')-1,'YYYY-MM-DD') H_2 , TO_CHAR(ADD_MONTHS(TRUNC(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'), 'MM'),0)-1,'YYYY-MM-DD') ABL , TO_CHAR(add_months(trunc(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'mm'),-1),'YYYYMMDD') LM FROM EDW.LOG_IAM li WHERE JOB_NM = 'OP_LOAN_01' AND JOB_STATUS = 'DONE' 
+ERROR - 2024-05-03 09:13:04 --> Severity: Warning --> oci_execute(): ORA-00942: table or view does not exist C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-05-03 09:13:04 --> Query error: ORA-00942: table or view does not exist - Invalid query: SELECT 
+           A.JENIS ,
+           A.SALDO AS H1,
+           B.SALDO AS H2, 
+           NVL(C.SALDO,0) AS LAST_MONTH
+           FROM EDW.OP_DPK_01_SUM A 
+           LEFT JOIN (SELECT 
+           JENIS ,
+           SALDO
+           FROM EDW.OP_DPK_01_SUM A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+             AND FLAG = 1
+           ) B ON A.JENIS  = B.JENIS
+           LEFT JOIN (SELECT 
+           JENIS , SALDO
+           FROM EDW.OP_DPK_01_SUM  A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1 
+           ) C ON A.JENIS = C.JENIS
+           WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1
+           ORDER BY A.JENIS ASC
+ERROR - 2024-05-03 09:13:08 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 09:13:08 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 09:13:08 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 09:13:08 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 09:13:08 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 09:13:08 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 09:13:08 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 09:13:08 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 09:13:08 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 09:13:08 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 09:13:08 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 09:13:08 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 09:13:08 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 09:13:08 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 09:13:08 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 09:13:08 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 09:13:08 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 09:13:08 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 09:13:08 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 09:13:08 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 09:13:08 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 09:13:08 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 09:13:08 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 09:13:08 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 09:13:09 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-05-03 09:13:09 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-05-03 09:13:09 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-05-03 09:26:28 --> Query error: [IBM][CLI Driver] SQL30081N  A communication error has been detected. Communication protocol being used: "TCP/IP".  Communication API being used: "SOCKETS".  Location where the error was detected: "10.0.118.60".  Communication function detecting the error: "send".  Protocol specific error code(s): "10054", "*", "0".  SQLSTATE=08001
+ (SQLNumResultCols[-30081] at ext\PDO_IBM-1.3.6\ibm_driver.c:153) - Invalid query: SELECT DISTINCT opk.ccy AS curr FROM edw.OP_PAGU_KAS opk WHERE opk.ccy IS NOT NULL
+ERROR - 2024-05-03 09:26:34 --> Query error: [IBM][CLI Driver] SQL30081N  A communication error has been detected. Communication protocol being used: "TCP/IP".  Communication API being used: "SOCKETS".  Location where the error was detected: "10.0.118.60".  Communication function detecting the error: "send".  Protocol specific error code(s): "10054", "*", "0".  SQLSTATE=08001
+ (SQLNumResultCols[-30081] at ext\PDO_IBM-1.3.6\ibm_driver.c:153) - Invalid query: SELECT DISTINCT opk.ccy AS curr FROM edw.OP_PAGU_KAS opk WHERE opk.ccy IS NOT NULL
+ERROR - 2024-05-03 09:26:38 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-05-03 09:26:38 --> Severity: Warning --> oci_execute(): ORA-00942: table or view does not exist C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-05-03 09:26:39 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-05-03 09:26:39 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-05-03 09:26:39 --> Query error: ORA-00942: table or view does not exist - Invalid query: SELECT 
+           A.JENIS ,
+           A.SALDO AS H1,
+           B.SALDO AS H2, 
+           NVL(C.SALDO,0) AS LAST_MONTH
+           FROM EDW.OP_DPK_01_SUM A 
+           LEFT JOIN (SELECT 
+           JENIS ,
+           SALDO
+           FROM EDW.OP_DPK_01_SUM A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+             AND FLAG = 1
+           ) B ON A.JENIS  = B.JENIS
+           LEFT JOIN (SELECT 
+           JENIS , SALDO
+           FROM EDW.OP_DPK_01_SUM  A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1 
+           ) C ON A.JENIS = C.JENIS
+           WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1
+           ORDER BY A.JENIS ASC
+ERROR - 2024-05-03 09:26:39 --> Severity: Warning --> oci_execute(): ORA-00904: &quot;PROCESSING_DT&quot;: invalid identifier C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-05-03 09:26:39 --> Query error: ORA-00904: "PROCESSING_DT": invalid identifier - Invalid query: SELECT TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'YYYY-MM-DD') H_1 , TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD')-1,'YYYY-MM-DD') H_2 , TO_CHAR(ADD_MONTHS(TRUNC(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'), 'MM'),0)-1,'YYYY-MM-DD') ABL , TO_CHAR(add_months(trunc(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'mm'),-1),'YYYYMMDD') LM FROM EDW.LOG_IAM li WHERE JOB_NM = 'OP_LOAN_01' AND JOB_STATUS = 'DONE' 
+ERROR - 2024-05-03 09:26:55 --> Query error: [IBM][CLI Driver] SQL30081N  A communication error has been detected. Communication protocol being used: "TCP/IP".  Communication API being used: "SOCKETS".  Location where the error was detected: "10.0.118.60".  Communication function detecting the error: "send".  Protocol specific error code(s): "10054", "*", "0".  SQLSTATE=08001
+ (SQLNumResultCols[-30081] at ext\PDO_IBM-1.3.6\ibm_driver.c:153) - Invalid query: SELECT DISTINCT opk.ccy AS curr FROM edw.OP_PAGU_KAS opk WHERE opk.ccy IS NOT NULL
+ERROR - 2024-05-03 09:27:00 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 09:27:00 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 09:27:00 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 09:27:00 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 09:27:00 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 09:27:00 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 09:27:00 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 09:27:00 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 09:27:00 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 09:27:00 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 09:27:00 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 09:27:00 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 09:27:00 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 09:27:00 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 09:27:00 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 09:27:00 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 09:27:00 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 09:27:00 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 09:27:00 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 09:27:00 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 09:27:00 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 09:27:00 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 09:27:00 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 09:27:00 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 09:27:01 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-05-03 09:27:01 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-05-03 09:27:01 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-05-03 09:42:17 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-05-03 09:42:17 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-05-03 09:42:17 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-05-03 09:42:17 --> Severity: Warning --> oci_execute(): ORA-00942: table or view does not exist C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-05-03 09:42:17 --> Query error: ORA-00942: table or view does not exist - Invalid query: SELECT 
+           A.JENIS ,
+           A.SALDO AS H1,
+           B.SALDO AS H2, 
+           NVL(C.SALDO,0) AS LAST_MONTH
+           FROM EDW.OP_DPK_01_SUM A 
+           LEFT JOIN (SELECT 
+           JENIS ,
+           SALDO
+           FROM EDW.OP_DPK_01_SUM A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+             AND FLAG = 1
+           ) B ON A.JENIS  = B.JENIS
+           LEFT JOIN (SELECT 
+           JENIS , SALDO
+           FROM EDW.OP_DPK_01_SUM  A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1 
+           ) C ON A.JENIS = C.JENIS
+           WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1
+           ORDER BY A.JENIS ASC
+ERROR - 2024-05-03 09:42:17 --> Severity: Warning --> oci_execute(): ORA-00904: &quot;PROCESSING_DT&quot;: invalid identifier C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-05-03 09:42:17 --> Query error: ORA-00904: "PROCESSING_DT": invalid identifier - Invalid query: SELECT TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'YYYY-MM-DD') H_1 , TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD')-1,'YYYY-MM-DD') H_2 , TO_CHAR(ADD_MONTHS(TRUNC(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'), 'MM'),0)-1,'YYYY-MM-DD') ABL , TO_CHAR(add_months(trunc(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'mm'),-1),'YYYYMMDD') LM FROM EDW.LOG_IAM li WHERE JOB_NM = 'OP_LOAN_01' AND JOB_STATUS = 'DONE' 
+ERROR - 2024-05-03 09:42:22 --> Query error: [IBM][CLI Driver] SQL30081N  A communication error has been detected. Communication protocol being used: "TCP/IP".  Communication API being used: "SOCKETS".  Location where the error was detected: "10.0.118.60".  Communication function detecting the error: "send".  Protocol specific error code(s): "10054", "*", "0".  SQLSTATE=08001
+ (SQLNumResultCols[-30081] at ext\PDO_IBM-1.3.6\ibm_driver.c:153) - Invalid query: SELECT DISTINCT opk.ccy AS curr FROM edw.OP_PAGU_KAS opk WHERE opk.ccy IS NOT NULL
+ERROR - 2024-05-03 09:42:26 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 09:42:26 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 09:42:26 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 09:42:26 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 09:42:26 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 09:42:26 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 09:42:26 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 09:42:26 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 09:42:26 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 09:42:26 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 09:42:26 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 09:42:26 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 09:42:26 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 09:42:26 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 09:42:26 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 09:42:26 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 09:42:26 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 09:42:26 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 09:42:26 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 09:42:26 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 09:42:26 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 09:42:26 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 09:42:26 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 09:42:26 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 09:42:26 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-05-03 09:42:26 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-05-03 09:42:26 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-05-03 09:55:47 --> Severity: Notice --> Undefined variable: filed_name C:\xampp\htdocs\siap-dev\application\controllers\MonitoringPagu.php 52
+ERROR - 2024-05-03 09:55:47 --> Severity: Warning --> count(): Parameter must be an array or an object that implements Countable C:\xampp\htdocs\siap-dev\application\controllers\MonitoringPagu.php 52
+ERROR - 2024-05-03 09:55:47 --> Severity: Notice --> Undefined variable: cek C:\xampp\htdocs\siap-dev\application\controllers\MonitoringPagu.php 56
+ERROR - 2024-05-03 09:55:47 --> Severity: error --> Exception: Call to a member function num_rows() on null C:\xampp\htdocs\siap-dev\application\controllers\MonitoringPagu.php 56
+ERROR - 2024-05-03 09:56:45 --> Severity: Notice --> Undefined variable: filed_name C:\xampp\htdocs\siap-dev\application\controllers\MonitoringPagu.php 53
+ERROR - 2024-05-03 09:56:45 --> Severity: Warning --> count(): Parameter must be an array or an object that implements Countable C:\xampp\htdocs\siap-dev\application\controllers\MonitoringPagu.php 53
+ERROR - 2024-05-03 09:56:45 --> Severity: Notice --> Undefined variable: cek C:\xampp\htdocs\siap-dev\application\controllers\MonitoringPagu.php 57
+ERROR - 2024-05-03 09:56:45 --> Severity: error --> Exception: Call to a member function num_rows() on null C:\xampp\htdocs\siap-dev\application\controllers\MonitoringPagu.php 57
+ERROR - 2024-05-03 10:01:03 --> Severity: Warning --> oci_execute(): ORA-00942: table or view does not exist C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-05-03 10:01:03 --> Query error: ORA-00942: table or view does not exist - Invalid query: SELECT 
+           A.JENIS ,
+           A.SALDO AS H1,
+           B.SALDO AS H2, 
+           NVL(C.SALDO,0) AS LAST_MONTH
+           FROM EDW.OP_DPK_01_SUM A 
+           LEFT JOIN (SELECT 
+           JENIS ,
+           SALDO
+           FROM EDW.OP_DPK_01_SUM A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+             AND FLAG = 1
+           ) B ON A.JENIS  = B.JENIS
+           LEFT JOIN (SELECT 
+           JENIS , SALDO
+           FROM EDW.OP_DPK_01_SUM  A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1 
+           ) C ON A.JENIS = C.JENIS
+           WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1
+           ORDER BY A.JENIS ASC
+ERROR - 2024-05-03 10:01:03 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-05-03 10:01:03 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-05-03 10:01:03 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-05-03 10:01:03 --> Severity: Warning --> oci_execute(): ORA-00904: &quot;PROCESSING_DT&quot;: invalid identifier C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-05-03 10:01:03 --> Query error: ORA-00904: "PROCESSING_DT": invalid identifier - Invalid query: SELECT TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'YYYY-MM-DD') H_1 , TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD')-1,'YYYY-MM-DD') H_2 , TO_CHAR(ADD_MONTHS(TRUNC(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'), 'MM'),0)-1,'YYYY-MM-DD') ABL , TO_CHAR(add_months(trunc(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'mm'),-1),'YYYYMMDD') LM FROM EDW.LOG_IAM li WHERE JOB_NM = 'OP_LOAN_01' AND JOB_STATUS = 'DONE' 
+ERROR - 2024-05-03 10:01:07 --> Severity: error --> Exception: Call to undefined method Model_monitoringpagu::get_currency() C:\xampp\htdocs\siap-dev\application\controllers\MonitoringPagu.php 27
+ERROR - 2024-05-03 10:01:36 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-05-03 10:01:36 --> Severity: Warning --> oci_execute(): ORA-00942: table or view does not exist C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-05-03 10:01:36 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-05-03 10:01:36 --> Query error: ORA-00942: table or view does not exist - Invalid query: SELECT 
+           A.JENIS ,
+           A.SALDO AS H1,
+           B.SALDO AS H2, 
+           NVL(C.SALDO,0) AS LAST_MONTH
+           FROM EDW.OP_DPK_01_SUM A 
+           LEFT JOIN (SELECT 
+           JENIS ,
+           SALDO
+           FROM EDW.OP_DPK_01_SUM A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+             AND FLAG = 1
+           ) B ON A.JENIS  = B.JENIS
+           LEFT JOIN (SELECT 
+           JENIS , SALDO
+           FROM EDW.OP_DPK_01_SUM  A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1 
+           ) C ON A.JENIS = C.JENIS
+           WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1
+           ORDER BY A.JENIS ASC
+ERROR - 2024-05-03 10:01:37 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-05-03 10:01:37 --> Severity: Warning --> oci_execute(): ORA-00904: &quot;PROCESSING_DT&quot;: invalid identifier C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-05-03 10:01:37 --> Query error: ORA-00904: "PROCESSING_DT": invalid identifier - Invalid query: SELECT TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'YYYY-MM-DD') H_1 , TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD')-1,'YYYY-MM-DD') H_2 , TO_CHAR(ADD_MONTHS(TRUNC(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'), 'MM'),0)-1,'YYYY-MM-DD') ABL , TO_CHAR(add_months(trunc(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'mm'),-1),'YYYYMMDD') LM FROM EDW.LOG_IAM li WHERE JOB_NM = 'OP_LOAN_01' AND JOB_STATUS = 'DONE' 
+ERROR - 2024-05-03 10:01:40 --> Severity: error --> Exception: syntax error, unexpected '}', expecting identifier (T_STRING) or variable (T_VARIABLE) or '{' or '$' C:\xampp\htdocs\siap-dev\application\controllers\MonitoringPagu.php 43
+ERROR - 2024-05-03 10:02:28 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:02:28 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:02:28 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:02:28 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:02:28 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:02:28 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:02:28 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:02:28 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:02:28 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:02:28 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:02:29 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:02:29 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:02:29 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:02:29 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:02:29 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:02:29 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:02:29 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:02:29 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:02:29 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:02:29 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:02:29 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:02:29 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:02:29 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:02:29 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:02:29 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-05-03 10:02:29 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-05-03 10:02:29 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-05-03 10:24:57 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-05-03 10:24:57 --> Severity: Warning --> oci_execute(): ORA-00942: table or view does not exist C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-05-03 10:24:57 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-05-03 10:24:57 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-05-03 10:24:57 --> Query error: ORA-00942: table or view does not exist - Invalid query: SELECT 
+           A.JENIS ,
+           A.SALDO AS H1,
+           B.SALDO AS H2, 
+           NVL(C.SALDO,0) AS LAST_MONTH
+           FROM EDW.OP_DPK_01_SUM A 
+           LEFT JOIN (SELECT 
+           JENIS ,
+           SALDO
+           FROM EDW.OP_DPK_01_SUM A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+             AND FLAG = 1
+           ) B ON A.JENIS  = B.JENIS
+           LEFT JOIN (SELECT 
+           JENIS , SALDO
+           FROM EDW.OP_DPK_01_SUM  A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1 
+           ) C ON A.JENIS = C.JENIS
+           WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1
+           ORDER BY A.JENIS ASC
+ERROR - 2024-05-03 10:24:57 --> Severity: Warning --> oci_execute(): ORA-00904: &quot;PROCESSING_DT&quot;: invalid identifier C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-05-03 10:24:57 --> Query error: ORA-00904: "PROCESSING_DT": invalid identifier - Invalid query: SELECT TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'YYYY-MM-DD') H_1 , TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD')-1,'YYYY-MM-DD') H_2 , TO_CHAR(ADD_MONTHS(TRUNC(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'), 'MM'),0)-1,'YYYY-MM-DD') ABL , TO_CHAR(add_months(trunc(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'mm'),-1),'YYYYMMDD') LM FROM EDW.LOG_IAM li WHERE JOB_NM = 'OP_LOAN_01' AND JOB_STATUS = 'DONE' 
+ERROR - 2024-05-03 10:25:00 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:25:00 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:25:00 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:25:00 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:25:00 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:25:00 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:25:00 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:25:00 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:25:00 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:25:00 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:25:00 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:25:01 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:25:01 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:25:01 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:25:01 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:25:01 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:25:01 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:25:01 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:25:01 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:25:01 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:25:01 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:25:01 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:25:01 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:25:01 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:25:01 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-05-03 10:25:01 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-05-03 10:25:02 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-05-03 10:25:12 --> Query error: [IBM][CLI Driver][DB2/AIX64] SQL0104N  An unexpected token "SELECT" was found following "SELECT               as_of_dt AS tanggal_data,              ro".  Expected tokens may include:  "".  LINE NUMBER=1.  SQLSTATE=42601
+ (SQLNumResultCols[-104] at ext\PDO_IBM-1.3.6\ibm_driver.c:153) - Invalid query: SELECT 
+            as_of_dt AS tanggal_data,
+            round(sum(pagu_kas)) as PAGU_KAS,  
+            round(sum(saldo_kas_besar)) as SALDO_KAS_BESAR,  
+            round(sum(saldo_kas_besar)) - round(sum(pagu_kas)) as KURANG/LEBIH,
+            round(sum(saldo_kas_besar) / sum(pagu_kas),4)*100 RASIO (%),
+            CASE WHEN round(sum(saldo_kas_besar) / sum(pagu_kas),4)*100 >= 100 then 'Di atas Pagu' else 'Di bawah Pagu' end STATUS
+            FROM EDW.OP_PAGU_KAS opk 
+            WHERE as_of_dt = '2024-04-19' and CCY = 'IDR'
+            GROUP BY AS_OF_DT
+ERROR - 2024-05-03 10:25:49 --> Severity: Warning --> oci_execute(): ORA-00942: table or view does not exist C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-05-03 10:25:49 --> Query error: ORA-00942: table or view does not exist - Invalid query: SELECT 
+           A.JENIS ,
+           A.SALDO AS H1,
+           B.SALDO AS H2, 
+           NVL(C.SALDO,0) AS LAST_MONTH
+           FROM EDW.OP_DPK_01_SUM A 
+           LEFT JOIN (SELECT 
+           JENIS ,
+           SALDO
+           FROM EDW.OP_DPK_01_SUM A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+             AND FLAG = 1
+           ) B ON A.JENIS  = B.JENIS
+           LEFT JOIN (SELECT 
+           JENIS , SALDO
+           FROM EDW.OP_DPK_01_SUM  A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1 
+           ) C ON A.JENIS = C.JENIS
+           WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1
+           ORDER BY A.JENIS ASC
+ERROR - 2024-05-03 10:25:49 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-05-03 10:25:49 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-05-03 10:25:49 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-05-03 10:25:49 --> Severity: Warning --> oci_execute(): ORA-00904: &quot;PROCESSING_DT&quot;: invalid identifier C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-05-03 10:25:49 --> Query error: ORA-00904: "PROCESSING_DT": invalid identifier - Invalid query: SELECT TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'YYYY-MM-DD') H_1 , TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD')-1,'YYYY-MM-DD') H_2 , TO_CHAR(ADD_MONTHS(TRUNC(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'), 'MM'),0)-1,'YYYY-MM-DD') ABL , TO_CHAR(add_months(trunc(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'mm'),-1),'YYYYMMDD') LM FROM EDW.LOG_IAM li WHERE JOB_NM = 'OP_LOAN_01' AND JOB_STATUS = 'DONE' 
+ERROR - 2024-05-03 10:25:52 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:25:52 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:25:52 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:25:52 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:25:53 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:25:53 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:25:53 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:25:53 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:25:53 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:25:53 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:25:53 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:25:53 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:25:53 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:25:53 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:25:53 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:25:53 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:25:53 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:25:53 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:25:53 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:25:53 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:25:53 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:25:53 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:25:53 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:25:53 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:25:53 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-05-03 10:25:53 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-05-03 10:25:53 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-05-03 10:28:26 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-05-03 10:28:26 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-05-03 10:28:26 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-05-03 10:28:26 --> Severity: Warning --> oci_execute(): ORA-00904: &quot;PROCESSING_DT&quot;: invalid identifier C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-05-03 10:28:27 --> Query error: ORA-00904: "PROCESSING_DT": invalid identifier - Invalid query: SELECT TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'YYYY-MM-DD') H_1 , TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD')-1,'YYYY-MM-DD') H_2 , TO_CHAR(ADD_MONTHS(TRUNC(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'), 'MM'),0)-1,'YYYY-MM-DD') ABL , TO_CHAR(add_months(trunc(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'mm'),-1),'YYYYMMDD') LM FROM EDW.LOG_IAM li WHERE JOB_NM = 'OP_LOAN_01' AND JOB_STATUS = 'DONE' 
+ERROR - 2024-05-03 10:28:27 --> Severity: Warning --> oci_execute(): ORA-00942: table or view does not exist C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-05-03 10:28:27 --> Query error: ORA-00942: table or view does not exist - Invalid query: SELECT 
+           A.JENIS ,
+           A.SALDO AS H1,
+           B.SALDO AS H2, 
+           NVL(C.SALDO,0) AS LAST_MONTH
+           FROM EDW.OP_DPK_01_SUM A 
+           LEFT JOIN (SELECT 
+           JENIS ,
+           SALDO
+           FROM EDW.OP_DPK_01_SUM A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+             AND FLAG = 1
+           ) B ON A.JENIS  = B.JENIS
+           LEFT JOIN (SELECT 
+           JENIS , SALDO
+           FROM EDW.OP_DPK_01_SUM  A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1 
+           ) C ON A.JENIS = C.JENIS
+           WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1
+           ORDER BY A.JENIS ASC
+ERROR - 2024-05-03 10:28:31 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:28:31 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:28:31 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:28:31 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:28:31 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:28:31 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:28:31 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:28:31 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:28:31 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:28:31 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:28:31 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:28:31 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:28:31 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:28:31 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:28:31 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:28:31 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:28:31 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:28:31 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:28:31 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:28:31 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:28:31 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:28:31 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:28:31 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:28:31 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:28:31 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-05-03 10:28:31 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-05-03 10:28:31 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-05-03 10:30:27 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:30:27 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:30:27 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:30:27 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:30:27 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:30:27 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:30:27 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:30:27 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:30:27 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:30:27 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:30:27 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:30:27 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:30:27 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:30:27 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:30:27 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:30:27 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:30:27 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:30:27 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:30:27 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:30:27 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:30:27 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:30:27 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:30:27 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:30:27 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:30:28 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-05-03 10:30:28 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-05-03 10:30:28 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-05-03 10:33:50 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-05-03 10:33:51 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-05-03 10:33:51 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-05-03 10:33:51 --> Severity: Warning --> oci_execute(): ORA-00942: table or view does not exist C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-05-03 10:33:51 --> Query error: ORA-00942: table or view does not exist - Invalid query: SELECT 
+           A.JENIS ,
+           A.SALDO AS H1,
+           B.SALDO AS H2, 
+           NVL(C.SALDO,0) AS LAST_MONTH
+           FROM EDW.OP_DPK_01_SUM A 
+           LEFT JOIN (SELECT 
+           JENIS ,
+           SALDO
+           FROM EDW.OP_DPK_01_SUM A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+             AND FLAG = 1
+           ) B ON A.JENIS  = B.JENIS
+           LEFT JOIN (SELECT 
+           JENIS , SALDO
+           FROM EDW.OP_DPK_01_SUM  A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1 
+           ) C ON A.JENIS = C.JENIS
+           WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1
+           ORDER BY A.JENIS ASC
+ERROR - 2024-05-03 10:33:51 --> Severity: Warning --> oci_execute(): ORA-00904: &quot;PROCESSING_DT&quot;: invalid identifier C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-05-03 10:33:51 --> Query error: ORA-00904: "PROCESSING_DT": invalid identifier - Invalid query: SELECT TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'YYYY-MM-DD') H_1 , TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD')-1,'YYYY-MM-DD') H_2 , TO_CHAR(ADD_MONTHS(TRUNC(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'), 'MM'),0)-1,'YYYY-MM-DD') ABL , TO_CHAR(add_months(trunc(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'mm'),-1),'YYYYMMDD') LM FROM EDW.LOG_IAM li WHERE JOB_NM = 'OP_LOAN_01' AND JOB_STATUS = 'DONE' 
+ERROR - 2024-05-03 10:33:54 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:33:54 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:33:54 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:33:54 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:33:54 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:33:54 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:33:54 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:33:54 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:33:54 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:33:54 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:33:54 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:33:54 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:33:55 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:33:55 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:33:55 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:33:55 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:33:55 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:33:55 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:33:55 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:33:55 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:33:55 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:33:55 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:33:55 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:33:55 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:33:55 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-05-03 10:33:55 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-05-03 10:33:55 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-05-03 10:56:35 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-05-03 10:56:35 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-05-03 10:56:35 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-05-03 10:56:35 --> Severity: Warning --> oci_execute(): ORA-00942: table or view does not exist C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-05-03 10:56:35 --> Query error: ORA-00942: table or view does not exist - Invalid query: SELECT 
+           A.JENIS ,
+           A.SALDO AS H1,
+           B.SALDO AS H2, 
+           NVL(C.SALDO,0) AS LAST_MONTH
+           FROM EDW.OP_DPK_01_SUM A 
+           LEFT JOIN (SELECT 
+           JENIS ,
+           SALDO
+           FROM EDW.OP_DPK_01_SUM A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+             AND FLAG = 1
+           ) B ON A.JENIS  = B.JENIS
+           LEFT JOIN (SELECT 
+           JENIS , SALDO
+           FROM EDW.OP_DPK_01_SUM  A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1 
+           ) C ON A.JENIS = C.JENIS
+           WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1
+           ORDER BY A.JENIS ASC
+ERROR - 2024-05-03 10:56:36 --> Severity: Warning --> oci_execute(): ORA-00904: &quot;PROCESSING_DT&quot;: invalid identifier C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2024-05-03 10:56:36 --> Query error: ORA-00904: "PROCESSING_DT": invalid identifier - Invalid query: SELECT TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'YYYY-MM-DD') H_1 , TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD')-1,'YYYY-MM-DD') H_2 , TO_CHAR(ADD_MONTHS(TRUNC(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'), 'MM'),0)-1,'YYYY-MM-DD') ABL , TO_CHAR(add_months(trunc(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'mm'),-1),'YYYYMMDD') LM FROM EDW.LOG_IAM li WHERE JOB_NM = 'OP_LOAN_01' AND JOB_STATUS = 'DONE' 
+ERROR - 2024-05-03 10:56:41 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:56:41 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:56:41 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:56:41 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:56:41 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:56:41 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:56:41 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:56:41 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:56:41 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:56:41 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:56:41 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:56:41 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:56:41 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:56:41 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:56:41 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:56:41 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:56:41 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:56:41 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:56:41 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:56:41 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:56:41 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:56:41 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:56:41 --> Severity: Notice --> Undefined property: stdClass::$region_cd C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:56:41 --> Severity: Notice --> Undefined property: stdClass::$region_nm C:\xampp\htdocs\siap-dev\application\views\Pages\v_monitoringpagu.php 155
+ERROR - 2024-05-03 10:56:42 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-05-03 10:56:42 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-05-03 10:56:42 --> 404 Page Not Found: Assets/libs
+ERROR - 2024-05-03 10:56:54 --> Query error: [IBM][CLI Driver][DB2/AIX64] SQL0104N  An unexpected token "'KURANG/LEBIH'" was found following "nd(sum(pagu_kas)) as".  Expected tokens may include:  "<space>".  SQLSTATE=42601
+ (SQLNumResultCols[-104] at ext\PDO_IBM-1.3.6\ibm_driver.c:153) - Invalid query: SELECT 
+            as_of_dt AS tanggal_data,
+            round(sum(pagu_kas)) as PAGU_KAS,  
+            round(sum(saldo_kas_besar)) as SALDO_KAS_BESAR,  
+            round(sum(saldo_kas_besar)) - round(sum(pagu_kas)) as 'KURANG/LEBIH',
+            round(sum(saldo_kas_besar) / sum(pagu_kas),4)*100 'RASIO (%)',
+            CASE WHEN round(sum(saldo_kas_besar) / sum(pagu_kas),4)*100 >= 100 then 'Di atas Pagu' else 'Di bawah Pagu' end STATUS
+            FROM EDW.OP_PAGU_KAS opk 
+            WHERE as_of_dt = '2024-04-19' and CCY = 'IDR'
+            GROUP BY AS_OF_DT

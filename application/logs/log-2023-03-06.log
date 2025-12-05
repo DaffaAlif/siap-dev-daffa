@@ -1,0 +1,106 @@
+ERROR - 2023-03-06 10:18:15 --> 404 Page Not Found: DashboardLoan/index
+ERROR - 2023-03-06 10:18:15 --> Severity: Warning --> Cannot modify header information - headers already sent by (output started at /var/www/html/iam/application/controllers/DashboardLoan.php:1) /var/www/html/iam/system/core/Common.php 571
+ERROR - 2023-03-06 10:18:43 --> 404 Page Not Found: DashboardLoan/index
+ERROR - 2023-03-06 10:18:43 --> Severity: Warning --> Cannot modify header information - headers already sent by (output started at /var/www/html/iam/application/controllers/DashboardLoan.php:1) /var/www/html/iam/system/core/Common.php 571
+ERROR - 2023-03-06 10:19:09 --> 404 Page Not Found: Error/index
+ERROR - 2023-03-06 10:24:18 --> 404 Page Not Found: Error/index
+ERROR - 2023-03-06 10:32:36 --> 404 Page Not Found: Error/index
+ERROR - 2023-03-06 10:42:30 --> 404 Page Not Found: Error/index
+ERROR - 2023-03-06 10:47:30 --> 404 Page Not Found: Error/index
+ERROR - 2023-03-06 10:51:41 --> 404 Page Not Found: Error/index
+ERROR - 2023-03-06 10:53:21 --> Severity: Notice --> Undefined variable: result /var/www/html/iam/application/controllers/Utama.php 231
+ERROR - 2023-03-06 10:53:30 --> 404 Page Not Found: Error/index
+ERROR - 2023-03-06 10:53:53 --> Severity: Notice --> Undefined variable: result /var/www/html/iam/application/controllers/Utama.php 231
+ERROR - 2023-03-06 10:53:59 --> Severity: Notice --> Undefined variable: result /var/www/html/iam/application/controllers/Utama.php 231
+ERROR - 2023-03-06 10:54:58 --> 404 Page Not Found: Error/index
+ERROR - 2023-03-06 11:03:54 --> 404 Page Not Found: Error/index
+ERROR - 2023-03-06 13:14:57 --> Severity: Warning --> oci_execute(): ORA-00933: SQL command not properly ended /var/www/html/iam/system/database/drivers/oci8/oci8_driver.php 287
+ERROR - 2023-03-06 13:14:57 --> Query error: ORA-00933: SQL command not properly ended - Invalid query: SELECT SUM(OS) AS OS FROM EDW.OP_LOAN_01_SUM WHERE AS_OF_DT = TO_DATE('2023-03-05','YYYY-MM-DD')  aAND FLAG = '2' and CO_CD = ''  
+ERROR - 2023-03-06 13:15:11 --> Severity: Warning --> oci_execute(): ORA-00933: SQL command not properly ended /var/www/html/iam/system/database/drivers/oci8/oci8_driver.php 287
+ERROR - 2023-03-06 13:15:11 --> Query error: ORA-00933: SQL command not properly ended - Invalid query: SELECT SUM(OS) AS OS FROM EDW.OP_LOAN_01_SUM WHERE AS_OF_DT = TO_DATE('2023-03-05','YYYY-MM-DD')  aAND FLAG = '2' and CO_CD = ''  
+ERROR - 2023-03-06 13:15:50 --> Severity: Warning --> oci_execute(): ORA-00933: SQL command not properly ended /var/www/html/iam/system/database/drivers/oci8/oci8_driver.php 287
+ERROR - 2023-03-06 13:15:50 --> Query error: ORA-00933: SQL command not properly ended - Invalid query: SELECT SUM(OS) AS OS FROM EDW.OP_LOAN_01_SUM WHERE AS_OF_DT = TO_DATE('2023-03-05','YYYY-MM-DD')  aAND FLAG = '2' and CO_CD = ''  
+ERROR - 2023-03-06 13:17:37 --> Severity: Warning --> oci_execute(): ORA-00933: SQL command not properly ended /var/www/html/iam/system/database/drivers/oci8/oci8_driver.php 287
+ERROR - 2023-03-06 13:17:37 --> Query error: ORA-00933: SQL command not properly ended - Invalid query: SELECT SUM(OS) AS OS FROM EDW.OP_LOAN_01_SUM WHERE AS_OF_DT = TO_DATE('2023-03-05','YYYY-MM-DD')  aAND FLAG = '2' and CO_CD = ''  
+ERROR - 2023-03-06 13:18:26 --> Severity: Warning --> A non-numeric value encountered /var/www/html/iam/application/controllers/Utama.php 39
+ERROR - 2023-03-06 13:18:26 --> Severity: Warning --> A non-numeric value encountered /var/www/html/iam/application/controllers/Utama.php 43
+ERROR - 2023-03-06 13:18:26 --> Severity: Warning --> A non-numeric value encountered /var/www/html/iam/application/controllers/Utama.php 47
+ERROR - 2023-03-06 13:18:27 --> Severity: Notice --> Undefined variable: result /var/www/html/iam/application/controllers/Utama.php 193
+ERROR - 2023-03-06 13:18:27 --> Severity: Notice --> Undefined variable: result /var/www/html/iam/application/controllers/Utama.php 213
+ERROR - 2023-03-06 13:18:27 --> Severity: Notice --> Undefined variable: result /var/www/html/iam/application/controllers/Utama.php 231
+ERROR - 2023-03-06 13:18:27 --> Severity: Notice --> Trying to access array offset on value of type null /var/www/html/iam/application/controllers/Utama.php 81
+ERROR - 2023-03-06 13:18:27 --> Severity: Notice --> Trying to access array offset on value of type null /var/www/html/iam/application/controllers/Utama.php 82
+ERROR - 2023-03-06 13:18:27 --> Severity: Notice --> Trying to access array offset on value of type null /var/www/html/iam/application/controllers/Utama.php 114
+ERROR - 2023-03-06 13:18:27 --> Severity: Notice --> Trying to access array offset on value of type null /var/www/html/iam/application/controllers/Utama.php 115
+ERROR - 2023-03-06 13:18:27 --> Severity: Notice --> Trying to access array offset on value of type null /var/www/html/iam/application/controllers/Utama.php 147
+ERROR - 2023-03-06 13:18:27 --> Severity: Notice --> Trying to access array offset on value of type null /var/www/html/iam/application/controllers/Utama.php 148
+ERROR - 2023-03-06 13:19:32 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-06 13:19:32 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-06 13:19:32 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-06 13:19:32 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-06 13:19:32 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-06 13:19:32 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-06 13:19:32 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-06 13:19:32 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-06 13:19:32 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-06 13:19:32 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-06 13:19:32 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-06 13:19:32 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-06 13:19:32 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-06 13:19:32 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-06 13:19:32 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-06 13:19:32 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-06 13:19:32 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-06 13:19:32 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-06 13:19:32 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-06 13:19:32 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-06 13:19:32 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-06 13:19:32 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-06 13:19:32 --> Severity: Notice --> Undefined property: stdClass::$region_cd /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-06 13:19:32 --> Severity: Notice --> Undefined property: stdClass::$region_nm /var/www/html/iam/application/views/Pages/v_dpk.php 143
+ERROR - 2023-03-06 14:02:14 --> 404 Page Not Found: Error/index
+ERROR - 2023-03-06 14:06:57 --> 404 Page Not Found: Error/index
+ERROR - 2023-03-06 14:46:19 --> Severity: Warning --> filesize(): stat failed for /var/lib/php/session/PHPSESSID8kp6j38bra7ggafpttlkun4sd04abg72 /var/www/html/iam/system/libraries/Session/drivers/Session_files_driver.php 217
+ERROR - 2023-03-06 14:46:19 --> Severity: Warning --> filesize(): stat failed for /var/lib/php/session/PHPSESSID8kp6j38bra7ggafpttlkun4sd04abg72 /var/www/html/iam/system/libraries/Session/drivers/Session_files_driver.php 217
+ERROR - 2023-03-06 14:46:19 --> Severity: Warning --> filesize(): stat failed for /var/lib/php/session/PHPSESSID8kp6j38bra7ggafpttlkun4sd04abg72 /var/www/html/iam/system/libraries/Session/drivers/Session_files_driver.php 217
+ERROR - 2023-03-06 14:46:19 --> Severity: Warning --> filesize(): stat failed for /var/lib/php/session/PHPSESSID8kp6j38bra7ggafpttlkun4sd04abg72 /var/www/html/iam/system/libraries/Session/drivers/Session_files_driver.php 217
+ERROR - 2023-03-06 14:46:19 --> Severity: Warning --> filesize(): stat failed for /var/lib/php/session/PHPSESSID8kp6j38bra7ggafpttlkun4sd04abg72 /var/www/html/iam/system/libraries/Session/drivers/Session_files_driver.php 217
+ERROR - 2023-03-06 14:46:19 --> Severity: Warning --> filesize(): stat failed for /var/lib/php/session/PHPSESSID8kp6j38bra7ggafpttlkun4sd04abg72 /var/www/html/iam/system/libraries/Session/drivers/Session_files_driver.php 217
+ERROR - 2023-03-06 14:46:19 --> Severity: Warning --> filesize(): stat failed for /var/lib/php/session/PHPSESSID8kp6j38bra7ggafpttlkun4sd04abg72 /var/www/html/iam/system/libraries/Session/drivers/Session_files_driver.php 217
+ERROR - 2023-03-06 14:46:19 --> Severity: Warning --> filesize(): stat failed for /var/lib/php/session/PHPSESSID8kp6j38bra7ggafpttlkun4sd04abg72 /var/www/html/iam/system/libraries/Session/drivers/Session_files_driver.php 217
+ERROR - 2023-03-06 14:46:19 --> Severity: Warning --> filesize(): stat failed for /var/lib/php/session/PHPSESSID8kp6j38bra7ggafpttlkun4sd04abg72 /var/www/html/iam/system/libraries/Session/drivers/Session_files_driver.php 217
+ERROR - 2023-03-06 14:46:19 --> Severity: Warning --> filesize(): stat failed for /var/lib/php/session/PHPSESSID8kp6j38bra7ggafpttlkun4sd04abg72 /var/www/html/iam/system/libraries/Session/drivers/Session_files_driver.php 217
+ERROR - 2023-03-06 14:46:19 --> Severity: Warning --> filesize(): stat failed for /var/lib/php/session/PHPSESSID8kp6j38bra7ggafpttlkun4sd04abg72 /var/www/html/iam/system/libraries/Session/drivers/Session_files_driver.php 217
+ERROR - 2023-03-06 14:46:19 --> 404 Page Not Found: Error/index
+ERROR - 2023-03-06 14:46:19 --> Severity: Warning --> filesize(): stat failed for /var/lib/php/session/PHPSESSID8kp6j38bra7ggafpttlkun4sd04abg72 /var/www/html/iam/system/libraries/Session/drivers/Session_files_driver.php 217
+ERROR - 2023-03-06 18:20:10 --> Severity: error --> Exception: syntax error, unexpected '$this' (T_VARIABLE) /var/www/html/iam/application/controllers/DashboardLoan.php 138
+ERROR - 2023-03-06 18:20:16 --> Severity: error --> Exception: Call to a member function list_fields() on array /var/www/html/iam/application/controllers/DashboardLoan.php 141
+ERROR - 2023-03-06 18:21:29 --> Severity: Notice --> Undefined variable: type /var/www/html/iam/application/controllers/DashboardLoan.php 170
+ERROR - 2023-03-06 18:27:12 --> 404 Page Not Found: Top_npf/index
+ERROR - 2023-03-06 18:27:27 --> 404 Page Not Found: Top_npf/index
+ERROR - 2023-03-06 18:28:09 --> 404 Page Not Found: Iam/DashboardLoan
+ERROR - 2023-03-06 18:28:41 --> 404 Page Not Found: Iam/DashboardLoan
+ERROR - 2023-03-06 18:28:55 --> 404 Page Not Found: Top_npf/index
+ERROR - 2023-03-06 18:31:14 --> 404 Page Not Found: Error/index
+ERROR - 2023-03-06 18:47:41 --> Severity: Compile Error --> Cannot redeclare Model_chart::top_npf() /var/www/html/iam/application/models/Model_chart.php 105
+ERROR - 2023-03-06 18:52:13 --> 404 Page Not Found: DashboardLoan/top_pencairan
+ERROR - 2023-03-06 18:52:27 --> 404 Page Not Found: DashboardLoan/top_pencairan
+ERROR - 2023-03-06 18:52:59 --> 404 Page Not Found: DashboardLoan/top_pencairan
+ERROR - 2023-03-06 18:53:20 --> 404 Page Not Found: DashboardLoan/top_pencairan
+ERROR - 2023-03-06 18:55:12 --> 404 Page Not Found: DashboardLoan/top_pencairan
+ERROR - 2023-03-06 18:56:37 --> 404 Page Not Found: DashboardLoan/top_pencairan
+ERROR - 2023-03-06 18:56:43 --> 404 Page Not Found: DashboardLoan/top_pencairan
+ERROR - 2023-03-06 18:58:02 --> Severity: Warning --> oci_execute(): ORA-00942: table or view does not exist /var/www/html/iam/system/database/drivers/oci8/oci8_driver.php 287
+ERROR - 2023-03-06 18:58:02 --> Query error: ORA-00942: table or view does not exist - Invalid query: SELECT EDW.F_GET_REGION_NM(REGION_CD) REGION_NM, OS FROM 
+        (SELECT * FROM 
+            (SELECT REGION_CD , SUM(TOTAL) OS FROM EDW.OP_OPEN_LOAN_DIV lc WHERE AS_OF_DT = '5-MAR-2023'
+                GROUP BY REGION_CD) A ORDER BY OS DESC) A 
+        WHERE ROWNUM <= 5 
+ERROR - 2023-03-06 18:59:59 --> Severity: Warning --> oci_execute(): ORA-00936: missing expression /var/www/html/iam/system/database/drivers/oci8/oci8_driver.php 287
+ERROR - 2023-03-06 18:59:59 --> Query error: ORA-00936: missing expression - Invalid query: SELECT * FROM
+        (SELECT A.AS_OF_DT,EDW.F_GET_REGION_NM(A.CO_CD) REGION_NM, 'x'||NUMBER(OS) OSS FROM 
+            (SELECT AS_OF_DT , CO_CD , SUM(OS) OS 
+                FROM EDW.OP_LOAN_01_SUM ols WHERE AS_OF_DT = '5-MAR-2023' AND FLAG = '2'
+                GROUP BY AS_OF_DT , CO_CD) A ORDER BY OS DESC) B 
+        WHERE ROWNUM <= 5
+ERROR - 2023-03-06 19:11:42 --> 404 Page Not Found: Error/index

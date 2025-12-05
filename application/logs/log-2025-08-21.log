@@ -1,0 +1,316 @@
+ERROR - 2025-08-21 09:13:11 --> Severity: Warning --> oci_execute(): ORA-00942: table or view does not exist C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2025-08-21 09:13:11 --> Query error: ORA-00942: table or view does not exist - Invalid query: SELECT 
+           A.JENIS ,
+           A.SALDO AS H1,
+           B.SALDO AS H2, 
+           NVL(C.SALDO,0) AS LAST_MONTH
+           FROM EDW.OP_DPK_01_SUM A 
+           LEFT JOIN (SELECT 
+           JENIS ,
+           SALDO
+           FROM EDW.OP_DPK_01_SUM A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+             AND FLAG = 1
+           ) B ON A.JENIS  = B.JENIS
+           LEFT JOIN (SELECT 
+           JENIS , SALDO
+           FROM EDW.OP_DPK_01_SUM  A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1 
+           ) C ON A.JENIS = C.JENIS
+           WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1
+           ORDER BY A.JENIS ASC
+ERROR - 2025-08-21 09:13:11 --> Severity: Warning --> oci_execute(): ORA-00904: &quot;PROCESSING_DT&quot;: invalid identifier C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2025-08-21 09:13:11 --> Query error: ORA-00904: "PROCESSING_DT": invalid identifier - Invalid query: SELECT TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'YYYY-MM-DD') H_1 , TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD')-1,'YYYY-MM-DD') H_2 , TO_CHAR(ADD_MONTHS(TRUNC(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'), 'MM'),0)-1,'YYYY-MM-DD') ABL , TO_CHAR(add_months(trunc(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'mm'),-1),'YYYYMMDD') LM FROM EDW.LOG_IAM li WHERE JOB_NM = 'OP_LOAN_01' AND JOB_STATUS = 'DONE' 
+ERROR - 2025-08-21 09:14:18 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrdaily.php 374
+ERROR - 2025-08-21 09:14:18 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrdaily.php 375
+ERROR - 2025-08-21 09:17:42 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrdaily.php 374
+ERROR - 2025-08-21 09:17:42 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrdaily.php 375
+ERROR - 2025-08-21 09:24:48 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrmonthend.php 374
+ERROR - 2025-08-21 09:24:48 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrmonthend.php 375
+ERROR - 2025-08-21 09:27:05 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrtimebucket.php 487
+ERROR - 2025-08-21 09:27:05 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrtimebucket.php 488
+ERROR - 2025-08-21 09:28:14 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrmonthend.php 374
+ERROR - 2025-08-21 09:28:14 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrmonthend.php 375
+ERROR - 2025-08-21 10:36:41 --> 404 Page Not Found: Assets/libs
+ERROR - 2025-08-21 10:36:41 --> 404 Page Not Found: Assets/libs
+ERROR - 2025-08-21 10:36:41 --> 404 Page Not Found: Assets/libs
+ERROR - 2025-08-21 10:45:23 --> 404 Page Not Found: LCRSyariahDaily/index
+ERROR - 2025-08-21 10:45:33 --> Severity: Warning --> oci_execute(): ORA-00942: table or view does not exist C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2025-08-21 10:45:33 --> Query error: ORA-00942: table or view does not exist - Invalid query: SELECT 
+           A.JENIS ,
+           A.SALDO AS H1,
+           B.SALDO AS H2, 
+           NVL(C.SALDO,0) AS LAST_MONTH
+           FROM EDW.OP_DPK_01_SUM A 
+           LEFT JOIN (SELECT 
+           JENIS ,
+           SALDO
+           FROM EDW.OP_DPK_01_SUM A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+             AND FLAG = 1
+           ) B ON A.JENIS  = B.JENIS
+           LEFT JOIN (SELECT 
+           JENIS , SALDO
+           FROM EDW.OP_DPK_01_SUM  A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1 
+           ) C ON A.JENIS = C.JENIS
+           WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1
+           ORDER BY A.JENIS ASC
+ERROR - 2025-08-21 10:45:33 --> Severity: Warning --> oci_execute(): ORA-00904: &quot;PROCESSING_DT&quot;: invalid identifier C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2025-08-21 10:45:33 --> Query error: ORA-00904: "PROCESSING_DT": invalid identifier - Invalid query: SELECT TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'YYYY-MM-DD') H_1 , TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD')-1,'YYYY-MM-DD') H_2 , TO_CHAR(ADD_MONTHS(TRUNC(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'), 'MM'),0)-1,'YYYY-MM-DD') ABL , TO_CHAR(add_months(trunc(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'mm'),-1),'YYYYMMDD') LM FROM EDW.LOG_IAM li WHERE JOB_NM = 'OP_LOAN_01' AND JOB_STATUS = 'DONE' 
+ERROR - 2025-08-21 10:45:48 --> Severity: error --> Exception: Call to undefined method Model_infopajakdjp::get_ccy() C:\xampp\htdocs\siap-dev\application\controllers\LCRSyariahDaily.php 31
+ERROR - 2025-08-21 10:46:42 --> Severity: Notice --> Undefined property: LCRSyariahDaily::$Model_lcr C:\xampp\htdocs\siap-dev\application\controllers\LCRSyariahDaily.php 31
+ERROR - 2025-08-21 10:46:42 --> Severity: error --> Exception: Call to a member function get_ccy() on null C:\xampp\htdocs\siap-dev\application\controllers\LCRSyariahDaily.php 31
+ERROR - 2025-08-21 10:47:21 --> Severity: Notice --> Undefined variable: region C:\xampp\htdocs\siap-dev\application\views\Pages\v_lcrsyariahdaily.php 119
+ERROR - 2025-08-21 10:47:22 --> Severity: error --> Exception: Call to a member function result() on null C:\xampp\htdocs\siap-dev\application\views\Pages\v_lcrsyariahdaily.php 119
+ERROR - 2025-08-21 10:47:57 --> Severity: error --> Exception: Call to a member function result() on array C:\xampp\htdocs\siap-dev\application\views\Pages\v_lcrsyariahdaily.php 119
+ERROR - 2025-08-21 10:48:39 --> Severity: error --> Exception: Call to a member function result() on array C:\xampp\htdocs\siap-dev\application\views\Pages\v_lcrsyariahdaily.php 117
+ERROR - 2025-08-21 10:49:28 --> Severity: error --> Exception: Call to a member function result() on array C:\xampp\htdocs\siap-dev\application\views\Pages\v_lcrsyariahdaily.php 117
+ERROR - 2025-08-21 10:52:45 --> Severity: error --> Exception: Call to a member function result() on array C:\xampp\htdocs\siap-dev\application\views\Pages\v_lcrsyariahdaily.php 117
+ERROR - 2025-08-21 10:52:56 --> Severity: error --> Exception: Call to a member function result() on array C:\xampp\htdocs\siap-dev\application\views\Pages\v_lcrsyariahdaily.php 117
+ERROR - 2025-08-21 10:58:07 --> Severity: error --> Exception: Call to a member function result() on array C:\xampp\htdocs\siap-dev\application\views\Pages\v_lcrsyariahdaily.php 117
+ERROR - 2025-08-21 10:58:32 --> Severity: error --> Exception: Call to a member function result() on array C:\xampp\htdocs\siap-dev\application\views\Pages\v_lcrsyariahdaily.php 117
+ERROR - 2025-08-21 10:58:50 --> Severity: error --> Exception: Call to a member function result() on array C:\xampp\htdocs\siap-dev\application\views\Pages\v_lcrsyariahdaily.php 117
+ERROR - 2025-08-21 10:59:04 --> Severity: error --> Exception: Call to a member function result() on array C:\xampp\htdocs\siap-dev\application\views\Pages\v_lcrsyariahdaily.php 117
+ERROR - 2025-08-21 10:59:07 --> Severity: error --> Exception: Call to a member function result() on array C:\xampp\htdocs\siap-dev\application\views\Pages\v_lcrsyariahdaily.php 117
+ERROR - 2025-08-21 10:59:48 --> Severity: Notice --> Array to string conversion C:\xampp\htdocs\siap-dev\application\controllers\LCRSyariahDaily.php 44
+ERROR - 2025-08-21 11:20:53 --> Severity: Warning --> oci_execute(): ORA-00942: table or view does not exist C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2025-08-21 11:20:53 --> Query error: ORA-00942: table or view does not exist - Invalid query: SELECT 
+           A.JENIS ,
+           A.SALDO AS H1,
+           B.SALDO AS H2, 
+           NVL(C.SALDO,0) AS LAST_MONTH
+           FROM EDW.OP_DPK_01_SUM A 
+           LEFT JOIN (SELECT 
+           JENIS ,
+           SALDO
+           FROM EDW.OP_DPK_01_SUM A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+             AND FLAG = 1
+           ) B ON A.JENIS  = B.JENIS
+           LEFT JOIN (SELECT 
+           JENIS , SALDO
+           FROM EDW.OP_DPK_01_SUM  A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1 
+           ) C ON A.JENIS = C.JENIS
+           WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1
+           ORDER BY A.JENIS ASC
+ERROR - 2025-08-21 11:20:53 --> Severity: Warning --> oci_execute(): ORA-00904: &quot;PROCESSING_DT&quot;: invalid identifier C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2025-08-21 11:20:53 --> Query error: ORA-00904: "PROCESSING_DT": invalid identifier - Invalid query: SELECT TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'YYYY-MM-DD') H_1 , TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD')-1,'YYYY-MM-DD') H_2 , TO_CHAR(ADD_MONTHS(TRUNC(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'), 'MM'),0)-1,'YYYY-MM-DD') ABL , TO_CHAR(add_months(trunc(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'mm'),-1),'YYYYMMDD') LM FROM EDW.LOG_IAM li WHERE JOB_NM = 'OP_LOAN_01' AND JOB_STATUS = 'DONE' 
+ERROR - 2025-08-21 11:28:55 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrdaily.php 374
+ERROR - 2025-08-21 11:28:55 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrdaily.php 375
+ERROR - 2025-08-21 11:37:39 --> Severity: error --> Exception: Call to a member function result() on array C:\xampp\htdocs\siap-dev\application\views\Pages\v_lcrsyariahdaily.php 117
+ERROR - 2025-08-21 11:38:00 --> Severity: error --> Exception: Call to a member function result() on array C:\xampp\htdocs\siap-dev\application\views\Pages\v_lcrsyariahdaily.php 117
+ERROR - 2025-08-21 13:50:03 --> 404 Page Not Found: LCRSyariahDaily/index
+ERROR - 2025-08-21 13:50:09 --> Severity: Warning --> oci_execute(): ORA-00942: table or view does not exist C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2025-08-21 13:50:09 --> Query error: ORA-00942: table or view does not exist - Invalid query: SELECT 
+           A.JENIS ,
+           A.SALDO AS H1,
+           B.SALDO AS H2, 
+           NVL(C.SALDO,0) AS LAST_MONTH
+           FROM EDW.OP_DPK_01_SUM A 
+           LEFT JOIN (SELECT 
+           JENIS ,
+           SALDO
+           FROM EDW.OP_DPK_01_SUM A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+             AND FLAG = 1
+           ) B ON A.JENIS  = B.JENIS
+           LEFT JOIN (SELECT 
+           JENIS , SALDO
+           FROM EDW.OP_DPK_01_SUM  A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1 
+           ) C ON A.JENIS = C.JENIS
+           WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1
+           ORDER BY A.JENIS ASC
+ERROR - 2025-08-21 13:50:09 --> Severity: Warning --> oci_execute(): ORA-00904: &quot;PROCESSING_DT&quot;: invalid identifier C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2025-08-21 13:50:09 --> Query error: ORA-00904: "PROCESSING_DT": invalid identifier - Invalid query: SELECT TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'YYYY-MM-DD') H_1 , TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD')-1,'YYYY-MM-DD') H_2 , TO_CHAR(ADD_MONTHS(TRUNC(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'), 'MM'),0)-1,'YYYY-MM-DD') ABL , TO_CHAR(add_months(trunc(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'mm'),-1),'YYYYMMDD') LM FROM EDW.LOG_IAM li WHERE JOB_NM = 'OP_LOAN_01' AND JOB_STATUS = 'DONE' 
+ERROR - 2025-08-21 14:00:51 --> Severity: Warning --> oci_execute(): ORA-01843: not a valid month C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2025-08-21 14:00:51 --> Query error: ORA-01843: not a valid month - Invalid query: SELECT 
+                    *
+                    FROM edw.lcr_syariah a
+                    WHERE a.AS_OF_DATE BETWEEN TO_DATE('2025-08-20', 'YYYY-MM-DD') AND TO_DATE('2025-08-20', 'YYYYMMDD') AND a.jenis_valuta = 'IDR'
+                
+ERROR - 2025-08-21 14:30:03 --> Severity: Notice --> Undefined variable: list_menu C:\xampp\htdocs\siap-dev\application\views\componen\v_menu.php 45
+ERROR - 2025-08-21 14:30:03 --> Severity: error --> Exception: Call to a member function result() on null C:\xampp\htdocs\siap-dev\application\views\componen\v_menu.php 45
+ERROR - 2025-08-21 14:30:14 --> Severity: Warning --> oci_execute(): ORA-00942: table or view does not exist C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2025-08-21 14:30:14 --> Query error: ORA-00942: table or view does not exist - Invalid query: SELECT 
+           A.JENIS ,
+           A.SALDO AS H1,
+           B.SALDO AS H2, 
+           NVL(C.SALDO,0) AS LAST_MONTH
+           FROM EDW.OP_DPK_01_SUM A 
+           LEFT JOIN (SELECT 
+           JENIS ,
+           SALDO
+           FROM EDW.OP_DPK_01_SUM A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+             AND FLAG = 1
+           ) B ON A.JENIS  = B.JENIS
+           LEFT JOIN (SELECT 
+           JENIS , SALDO
+           FROM EDW.OP_DPK_01_SUM  A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1 
+           ) C ON A.JENIS = C.JENIS
+           WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1
+           ORDER BY A.JENIS ASC
+ERROR - 2025-08-21 14:30:14 --> Severity: Warning --> oci_execute(): ORA-00904: &quot;PROCESSING_DT&quot;: invalid identifier C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2025-08-21 14:30:14 --> Query error: ORA-00904: "PROCESSING_DT": invalid identifier - Invalid query: SELECT TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'YYYY-MM-DD') H_1 , TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD')-1,'YYYY-MM-DD') H_2 , TO_CHAR(ADD_MONTHS(TRUNC(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'), 'MM'),0)-1,'YYYY-MM-DD') ABL , TO_CHAR(add_months(trunc(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'mm'),-1),'YYYYMMDD') LM FROM EDW.LOG_IAM li WHERE JOB_NM = 'OP_LOAN_01' AND JOB_STATUS = 'DONE' 
+ERROR - 2025-08-21 14:30:18 --> Severity: Notice --> Undefined variable: datalcr C:\xampp\htdocs\siap-dev\application\views\Pages\v_lcrsyariahdaily.php 182
+ERROR - 2025-08-21 14:30:18 --> Severity: Warning --> Invalid argument supplied for foreach() C:\xampp\htdocs\siap-dev\application\views\Pages\v_lcrsyariahdaily.php 182
+ERROR - 2025-08-21 14:31:43 --> Severity: Notice --> Undefined variable: list_menu C:\xampp\htdocs\siap-dev\application\views\componen\v_menu.php 45
+ERROR - 2025-08-21 14:31:43 --> Severity: error --> Exception: Call to a member function result() on null C:\xampp\htdocs\siap-dev\application\views\componen\v_menu.php 45
+ERROR - 2025-08-21 14:32:02 --> Severity: Notice --> Undefined variable: ccy C:\xampp\htdocs\siap-dev\application\views\Pages\v_lcrsyariahdaily.php 117
+ERROR - 2025-08-21 14:32:02 --> Severity: Warning --> Invalid argument supplied for foreach() C:\xampp\htdocs\siap-dev\application\views\Pages\v_lcrsyariahdaily.php 117
+ERROR - 2025-08-21 14:32:02 --> Severity: Notice --> Undefined property: stdClass::$AS_OF_DT C:\xampp\htdocs\siap-dev\application\views\Pages\v_lcrsyariahdaily.php 186
+ERROR - 2025-08-21 14:32:02 --> Severity: Notice --> Undefined property: stdClass::$AS_OF_DT C:\xampp\htdocs\siap-dev\application\views\Pages\v_lcrsyariahdaily.php 196
+ERROR - 2025-08-21 14:32:02 --> Severity: Notice --> Undefined property: stdClass::$NAMA_FILE C:\xampp\htdocs\siap-dev\application\views\Pages\v_lcrsyariahdaily.php 196
+ERROR - 2025-08-21 14:32:02 --> Severity: Notice --> Undefined variable: isDone C:\xampp\htdocs\siap-dev\application\views\Pages\v_lcrsyariahdaily.php 199
+ERROR - 2025-08-21 14:32:02 --> Severity: Notice --> Undefined property: stdClass::$AS_OF_DT C:\xampp\htdocs\siap-dev\application\views\Pages\v_lcrsyariahdaily.php 186
+ERROR - 2025-08-21 14:32:02 --> Severity: Notice --> Undefined property: stdClass::$AS_OF_DT C:\xampp\htdocs\siap-dev\application\views\Pages\v_lcrsyariahdaily.php 196
+ERROR - 2025-08-21 14:32:02 --> Severity: Notice --> Undefined property: stdClass::$NAMA_FILE C:\xampp\htdocs\siap-dev\application\views\Pages\v_lcrsyariahdaily.php 196
+ERROR - 2025-08-21 14:32:02 --> Severity: Notice --> Undefined variable: isDone C:\xampp\htdocs\siap-dev\application\views\Pages\v_lcrsyariahdaily.php 199
+ERROR - 2025-08-21 14:32:02 --> Severity: Notice --> Undefined property: stdClass::$AS_OF_DT C:\xampp\htdocs\siap-dev\application\views\Pages\v_lcrsyariahdaily.php 186
+ERROR - 2025-08-21 14:32:02 --> Severity: Notice --> Undefined property: stdClass::$AS_OF_DT C:\xampp\htdocs\siap-dev\application\views\Pages\v_lcrsyariahdaily.php 196
+ERROR - 2025-08-21 14:32:02 --> Severity: Notice --> Undefined property: stdClass::$NAMA_FILE C:\xampp\htdocs\siap-dev\application\views\Pages\v_lcrsyariahdaily.php 196
+ERROR - 2025-08-21 14:32:02 --> Severity: Notice --> Undefined variable: isDone C:\xampp\htdocs\siap-dev\application\views\Pages\v_lcrsyariahdaily.php 199
+ERROR - 2025-08-21 14:32:02 --> Severity: Notice --> Undefined property: stdClass::$AS_OF_DT C:\xampp\htdocs\siap-dev\application\views\Pages\v_lcrsyariahdaily.php 186
+ERROR - 2025-08-21 14:32:02 --> Severity: Notice --> Undefined property: stdClass::$AS_OF_DT C:\xampp\htdocs\siap-dev\application\views\Pages\v_lcrsyariahdaily.php 196
+ERROR - 2025-08-21 14:32:02 --> Severity: Notice --> Undefined property: stdClass::$NAMA_FILE C:\xampp\htdocs\siap-dev\application\views\Pages\v_lcrsyariahdaily.php 196
+ERROR - 2025-08-21 14:32:02 --> Severity: Notice --> Undefined variable: isDone C:\xampp\htdocs\siap-dev\application\views\Pages\v_lcrsyariahdaily.php 199
+ERROR - 2025-08-21 14:32:02 --> Severity: Notice --> Undefined property: stdClass::$AS_OF_DT C:\xampp\htdocs\siap-dev\application\views\Pages\v_lcrsyariahdaily.php 186
+ERROR - 2025-08-21 14:32:02 --> Severity: Notice --> Undefined property: stdClass::$AS_OF_DT C:\xampp\htdocs\siap-dev\application\views\Pages\v_lcrsyariahdaily.php 196
+ERROR - 2025-08-21 14:32:02 --> Severity: Notice --> Undefined property: stdClass::$NAMA_FILE C:\xampp\htdocs\siap-dev\application\views\Pages\v_lcrsyariahdaily.php 196
+ERROR - 2025-08-21 14:32:02 --> Severity: Notice --> Undefined variable: isDone C:\xampp\htdocs\siap-dev\application\views\Pages\v_lcrsyariahdaily.php 199
+ERROR - 2025-08-21 14:32:02 --> Severity: Notice --> Undefined property: stdClass::$AS_OF_DT C:\xampp\htdocs\siap-dev\application\views\Pages\v_lcrsyariahdaily.php 186
+ERROR - 2025-08-21 14:32:02 --> Severity: Notice --> Undefined property: stdClass::$AS_OF_DT C:\xampp\htdocs\siap-dev\application\views\Pages\v_lcrsyariahdaily.php 196
+ERROR - 2025-08-21 14:32:02 --> Severity: Notice --> Undefined property: stdClass::$NAMA_FILE C:\xampp\htdocs\siap-dev\application\views\Pages\v_lcrsyariahdaily.php 196
+ERROR - 2025-08-21 14:32:02 --> Severity: Notice --> Undefined variable: isDone C:\xampp\htdocs\siap-dev\application\views\Pages\v_lcrsyariahdaily.php 199
+ERROR - 2025-08-21 14:32:02 --> Severity: Notice --> Undefined property: stdClass::$AS_OF_DT C:\xampp\htdocs\siap-dev\application\views\Pages\v_lcrsyariahdaily.php 186
+ERROR - 2025-08-21 14:32:02 --> Severity: Notice --> Undefined property: stdClass::$AS_OF_DT C:\xampp\htdocs\siap-dev\application\views\Pages\v_lcrsyariahdaily.php 196
+ERROR - 2025-08-21 14:32:02 --> Severity: Notice --> Undefined property: stdClass::$NAMA_FILE C:\xampp\htdocs\siap-dev\application\views\Pages\v_lcrsyariahdaily.php 196
+ERROR - 2025-08-21 14:32:02 --> Severity: Notice --> Undefined variable: isDone C:\xampp\htdocs\siap-dev\application\views\Pages\v_lcrsyariahdaily.php 199
+ERROR - 2025-08-21 14:33:27 --> Severity: Notice --> Undefined variable: ccy C:\xampp\htdocs\siap-dev\application\views\Pages\v_lcrsyariahdaily.php 117
+ERROR - 2025-08-21 14:33:27 --> Severity: Warning --> Invalid argument supplied for foreach() C:\xampp\htdocs\siap-dev\application\views\Pages\v_lcrsyariahdaily.php 117
+ERROR - 2025-08-21 14:33:27 --> Severity: Notice --> Undefined property: stdClass::$NAMA_FILE C:\xampp\htdocs\siap-dev\application\views\Pages\v_lcrsyariahdaily.php 196
+ERROR - 2025-08-21 14:33:27 --> Severity: Notice --> Undefined variable: isDone C:\xampp\htdocs\siap-dev\application\views\Pages\v_lcrsyariahdaily.php 199
+ERROR - 2025-08-21 14:33:27 --> Severity: Notice --> Undefined property: stdClass::$NAMA_FILE C:\xampp\htdocs\siap-dev\application\views\Pages\v_lcrsyariahdaily.php 196
+ERROR - 2025-08-21 14:33:27 --> Severity: Notice --> Undefined variable: isDone C:\xampp\htdocs\siap-dev\application\views\Pages\v_lcrsyariahdaily.php 199
+ERROR - 2025-08-21 14:33:27 --> Severity: Notice --> Undefined property: stdClass::$NAMA_FILE C:\xampp\htdocs\siap-dev\application\views\Pages\v_lcrsyariahdaily.php 196
+ERROR - 2025-08-21 14:33:27 --> Severity: Notice --> Undefined variable: isDone C:\xampp\htdocs\siap-dev\application\views\Pages\v_lcrsyariahdaily.php 199
+ERROR - 2025-08-21 14:33:27 --> Severity: Notice --> Undefined property: stdClass::$NAMA_FILE C:\xampp\htdocs\siap-dev\application\views\Pages\v_lcrsyariahdaily.php 196
+ERROR - 2025-08-21 14:33:27 --> Severity: Notice --> Undefined variable: isDone C:\xampp\htdocs\siap-dev\application\views\Pages\v_lcrsyariahdaily.php 199
+ERROR - 2025-08-21 14:33:27 --> Severity: Notice --> Undefined property: stdClass::$NAMA_FILE C:\xampp\htdocs\siap-dev\application\views\Pages\v_lcrsyariahdaily.php 196
+ERROR - 2025-08-21 14:33:27 --> Severity: Notice --> Undefined variable: isDone C:\xampp\htdocs\siap-dev\application\views\Pages\v_lcrsyariahdaily.php 199
+ERROR - 2025-08-21 14:33:27 --> Severity: Notice --> Undefined property: stdClass::$NAMA_FILE C:\xampp\htdocs\siap-dev\application\views\Pages\v_lcrsyariahdaily.php 196
+ERROR - 2025-08-21 14:33:27 --> Severity: Notice --> Undefined variable: isDone C:\xampp\htdocs\siap-dev\application\views\Pages\v_lcrsyariahdaily.php 199
+ERROR - 2025-08-21 14:33:27 --> Severity: Notice --> Undefined property: stdClass::$NAMA_FILE C:\xampp\htdocs\siap-dev\application\views\Pages\v_lcrsyariahdaily.php 196
+ERROR - 2025-08-21 14:33:27 --> Severity: Notice --> Undefined variable: isDone C:\xampp\htdocs\siap-dev\application\views\Pages\v_lcrsyariahdaily.php 199
+ERROR - 2025-08-21 14:33:48 --> 404 Page Not Found: LCRSyariahDaily/index
+ERROR - 2025-08-21 14:33:54 --> Severity: Warning --> oci_execute(): ORA-00904: &quot;PROCESSING_DT&quot;: invalid identifier C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2025-08-21 14:33:54 --> Query error: ORA-00904: "PROCESSING_DT": invalid identifier - Invalid query: SELECT TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'YYYY-MM-DD') H_1 , TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD')-1,'YYYY-MM-DD') H_2 , TO_CHAR(ADD_MONTHS(TRUNC(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'), 'MM'),0)-1,'YYYY-MM-DD') ABL , TO_CHAR(add_months(trunc(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'mm'),-1),'YYYYMMDD') LM FROM EDW.LOG_IAM li WHERE JOB_NM = 'OP_LOAN_01' AND JOB_STATUS = 'DONE' 
+ERROR - 2025-08-21 14:33:54 --> Severity: Warning --> oci_execute(): ORA-00942: table or view does not exist C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2025-08-21 14:33:54 --> Query error: ORA-00942: table or view does not exist - Invalid query: SELECT 
+           A.JENIS ,
+           A.SALDO AS H1,
+           B.SALDO AS H2, 
+           NVL(C.SALDO,0) AS LAST_MONTH
+           FROM EDW.OP_DPK_01_SUM A 
+           LEFT JOIN (SELECT 
+           JENIS ,
+           SALDO
+           FROM EDW.OP_DPK_01_SUM A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+             AND FLAG = 1
+           ) B ON A.JENIS  = B.JENIS
+           LEFT JOIN (SELECT 
+           JENIS , SALDO
+           FROM EDW.OP_DPK_01_SUM  A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1 
+           ) C ON A.JENIS = C.JENIS
+           WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1
+           ORDER BY A.JENIS ASC
+ERROR - 2025-08-21 14:34:20 --> Severity: Notice --> Undefined variable: ccy C:\xampp\htdocs\siap-dev\application\views\Pages\v_lcrsyariahdaily.php 117
+ERROR - 2025-08-21 14:34:20 --> Severity: Warning --> Invalid argument supplied for foreach() C:\xampp\htdocs\siap-dev\application\views\Pages\v_lcrsyariahdaily.php 117
+ERROR - 2025-08-21 14:34:20 --> Severity: Notice --> Undefined variable: isDone C:\xampp\htdocs\siap-dev\application\views\Pages\v_lcrsyariahdaily.php 199
+ERROR - 2025-08-21 14:34:47 --> Severity: Notice --> Undefined variable: ccy C:\xampp\htdocs\siap-dev\application\views\Pages\v_lcrsyariahdaily.php 117
+ERROR - 2025-08-21 14:34:47 --> Severity: Warning --> Invalid argument supplied for foreach() C:\xampp\htdocs\siap-dev\application\views\Pages\v_lcrsyariahdaily.php 117
+ERROR - 2025-08-21 14:41:05 --> Severity: Notice --> Undefined variable: ccy C:\xampp\htdocs\siap-dev\application\views\Pages\v_lcrsyariahdaily.php 117
+ERROR - 2025-08-21 14:41:05 --> Severity: Warning --> Invalid argument supplied for foreach() C:\xampp\htdocs\siap-dev\application\views\Pages\v_lcrsyariahdaily.php 117
+ERROR - 2025-08-21 14:48:49 --> Severity: Notice --> Undefined variable: ccy C:\xampp\htdocs\siap-dev\application\views\Pages\v_lcrsyariahdaily.php 117
+ERROR - 2025-08-21 14:48:49 --> Severity: Warning --> Invalid argument supplied for foreach() C:\xampp\htdocs\siap-dev\application\views\Pages\v_lcrsyariahdaily.php 117
+ERROR - 2025-08-21 14:49:25 --> Severity: Notice --> Undefined variable: ccy C:\xampp\htdocs\siap-dev\application\views\Pages\v_lcrsyariahdaily.php 117
+ERROR - 2025-08-21 14:49:25 --> Severity: Warning --> Invalid argument supplied for foreach() C:\xampp\htdocs\siap-dev\application\views\Pages\v_lcrsyariahdaily.php 117
+ERROR - 2025-08-21 14:49:39 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrdaily.php 374
+ERROR - 2025-08-21 14:49:39 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrdaily.php 375
+ERROR - 2025-08-21 14:50:47 --> Severity: Notice --> Undefined variable: ccy C:\xampp\htdocs\siap-dev\application\views\Pages\v_lcrsyariahdaily.php 117
+ERROR - 2025-08-21 14:50:47 --> Severity: Warning --> Invalid argument supplied for foreach() C:\xampp\htdocs\siap-dev\application\views\Pages\v_lcrsyariahdaily.php 117
+ERROR - 2025-08-21 14:54:57 --> Severity: Notice --> Undefined variable: ccy C:\xampp\htdocs\siap-dev\application\views\Pages\v_lcrsyariahdaily.php 117
+ERROR - 2025-08-21 14:54:57 --> Severity: Warning --> Invalid argument supplied for foreach() C:\xampp\htdocs\siap-dev\application\views\Pages\v_lcrsyariahdaily.php 117
+ERROR - 2025-08-21 14:54:57 --> Severity: Notice --> A non well formed numeric value encountered C:\xampp\htdocs\siap-dev\application\views\Pages\v_lcrsyariahdaily.php 186
+ERROR - 2025-08-21 14:55:14 --> Severity: Notice --> Undefined variable: ccy C:\xampp\htdocs\siap-dev\application\views\Pages\v_lcrsyariahdaily.php 117
+ERROR - 2025-08-21 14:55:14 --> Severity: Warning --> Invalid argument supplied for foreach() C:\xampp\htdocs\siap-dev\application\views\Pages\v_lcrsyariahdaily.php 117
+ERROR - 2025-08-21 14:56:07 --> Severity: Notice --> Undefined variable: ccy C:\xampp\htdocs\siap-dev\application\views\Pages\v_lcrsyariahdaily.php 117
+ERROR - 2025-08-21 14:56:07 --> Severity: Warning --> Invalid argument supplied for foreach() C:\xampp\htdocs\siap-dev\application\views\Pages\v_lcrsyariahdaily.php 117
+ERROR - 2025-08-21 14:57:13 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrdaily.php 374
+ERROR - 2025-08-21 14:57:13 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrdaily.php 375
+ERROR - 2025-08-21 15:03:26 --> Severity: Notice --> Undefined variable: ccy C:\xampp\htdocs\siap-dev\application\views\Pages\v_lcrsyariahdaily.php 117
+ERROR - 2025-08-21 15:03:26 --> Severity: Warning --> Invalid argument supplied for foreach() C:\xampp\htdocs\siap-dev\application\views\Pages\v_lcrsyariahdaily.php 117
+ERROR - 2025-08-21 15:21:16 --> Severity: Notice --> Undefined variable: ccy C:\xampp\htdocs\siap-dev\application\views\Pages\v_lcrsyariahdaily.php 117
+ERROR - 2025-08-21 15:21:16 --> Severity: Warning --> Invalid argument supplied for foreach() C:\xampp\htdocs\siap-dev\application\views\Pages\v_lcrsyariahdaily.php 117
+ERROR - 2025-08-21 15:21:25 --> Severity: error --> Exception: Too few arguments to function LCRSyariahDaily::views(), 3 passed in C:\xampp\htdocs\siap-dev\system\core\CodeIgniter.php on line 533 and exactly 4 expected C:\xampp\htdocs\siap-dev\application\controllers\LCRSyariahDaily.php 51
+ERROR - 2025-08-21 15:21:46 --> Severity: Notice --> Undefined variable: valuta C:\xampp\htdocs\siap-dev\application\controllers\LCRSyariahDaily.php 60
+ERROR - 2025-08-21 15:21:46 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrdaily.php 374
+ERROR - 2025-08-21 15:21:46 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrdaily.php 375
+ERROR - 2025-08-21 15:22:47 --> Severity: error --> Exception: Too few arguments to function LCRSyariahDaily::views(), 3 passed in C:\xampp\htdocs\siap-dev\system\core\CodeIgniter.php on line 533 and exactly 4 expected C:\xampp\htdocs\siap-dev\application\controllers\LCRSyariahDaily.php 52
+ERROR - 2025-08-21 15:23:10 --> Severity: Warning --> oci_execute(): ORA-00904: &quot;PROCESSING_DT&quot;: invalid identifier C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2025-08-21 15:23:10 --> Query error: ORA-00904: "PROCESSING_DT": invalid identifier - Invalid query: SELECT TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'YYYY-MM-DD') H_1 , TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD')-1,'YYYY-MM-DD') H_2 , TO_CHAR(ADD_MONTHS(TRUNC(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'), 'MM'),0)-1,'YYYY-MM-DD') ABL , TO_CHAR(add_months(trunc(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'mm'),-1),'YYYYMMDD') LM FROM EDW.LOG_IAM li WHERE JOB_NM = 'OP_LOAN_01' AND JOB_STATUS = 'DONE' 
+ERROR - 2025-08-21 15:23:10 --> Severity: Warning --> oci_execute(): ORA-00942: table or view does not exist C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2025-08-21 15:23:10 --> Query error: ORA-00942: table or view does not exist - Invalid query: SELECT 
+           A.JENIS ,
+           A.SALDO AS H1,
+           B.SALDO AS H2, 
+           NVL(C.SALDO,0) AS LAST_MONTH
+           FROM EDW.OP_DPK_01_SUM A 
+           LEFT JOIN (SELECT 
+           JENIS ,
+           SALDO
+           FROM EDW.OP_DPK_01_SUM A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+             AND FLAG = 1
+           ) B ON A.JENIS  = B.JENIS
+           LEFT JOIN (SELECT 
+           JENIS , SALDO
+           FROM EDW.OP_DPK_01_SUM  A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1 
+           ) C ON A.JENIS = C.JENIS
+           WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1
+           ORDER BY A.JENIS ASC
+ERROR - 2025-08-21 15:23:33 --> Severity: Notice --> Undefined variable: ccy C:\xampp\htdocs\siap-dev\application\views\Pages\v_lcrsyariahdaily.php 117
+ERROR - 2025-08-21 15:23:33 --> Severity: Warning --> Invalid argument supplied for foreach() C:\xampp\htdocs\siap-dev\application\views\Pages\v_lcrsyariahdaily.php 117
+ERROR - 2025-08-21 15:23:36 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrdaily.php 374
+ERROR - 2025-08-21 15:23:36 --> Severity: Notice --> Undefined index: token C:\xampp\htdocs\siap-dev\application\views\Pages\v_detaillcrdaily.php 375
+ERROR - 2025-08-21 17:03:36 --> Severity: Warning --> oci_execute(): ORA-00942: table or view does not exist C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2025-08-21 17:03:36 --> Query error: ORA-00942: table or view does not exist - Invalid query: SELECT 
+           A.JENIS ,
+           A.SALDO AS H1,
+           B.SALDO AS H2, 
+           NVL(C.SALDO,0) AS LAST_MONTH
+           FROM EDW.OP_DPK_01_SUM A 
+           LEFT JOIN (SELECT 
+           JENIS ,
+           SALDO
+           FROM EDW.OP_DPK_01_SUM A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+             AND FLAG = 1
+           ) B ON A.JENIS  = B.JENIS
+           LEFT JOIN (SELECT 
+           JENIS , SALDO
+           FROM EDW.OP_DPK_01_SUM  A WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1 
+           ) C ON A.JENIS = C.JENIS
+           WHERE TO_CHAR(A.AS_OF_DT,'YYYY-MM-DD') = ''
+            AND FLAG = 1
+           ORDER BY A.JENIS ASC
+ERROR - 2025-08-21 17:03:36 --> Severity: Warning --> oci_execute(): ORA-00904: &quot;PROCESSING_DT&quot;: invalid identifier C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 287
+ERROR - 2025-08-21 17:03:36 --> Query error: ORA-00904: "PROCESSING_DT": invalid identifier - Invalid query: SELECT TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'YYYY-MM-DD') H_1 , TO_CHAR(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD')-1,'YYYY-MM-DD') H_2 , TO_CHAR(ADD_MONTHS(TRUNC(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'), 'MM'),0)-1,'YYYY-MM-DD') ABL , TO_CHAR(add_months(trunc(TO_DATE(MAX(PROCESSING_DT),'YYYYMMDD'),'mm'),-1),'YYYYMMDD') LM FROM EDW.LOG_IAM li WHERE JOB_NM = 'OP_LOAN_01' AND JOB_STATUS = 'DONE' 
+ERROR - 2025-08-21 17:03:59 --> The upload destination folder does not appear to be writable.

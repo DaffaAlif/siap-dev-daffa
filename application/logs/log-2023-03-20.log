@@ -1,0 +1,119 @@
+ERROR - 2023-03-20 07:57:58 --> 404 Page Not Found: Error/index
+ERROR - 2023-03-20 09:25:21 --> Severity: Warning --> oci_execute(): ORA-00942: table or view does not exist /var/www/html/iam/system/database/drivers/oci8/oci8_driver.php 287
+ERROR - 2023-03-20 09:25:21 --> Query error: ORA-00942: table or view does not exist - Invalid query: SELECT A.TGL,A.STATUS,COALESCE(A.PLAFON,0) + COALESCE(B.PLAFON,0) PLAFON FROM 
+(SELECT 'YTD' TGL, STATUS , SUM(JUMLAHPENGAJUAN) PLAFON FROM EDW.WISE_TBL_PEMBIAYAAN WHERE 
+TGLAPLIKASI >= '2023-01-01' AND TGLAPLIKASI <= '2023-03-19' 
+GROUP BY STATUS ORDER BY STATUS DESC) A LEFT JOIN 
+(SELECT 'YTD' TGL, STATUS , SUM(PLAFON) PLAFON FROM EDW.NOS_CILEM WHERE 
+TGL_PENGAJUAN >= TO_DATE('2023-01-01','YYYY-MM-DD') AND TGL_PENGAJUAN <= TO_DATE('2023-03-19','YYYY-MM-DD')
+GROUP BY STATUS ORDER BY STATUS DESC) B 
+ON A.STATUS = B.STATUS
+
+ERROR - 2023-03-20 09:33:05 --> 404 Page Not Found: Error/index
+ERROR - 2023-03-20 10:26:14 --> 404 Page Not Found: Error/index
+ERROR - 2023-03-20 11:56:20 --> 404 Page Not Found: Error/index
+ERROR - 2023-03-20 17:30:51 --> 404 Page Not Found: Bsi/soni.saputra
+ERROR - 2023-03-20 17:30:52 --> 404 Page Not Found: Rk/assets
+ERROR - 2023-03-20 17:30:52 --> 404 Page Not Found: Rk/assets
+ERROR - 2023-03-20 17:30:52 --> 404 Page Not Found: Rk/assets
+ERROR - 2023-03-20 17:30:52 --> 404 Page Not Found: Rk/assets
+ERROR - 2023-03-20 17:30:52 --> 404 Page Not Found: Rk/assets
+ERROR - 2023-03-20 17:30:52 --> 404 Page Not Found: Rk/assets
+ERROR - 2023-03-20 17:30:52 --> 404 Page Not Found: Rk/assets
+ERROR - 2023-03-20 17:30:52 --> 404 Page Not Found: Rk/assets
+ERROR - 2023-03-20 17:30:52 --> 404 Page Not Found: Rk/assets
+ERROR - 2023-03-20 17:30:52 --> 404 Page Not Found: Rk/assets
+ERROR - 2023-03-20 17:30:53 --> 404 Page Not Found: Rk/assets
+ERROR - 2023-03-20 17:30:53 --> 404 Page Not Found: Rk/assets
+ERROR - 2023-03-20 17:30:53 --> 404 Page Not Found: Rk/assets
+ERROR - 2023-03-20 17:30:53 --> 404 Page Not Found: Rk/assets
+ERROR - 2023-03-20 17:31:01 --> 404 Page Not Found: Bsi/soni.saputra
+ERROR - 2023-03-20 17:31:02 --> 404 Page Not Found: Rk/assets
+ERROR - 2023-03-20 17:31:02 --> 404 Page Not Found: Rk/assets
+ERROR - 2023-03-20 17:31:02 --> 404 Page Not Found: Rk/assets
+ERROR - 2023-03-20 17:31:02 --> 404 Page Not Found: Rk/assets
+ERROR - 2023-03-20 17:31:02 --> 404 Page Not Found: Rk/assets
+ERROR - 2023-03-20 17:31:02 --> 404 Page Not Found: Rk/assets
+ERROR - 2023-03-20 17:31:02 --> 404 Page Not Found: Rk/assets
+ERROR - 2023-03-20 17:31:02 --> 404 Page Not Found: Rk/assets
+ERROR - 2023-03-20 17:31:02 --> 404 Page Not Found: Rk/assets
+ERROR - 2023-03-20 17:31:02 --> 404 Page Not Found: Rk/assets
+ERROR - 2023-03-20 17:31:02 --> 404 Page Not Found: Rk/assets
+ERROR - 2023-03-20 17:31:02 --> 404 Page Not Found: Rk/assets
+ERROR - 2023-03-20 17:31:03 --> 404 Page Not Found: Rk/assets
+ERROR - 2023-03-20 17:31:03 --> 404 Page Not Found: Rk/assets
+ERROR - 2023-03-20 17:31:03 --> 404 Page Not Found: Rk/assets
+ERROR - 2023-03-20 17:31:15 --> 404 Page Not Found: Bsi/soni.saputra
+ERROR - 2023-03-20 17:31:16 --> 404 Page Not Found: Bsi/assets
+ERROR - 2023-03-20 17:31:16 --> 404 Page Not Found: Bsi/assets
+ERROR - 2023-03-20 17:31:16 --> 404 Page Not Found: Bsi/assets
+ERROR - 2023-03-20 17:31:16 --> 404 Page Not Found: Bsi/assets
+ERROR - 2023-03-20 17:31:16 --> 404 Page Not Found: Bsi/assets
+ERROR - 2023-03-20 17:31:16 --> 404 Page Not Found: Bsi/assets
+ERROR - 2023-03-20 17:31:16 --> 404 Page Not Found: Bsi/assets
+ERROR - 2023-03-20 17:31:16 --> 404 Page Not Found: Bsi/assets
+ERROR - 2023-03-20 17:31:16 --> 404 Page Not Found: Bsi/assets
+ERROR - 2023-03-20 17:31:16 --> 404 Page Not Found: Bsi/assets
+ERROR - 2023-03-20 17:31:16 --> 404 Page Not Found: Bsi/assets
+ERROR - 2023-03-20 17:31:16 --> 404 Page Not Found: Bsi/assets
+ERROR - 2023-03-20 17:31:16 --> 404 Page Not Found: Bsi/assets
+ERROR - 2023-03-20 17:31:16 --> 404 Page Not Found: Bsi/assets
+ERROR - 2023-03-20 17:31:17 --> 404 Page Not Found: Bsi/assets
+ERROR - 2023-03-20 17:37:07 --> 404 Page Not Found: Bsi/soni.saputra
+ERROR - 2023-03-20 17:37:08 --> 404 Page Not Found: Bsi/assets
+ERROR - 2023-03-20 17:37:08 --> 404 Page Not Found: Bsi/assets
+ERROR - 2023-03-20 17:37:08 --> 404 Page Not Found: Bsi/assets
+ERROR - 2023-03-20 17:37:08 --> 404 Page Not Found: Bsi/assets
+ERROR - 2023-03-20 17:37:08 --> 404 Page Not Found: Bsi/assets
+ERROR - 2023-03-20 17:37:08 --> 404 Page Not Found: Bsi/assets
+ERROR - 2023-03-20 17:37:08 --> 404 Page Not Found: Bsi/assets
+ERROR - 2023-03-20 17:37:08 --> 404 Page Not Found: Bsi/assets
+ERROR - 2023-03-20 17:37:08 --> 404 Page Not Found: Bsi/assets
+ERROR - 2023-03-20 17:37:08 --> 404 Page Not Found: Bsi/assets
+ERROR - 2023-03-20 17:37:09 --> 404 Page Not Found: Bsi/assets
+ERROR - 2023-03-20 17:37:09 --> 404 Page Not Found: Bsi/assets
+ERROR - 2023-03-20 17:37:09 --> 404 Page Not Found: Bsi/assets
+ERROR - 2023-03-20 17:37:24 --> 404 Page Not Found: Bsi/soni.saputra
+ERROR - 2023-03-20 17:37:24 --> 404 Page Not Found: Bsi/assets
+ERROR - 2023-03-20 17:37:24 --> 404 Page Not Found: Bsi/assets
+ERROR - 2023-03-20 17:37:24 --> 404 Page Not Found: Bsi/assets
+ERROR - 2023-03-20 17:37:24 --> 404 Page Not Found: Bsi/assets
+ERROR - 2023-03-20 17:37:24 --> 404 Page Not Found: Bsi/assets
+ERROR - 2023-03-20 17:37:24 --> 404 Page Not Found: Bsi/assets
+ERROR - 2023-03-20 17:37:24 --> 404 Page Not Found: Bsi/assets
+ERROR - 2023-03-20 17:37:24 --> 404 Page Not Found: Bsi/assets
+ERROR - 2023-03-20 17:37:24 --> 404 Page Not Found: Bsi/assets
+ERROR - 2023-03-20 17:37:24 --> 404 Page Not Found: Bsi/assets
+ERROR - 2023-03-20 17:37:24 --> 404 Page Not Found: Bsi/assets
+ERROR - 2023-03-20 17:37:26 --> 404 Page Not Found: Bsi/assets
+ERROR - 2023-03-20 17:37:26 --> 404 Page Not Found: Bsi/assets
+ERROR - 2023-03-20 17:37:26 --> 404 Page Not Found: Bsi/assets
+ERROR - 2023-03-20 17:37:35 --> 404 Page Not Found: Bsi/soni.saputra
+ERROR - 2023-03-20 17:37:36 --> 404 Page Not Found: Bsi/assets
+ERROR - 2023-03-20 17:37:36 --> 404 Page Not Found: Bsi/assets
+ERROR - 2023-03-20 17:37:36 --> 404 Page Not Found: Bsi/assets
+ERROR - 2023-03-20 17:37:36 --> 404 Page Not Found: Bsi/assets
+ERROR - 2023-03-20 17:37:36 --> 404 Page Not Found: Bsi/assets
+ERROR - 2023-03-20 17:37:36 --> 404 Page Not Found: Bsi/assets
+ERROR - 2023-03-20 17:37:36 --> 404 Page Not Found: Bsi/assets
+ERROR - 2023-03-20 17:37:36 --> 404 Page Not Found: Bsi/assets
+ERROR - 2023-03-20 17:37:36 --> 404 Page Not Found: Bsi/assets
+ERROR - 2023-03-20 17:37:36 --> 404 Page Not Found: Bsi/assets
+ERROR - 2023-03-20 17:42:20 --> 404 Page Not Found: Error/index
+ERROR - 2023-03-20 18:16:27 --> Severity: Notice --> Undefined index: key /var/www/html/iam/application/controllers/Bris.php 9
+ERROR - 2023-03-20 18:16:34 --> Severity: Notice --> Undefined index: key /var/www/html/iam/application/controllers/Bsi.php 9
+ERROR - 2023-03-20 18:16:41 --> 404 Page Not Found: Bsii/index
+ERROR - 2023-03-20 18:16:43 --> Severity: Notice --> Undefined index: key /var/www/html/iam/application/controllers/Bsi.php 9
+ERROR - 2023-03-20 18:17:28 --> Severity: Notice --> Undefined index: key /var/www/html/iam/application/controllers/Bsi.php 9
+ERROR - 2023-03-20 18:17:29 --> Severity: Notice --> Undefined index: key /var/www/html/iam/application/controllers/Bsi.php 9
+ERROR - 2023-03-20 18:17:40 --> Severity: Notice --> Undefined index: key /var/www/html/iam/application/controllers/Bsi.php 9
+ERROR - 2023-03-20 18:18:05 --> Severity: Notice --> Undefined index: key /var/www/html/iam/application/controllers/Bsi.php 9
+ERROR - 2023-03-20 18:19:01 --> Severity: Notice --> Undefined index: key /var/www/html/iam/application/controllers/Bsi.php 9
+ERROR - 2023-03-20 18:19:02 --> Severity: Notice --> Undefined index: key /var/www/html/iam/application/controllers/Bsi.php 9
+ERROR - 2023-03-20 18:19:09 --> Severity: Notice --> Undefined index: key /var/www/html/iam/application/controllers/Bsi.php 9
+ERROR - 2023-03-20 18:19:10 --> Severity: Notice --> Undefined index: key /var/www/html/iam/application/controllers/Bsi.php 9
+ERROR - 2023-03-20 18:19:28 --> 404 Page Not Found: Error/index
+ERROR - 2023-03-20 18:19:33 --> 404 Page Not Found: Error/index
+ERROR - 2023-03-20 18:20:22 --> 404 Page Not Found: Error/index
+ERROR - 2023-03-20 18:51:25 --> Severity: error --> Exception: syntax error, unexpected 'shell_exec' (T_STRING) /var/www/html/iam/application/controllers/Bsi.php 167
+ERROR - 2023-03-20 19:34:14 --> 404 Page Not Found: Error/index

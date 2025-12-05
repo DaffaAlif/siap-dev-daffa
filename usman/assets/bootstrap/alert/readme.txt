@@ -1,0 +1,1 @@
+http://limonte.github.io/sweetalert2/

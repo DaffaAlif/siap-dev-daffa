@@ -1,0 +1,6 @@
+ERROR - 2024-04-24 13:44:35 --> Severity: Warning --> Use of undefined constant OCI_COMMIT_ON_SUCCESS - assumed 'OCI_COMMIT_ON_SUCCESS' (this will throw an Error in a future version of PHP) C:\xampp\htdocs\siap-dev\siap-dev\system\database\DB.php 202
+ERROR - 2024-04-24 13:44:35 --> Severity: error --> Exception: Call to undefined function oci_pconnect() C:\xampp\htdocs\siap-dev\siap-dev\system\database\drivers\oci8\oci8_driver.php 239
+ERROR - 2024-04-24 13:48:28 --> Severity: Warning --> Use of undefined constant OCI_COMMIT_ON_SUCCESS - assumed 'OCI_COMMIT_ON_SUCCESS' (this will throw an Error in a future version of PHP) C:\xampp\htdocs\siap-dev\system\database\DB.php 202
+ERROR - 2024-04-24 13:48:28 --> Severity: error --> Exception: Call to undefined function oci_pconnect() C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 239
+ERROR - 2024-04-24 14:49:42 --> Severity: Warning --> Use of undefined constant OCI_COMMIT_ON_SUCCESS - assumed 'OCI_COMMIT_ON_SUCCESS' (this will throw an Error in a future version of PHP) C:\xampp\htdocs\siap-dev\system\database\DB.php 202
+ERROR - 2024-04-24 14:49:42 --> Severity: error --> Exception: Call to undefined function oci_pconnect() C:\xampp\htdocs\siap-dev\system\database\drivers\oci8\oci8_driver.php 239
